@@ -4,6 +4,8 @@ title: 'Ekphrasis: Measuring Visual Creative Ideation in Text-Only LLMs'
 type: software
 version: 1.0.0
 date-released: 2026-08-07
+repository-code: 'https://github.com/Imhongyu/Ekphrasis'
+license: Apache-2.0
 authors:
   - family-names: Luo
     given-names: Hongyu
