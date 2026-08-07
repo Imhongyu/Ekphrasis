@@ -138,6 +138,12 @@ GitHub citation metadata is also provided in `CITATION.cff`.
 
 ## License
 
-A public license has not yet been selected. Add the chosen license before
-publishing the repository. Code and benchmark data can use separate terms if
-that better matches the intended release policy.
+Project-authored software, scripts, prompts, and configuration are licensed
+under the [Apache License 2.0](LICENSE). Benchmark data, author-created
+annotations, documentation, paper source, figures, and project-authored media
+are licensed under [CC BY 4.0](LICENSE-DATA).
+
+See [LICENSE_SCOPE.md](LICENSE_SCOPE.md) for the exact scope and exclusions.
+Individual model-generated outputs, generated images, ACL style files, cited
+source datasets, and other third-party material may remain subject to their
+original terms.

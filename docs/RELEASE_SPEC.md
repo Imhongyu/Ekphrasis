@@ -59,7 +59,9 @@ run trees.
 4. No file in the release exceeds GitHub's 100 MB per-file limit.
 5. The original experiment and paper directories remain unchanged.
 
-## Open question
+## License policy
 
-Choose the public license before publishing. Code and benchmark data may use
-separate licenses if desired.
+Project-authored software is released under Apache 2.0. Copyrightable
+project-authored research materials are released under CC BY 4.0. The root
+`LICENSE_SCOPE.md` defines the boundary between these licenses and identifies
+model-generated and third-party material that retains separate terms.
