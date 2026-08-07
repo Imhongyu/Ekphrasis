@@ -58,6 +58,20 @@ class ReleaseIntegrityTests(unittest.TestCase):
             author_block,
         )
 
+    def test_paper_title_links_public_repository(self) -> None:
+        source = (ROOT / "paper" / "main.tex").read_text(encoding="utf-8")
+        repository_url = "https://github.com/Imhongyu/Ekphrasis"
+        title_block = source.split(r"\title{", 1)[1].split("\n\n\\author{", 1)[0]
+
+        self.assertEqual(source.count(repository_url), 1)
+        self.assertIn(
+            rf"\thanks{{\href{{{repository_url}}}{{github.com/Imhongyu/Ekphrasis}}}}",
+            title_block,
+        )
+        self.assertIn(
+            r"\PassOptionsToPackage{hyperfootnotes=false}{hyperref}", source
+        )
+
     def test_plot_outputs_stay_inside_public_repository(self) -> None:
         source = (
             ROOT / "scripts" / "plot_data_driven_figures_and_tables.py"
