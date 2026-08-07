@@ -43,6 +43,21 @@ class ReleaseIntegrityTests(unittest.TestCase):
         self.assertIn(first_row, source)
         self.assertIn(second_row, source)
 
+    def test_author_block_uses_compact_single_affiliation_layout(self) -> None:
+        source = (ROOT / "paper" / "main.tex").read_text(encoding="utf-8")
+        author_block = source.split(r"\author{", 1)[1].split(
+            "\n}\n\n\\begin{document}", 1
+        )[0]
+
+        self.assertEqual(author_block.count(r"\\"), 3)
+        self.assertEqual(author_block.count("connect.ust.hk"), 1)
+        self.assertNotIn("Department of Computer Science and Engineering", author_block)
+        self.assertNotIn(r"\setlength\titlebox", source)
+        self.assertIn(
+            "The Hong Kong University of Science and Technology, Hong Kong SAR, China",
+            author_block,
+        )
+
     def test_plot_outputs_stay_inside_public_repository(self) -> None:
         source = (
             ROOT / "scripts" / "plot_data_driven_figures_and_tables.py"
