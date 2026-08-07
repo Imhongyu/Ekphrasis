@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0642",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design a logo for 'Lianghao Zhijia' (Premium Number Home). The logo must include a symbol, the text 'Lianghao Zhijia', and the domain number. The design style must be original, memorable, and easily recognizable, comply with trademark laws, and be suitable for mobile apps, websites, etc. The prize is ¥518.",
+    "constraints": "1. Typical Chinese internet product logo requirements, emphasizing trademark registrability and legal compliance."
+  },
+  "constraints": "1. Typical Chinese internet product logo requirements, emphasizing trademark registrability and legal compliance.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly includes the full required brand identity package: the logo mark, the text 'Lianghao Zhijia', and the domain number/domain information, rather than showing only part of it.",
+        "Whether the visual concept communicates the core business meaning of 'Lianghao Zhijia' — premium numbers, number resources, and a brand-service feel — instead of stopping at surface-level ideas like a house, digits, or home imagery.",
+        "Whether the concept works well in typical Chinese internet product logo scenarios, such as mobile app icons and website headers, remaining clear and recognizable at small sizes.",
+        "Whether the concept has strong brand differentiation and avoids trademark registration risks by not relying on generic symbols, clichéd industry visuals, or expressions too similar to existing well-known marks."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the entire intended image, especially the core subject, its form or pose, and the key required elements, so the scene is visualizable without the reader filling in major gaps.",
+        "Whether the spatial composition is clearly described, including framing, viewpoint, relative placement, scale, foreground/background, and how the main elements sit together in the scene.",
+        "Whether it specifies concrete visual properties such as color, lighting, material, and texture, rather than leaving these implied or describing only a general mood.",
+        "Whether it uses visible, concrete details instead of abstract or evaluative language, so the description tells you what things look like rather than what they symbolize or how they feel in general terms.",
+        "Whether the visual details are internally consistent, with no conflicts in lighting, time of day, scale, style, or object appearance that would make a single coherent image hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:03",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

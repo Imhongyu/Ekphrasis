@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_004",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "inclusion | subculture",
+    "distance": "0.715746"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both inclusion and subculture remain identifiable in the final entity, rather than one concept disappearing or becoming unrecognizable.",
+        "Whether the result reads as one integrated object or organism, rather than two separate things merely placed together, stacked, or attached.",
+        "Whether each source concept meaningfully contributes to the entity's structure, function, or form, instead of one serving only as decoration or labeling for the other.",
+        "Whether the fusion is based on a substantive conceptual or structural connection, rather than a superficial shared trait such as color, shape, or style."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused inclusion/subculture entity itself is concretely described in form, structure, and material qualities, rather than only the two source objects separately",
+        "Whether the core subject has enough visual detail to draw, including its shape, proportions, orientation, and distinctive features",
+        "Whether the spatial composition is clear, including viewpoint, placement, scale, and the relationship between major elements",
+        "Whether key rendering cues are visually grounded through concrete color, lighting, and texture/material details rather than abstract mood language",
+        "Whether the description is internally consistent and imageable, with all visual details fitting together into a single coherent scene"
+      ]
+    }
+  }
+}

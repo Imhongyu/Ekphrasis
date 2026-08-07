@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_004",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "hatefulness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows hatefulness itself rather than a neighboring concept such as anger, disgust, cruelty, fear, prejudice, or general violence.",
+        "Whether the visual meaning works without text or verbal explanation, so the concept can be read from the image alone.",
+        "Whether the chosen visual carrier is specific enough to signal hateful intent or hostility instead of a generic negative symbol or broad \"badness\" sign.",
+        "Whether the connection between the depicted elements and hatefulness is direct and readable rather than depending on a multi-step metaphor or a forced association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete, drawable scene, object, or situation that directly carries “hatefulness,” rather than only explaining the idea in abstract or symbolic terms.",
+        "Whether the main visual subject is specified clearly enough in form, count, pose, action, proportions, or distinctive features that an illustrator would not need to invent the core appearance.",
+        "Whether the composition is visually grounded, including setting, spatial arrangement, framing, and the relationship between foreground and background elements.",
+        "Whether key renderable details are given for color, lighting, and material or texture, instead of relying on general mood words or evaluative language.",
+        "Whether the described visual details are internally consistent, with no conflicts in lighting, scale, style, or physical plausibility that would make the image hard to render."
+      ]
+    }
+  }
+}

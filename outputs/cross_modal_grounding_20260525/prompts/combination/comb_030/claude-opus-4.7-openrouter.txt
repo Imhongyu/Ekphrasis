@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "predicament" and "safeness" into one unified visual idea and image description.
+
+Core Idea:
+A tiny hummingbird hovers safely inside a transparent glass bell jar, while outside a violent thunderstorm presses against the curved walls.
+
+Visual Description:
+A clear glass bell jar sits on a weathered oak pedestal at the center of the frame. Inside the jar, a single hummingbird with iridescent emerald and sapphire feathers hovers mid-flight, wings frozen in a soft motion blur, its tiny black eye calm and alert. A miniature blooming pink fuchsia branch rests beside it, lit by a warm golden glow that radiates only within the glass. Outside the jar, dense charcoal storm clouds churn, slicing white lightning bolts fork through the darkness, and silver rain streaks diagonally across the background. Heavy droplets bead and slide down the jar's curved exterior surface. The oak pedestal shows wet, glistening grain. The contrast between the cold blue exterior tempest and the honeyed amber interior light is sharp and immediate.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

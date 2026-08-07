@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "goggles" and "nightie" into one unified visual idea and image description.
+
+Core Idea:
+A pair of sleep goggles is reimagined as a tiny nightie, with the eye cups becoming a gathered bodice and the straps flowing into delicate shoulder ties.
+
+Visual Description:
+Centered on a plain background, a single hybrid object hangs front-facing: a miniature nightdress constructed from sleep goggles. Two satin eye cups in pale blush form the upper bodice, each softly ruched along the edges and joined by a narrow lace bridge at the center chest. From the lower rim of the cups, a short skirt of ivory cotton drops in loose pleats, ending in a scalloped hem with embroidered eyelash trim. The original elastic goggle band splits into two slender shoulder straps tied into small bows above each cup. A tiny row of pearl buttons runs vertically from the lace bridge into the skirt panel. The fabric surfaces look smooth and slightly padded at the cups, while the skirt appears airy and lightweight.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

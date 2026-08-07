@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "pothole" and "spire" into one unified visual idea and image description.
+
+Core Idea:
+A miniature stone spire pierces the rugged interior of a deep asphalt pothole, its pointed apex reaching toward the sky from the damaged road.
+
+Visual Description:
+An extreme close-up view of a rain-drenched city street. The composition is centered on a large, oval-shaped pothole with fractured, overhanging edges of layered black asphalt, exposing a gritty mix of gray concrete and rust-orange dirt. Stagnant water, a murky olive-brown with an oily sheen, fills the hole to a depth of a few inches, its surface reflecting the dull, silver-white glare of an overcast sky. Rising precisely from the geometric center of this flooded cavity is a vertical stone spire. The spire's material is a cool gray limestone, its surface covered in a network of hairline cracks and dark, moisture-worn stains. Small, star-shaped patches of bright yellow lichen adhere to the carved ribs and eroded, miniature arched niches. The spire terminates in a needle-sharp point, devoid of ornament. A thin, crisp shadow casts from the spire's base across the rippling water and onto the jagged asphalt rim, pointing two o'clock. The hole's interior walls glisten with moisture, and a water-logged twig floats beside the stone. Near the pothole, remnants of a faded white lane line are visible, along with scattered wet cigarette butts and shards of a broken car reflector.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

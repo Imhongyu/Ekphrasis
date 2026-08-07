@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "cement mixer" and "superjet" into one unified visual idea and image description.
+
+Core Idea:
+A superjet's fuselage is a massive rotating cement mixer drum, hurling a torrent of wet concrete from its tail as it climbs skyward.
+
+Visual Description:
+In a single static frame against a cloudless azure sky, a surreal aircraft climbs steeply. Its central fuselage is a ribbed cement mixer drum, painted with alternating yellow and safety-orange stripes, its spiral fins motion-blurred as the drum spins rapidly. At the front, a streamlined cockpit with a tinted glass canopy holds a pilot wearing a white hard hat. From the drum’s sides extend swept-back metallic wings, each carrying a cylindrical jet engine nacelle with a faint blue heat shimmer at the intake. At the rear, where a jet exhaust would normally be, the drum’s open mouth discharges a thick, arching torrent of wet concrete. The gray slurry, speckled with visible aggregate, catches the sunlight in a glossy, viscous ribbon that droops before curving downward, leaving a dissipating mist of fine droplets and a few airborne pebbles in its wake.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

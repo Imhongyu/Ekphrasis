@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ceasefire" into a visual idea and image description.
+
+Core Idea:
+Two rifles stand bayonet-down in cracked earth between opposing trenches, their barrels bent into a perfect arch around a sparrow's nest cradling three pale blue eggs.
+
+Visual Description:
+Centered in the frame, two weathered steel rifles face each other, their long barrels curved and meeting overhead to form a symmetrical arch. The rifles' wooden stocks are scorched black and splintered; their bayonets are driven deep into dry, cracked gray soil. Resting in the crook where the two barrels join sits a small woven nest of pale straw and twigs, holding three smooth, robin-blue eggs. Behind the rifles, two shallow dirt trenches run parallel into a hazy beige distance, their sandbag walls slumped and abandoned. A thin green shoot with two soft leaves emerges from the soil at the base of the left rifle. Warm, low sunlight rakes across the scene from the right, casting long, soft shadows over the muted, dust-colored ground.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

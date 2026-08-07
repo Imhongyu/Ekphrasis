@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a set of highly visually impactful AIGC posters for an international environmental organization, using AI technology to achieve high-precision image fusion, transforming consumer products into images of threatened animals to form a strong metaphor, with the theme of the "hidden cost" of industrial production on animal habitats, to enhance communication efficiency.
+
+Core Idea:
+A crushed aluminum soda can seamlessly transforms into a curled pangolin, its torn metal scales becoming living armor to visualize industrial consumption embedded inside wildlife loss.
+
+Visual Description:
+Centered on a plain concrete factory floor lies a single silver soda can, visibly dented and half-collapsed, with its cylindrical body bending into the compact curled posture of a pangolin. The can’s torn aluminum edges transition into overlapping bronze-brown scales, each scale sharp, matte, and slightly dusty near the floor. The pull-tab remains visible at the top, now positioned like a rigid ear against the animal form. Fine scratches on the metallic surface run into natural grooves across the scales. A dark gray oil stain spreads beneath the body, reflecting a faint distorted outline of the hybrid figure. Around it, small black plastic pellets, a red barcode fragment, and a snapped white packaging strap are scattered. A cold overhead industrial light creates hard highlights on the silver metal and dry shadows under the curled claws.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

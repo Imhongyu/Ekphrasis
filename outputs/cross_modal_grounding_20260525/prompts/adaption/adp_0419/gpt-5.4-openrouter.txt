@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public service advertisement with the theme 'Respect and Love Walk into the Future Together,' focusing on youth growth and social welfare. It should demonstrate care for the elderly, disabled, orphans, and people in need, reflect the practical application of welfare lottery public welfare funds, and convey warmth and hope. The work must be aesthetically pleasing and visually impactful.
+
+Core Idea:
+A giant welfare-lottery ticket folds into a forward-moving bridge walkway, carrying youths alongside elders, disabled people, orphans, and volunteers toward a shared city future.
+
+Visual Description:
+A single wide poster frame shows a giant welfare-lottery ticket transformed into a broad bridge rising from the foreground toward a modern city skyline. The ticket-bridge has clean white paper edges, red serial-number markings, and goldpublic welfare icons printed along its surface. On the bridge, a teenage girl in a blue school jacket pushes a silver wheelchair carrying an elderly man in a brown coat. Beside them, a young volunteer in a green vest holds hands with two children in simple orange and yellow clothes. A mother with a baby, a man using a white cane, and a construction worker receiving a meal walk in the same direction. Along both sides of the bridge, transparent panels display small scenes of funded care: rehabilitation equipment, books, meals, and community beds. Soft sunrise light touches each figure, and warm red ribbons arc forward above them.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_029",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "conglomeration"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows multiple distinct elements coming together into a larger whole, rather than just one object, a random assortment, or unrelated items.",
+        "Whether the individual parts remain recognizable enough to imply a conglomerate, instead of melting into a generic blob, crowd, or undifferentiated mass.",
+        "Whether the visual specifically communicates conglomeration rather than a nearby idea like collection, clustering, stacking, mixture, or simple crowding.",
+        "Whether the concept is readable from the visual structure alone, without needing text labels, captions, or explanation to make the connection work.",
+        "Whether the arrangement suggests the parts are combined or accumulated into one composite entity, not merely placed side by side with no sense of unification."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description clearly presents a concrete physical carrier for conglomeration, such as a crowd, pile, cluster, bundle, swarm, heap, or other visible scene or object, rather than only explaining the concept's meaning.",
+        "Whether the core visual subject is sufficiently specified in form, size, quantity, pose, shape, and key features so that an illustrator would not need to invent the main structure from scratch.",
+        "Whether the image has a clear spatial layout, including what is grouped together, how the parts are arranged, where the viewer looks first, and how the elements relate in frame or depth.",
+        "Whether the description provides enough concrete rendering cues such as color, lighting, material, texture, and environment instead of relying mainly on abstract or evaluative wording.",
+        "Whether the visual details are internally consistent, including scale, setting, and lighting, so that they fit together without contradiction."
+      ]
+    }
+  }
+}

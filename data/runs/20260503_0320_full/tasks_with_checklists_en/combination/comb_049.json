@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_049",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "juxtaposition | railroad track",
+    "distance": "0.823840"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the juxtaposition and railroad track are integrated into one object whose parts depend on each other, rather than appearing as two separate things placed next to each other.",
+        "Whether both source concepts remain identifiable in the fused result, instead of one being lost, diluted, or reduced to a generic shape.",
+        "Whether the railroad track contributes to the core structure or function of the entity, rather than serving only as decoration, texture, or a background pattern.",
+        "Whether the fusion is based on a meaningful structural or functional correspondence between the two sources, rather than a superficial shared trait like parallel lines, repetition, or simple symmetry."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described as one concrete visual object—its merged form, structure, and surface or material qualities—rather than only naming the two source objects separately.",
+        "Whether the spatial composition is clear, including viewpoint, framing, scale, and how the fused object is arranged in relation to nearby elements, so the scene can be drawn without guessing.",
+        "Whether the description includes concrete visual cues for the color, lighting, and texture or material of the fused result, instead of leaving those rendering decisions unspecified.",
+        "Whether the wording translates into visible features rather than abstractions or pure metaphor, so the reader can actually picture the image rather than only its idea.",
+        "Whether the visual details are internally consistent, so the fusion, size, style, and lighting do not conflict with one another."
+      ]
+    }
+  }
+}

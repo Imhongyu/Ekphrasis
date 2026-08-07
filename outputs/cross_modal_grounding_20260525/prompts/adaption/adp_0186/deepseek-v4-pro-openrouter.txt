@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport, including the design of the commercial orientation map and visual presentation of the signage system, with an annual budget of 120,000 RMB. The service period is from contract signing to project completion. Joint bids are not accepted, and a commitment letter regarding no copyright disputes must be provided.
+
+Core Idea:
+An ancient Chinese scroll unfurls along a concourse ceiling, its parchment transforming into a luminous digital wayfinding ribbon that guides travelers.
+
+Visual Description:
+A vast airport terminal interior is dominated by a suspended, horizontal scroll made of aged, textured parchment that runs the length of the ceiling. The scroll’s leading edge peels forward and seamlessly transitions into a sleek, backlit glass information panel. On the parchment, hand-brushed black ink illustrations of pagodas and tea houses sit beside modern terminal icons. The glass panel glows with a soft, uniform white light and displays a crisp, dark gray airport map with clean, sans-serif Chinese and English typography. Below the panel, a brushed aluminum pylon sign stands on the polished terrazzo floor, its face etched with a matte-finished compass rose. A single traveler’s silhouette reflects sharply on the glossy floor, anchoring the scene in a calm, ordered quiet.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

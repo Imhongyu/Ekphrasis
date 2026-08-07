@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show tape recorder in the state of pressure-pressed, and create a visual idea and image description.
+
+Core Idea:
+A massive thumb bears down on a retro boombox's play button, the plastic cracking and a cassette tape exploding outward to physicalize the state of being pressure-pressed.
+
+Visual Description:
+A close-up shot. A giant, pale fleshy thumb, ridges and whorls of its print visible, presses with immense weight onto the play button of a vintage boombox. The boombox's retro beige plastic housing, accented with orange trim, cracks and splinters around the button, jagged fissures radiating outward. The cassette deck door has burst open; a tangled, glossy brown magnetic tape erupts from the cassette shell, coiling wildly in mid-air. The speaker grille below buckles inward, its metal mesh distorted. Harsh top-down light chisels deep shadows into the thumb’s cuticle and highlights the fractured glossy plastic, casting an oppressive mood of overwhelming, irresistible force.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_118",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "oneself"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea makes “oneself” visible as self-reference or self-presence, rather than just depicting a generic person, body, or portrait.",
+        "Whether the idea stays on the target concept of “oneself” instead of drifting to nearby concepts like identity, self-esteem, self-care, introspection, or loneliness.",
+        "Whether the image communicates the idea without relying on text, labels, names, or other written cues to tell the viewer it means “oneself.”",
+        "Whether the visual connection to “oneself” is direct and immediately legible, rather than requiring a multi-step metaphor or explanation to understand."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description gives a concrete visual carrier for “oneself,” such as a body, mirror scene, self-portrait setup, reflection, shadow, or other imageable situation.",
+        "Whether the central self figure is specified clearly enough to draw, including its form, pose, viewpoint, proportions, and key identifying features.",
+        "Whether the composition is concretely described, including framing, spatial arrangement, distance, and the relationship between the self and surrounding elements.",
+        "Whether the image includes visible cues for color, lighting, and material or texture, so the scene can be rendered clearly.",
+        "Whether the visual details are internally consistent, with no conflicting cues in scene, scale, lighting, or style that would prevent a single clear image from forming."
+      ]
+    }
+  }
+}

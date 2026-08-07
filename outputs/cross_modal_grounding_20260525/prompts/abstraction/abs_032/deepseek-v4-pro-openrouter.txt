@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "negotiation" into a visual idea and image description.
+
+Core Idea:
+Two opposing rock climbers, suspended on a single frayed rope threaded through a central piton, counterbalance each other’s weight with tense, incremental movements.
+
+Visual Description:
+A sheer granite cliff face fills the frame, its surface a mosaic of sharp crystalline textures and deep vertical fissures. A single steel piton is hammered into a crack at the image’s vertical center. Through its eyelet runs a thick hemp rope, its fibers splayed and frayed into a pale, dusty halo at the friction point. Suspended from the rope’s left end is a climber in chalk-dusted blue attire, their knuckles white as they grip a small flake of rock. On the right end hangs a climber in faded red, one bare foot delicately pressing against a tiny nub. The rope between them forms a taut, shallow V-shape, vibrating with a faint motion blur. They are locked at equal height, neither ascending nor descending, their shadows merging into a single dark, cruciform shape on the rock wall.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

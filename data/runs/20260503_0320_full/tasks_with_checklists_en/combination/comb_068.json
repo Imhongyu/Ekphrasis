@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_068",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "photo | warehouse",
+    "distance": "0.732666"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the final concept keeps both source objects recognizable, so you can still identify a photo and a warehouse in the fused entity.",
+        "Whether the photo and the warehouse are truly merged into one entity, reading as a single object with shared structure or function rather than two separate things placed together.",
+        "Whether the photo and the warehouse each contribute more than surface decoration, so neither source is reduced to a texture, label, color scheme, or ornamental layer on the other.",
+        "Whether the fusion is based on meaningful structural correspondence rather than a shallow similarity, so the merge comes from how a photo and a warehouse can genuinely combine in form or role."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused photo-warehouse entity is described concretely as one integrated object, with its merged shape, structure, and visible hybrid features clearly stated rather than only describing a photo and a warehouse separately.",
+        "Whether the core subject’s silhouette and key parts are specific enough to sketch, with proportions, orientation, major components, and distinctive contours visually defined.",
+        "Whether the composition is clear, including framing, viewpoint, scale relationship, and the spatial arrangement of the fused entity and any surrounding elements.",
+        "Whether renderable surface qualities are given, including concrete color palette, lighting, and material or texture cues that guide depiction.",
+        "Whether the visual details are internally consistent and the mood is supported by imagery, with no conflicting lighting, scale, or style cues and with atmosphere shown through visible details rather than only named."
+      ]
+    }
+  }
+}

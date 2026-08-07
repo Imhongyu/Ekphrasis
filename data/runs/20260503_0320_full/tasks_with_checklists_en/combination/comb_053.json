@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_053",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "reappraisal | safetypin",
+    "distance": "0.823463"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea truly fuses reappraisal and the safetypin into one single entity, rather than showing them as two separate objects merely touching, attached, or arranged together.",
+        "Whether both source objects remain recognizable in the result, with neither reappraisal nor safetypin being lost, erased, or reduced so much that only one source is effectively left.",
+        "Whether the safetypin contributes to the entity’s actual structure or function, rather than serving only as surface decoration, a label, or a symbolic add-on.",
+        "Whether the reappraisal concept is integrated through a meaningful structural or functional transformation of the object, rather than through a superficial shared trait, random metaphor, or unrelated association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused reappraisal+safetypin entity is described as one concrete visible object or form, rather than just the two source objects shown separately.",
+        "Whether the fused entity’s key visual features are specified, including shape, structure, proportions, openings or joints, orientation, attachment points, and distinctive parts needed to draw it.",
+        "Whether the description includes concrete visual rendering cues such as color, material, texture, and lighting so the fused entity is visually depictable.",
+        "Whether the spatial composition is clear, including framing, viewpoint, foreground/background relations, and how the fused entity sits in the scene.",
+        "Whether the visual details are internally consistent, with no contradictions in form, scale, materials, or lighting that would make the image hard to render."
+      ]
+    }
+  }
+}

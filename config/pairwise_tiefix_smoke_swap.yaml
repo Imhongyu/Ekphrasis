@@ -1,0 +1,28 @@
+target_models:
+  - gpt-5.4-openrouter
+  - qwen3.6-max-preview-openrouter
+  - llama-3.1-8b-instruct-openrouter
+  - claude-opus-4.7-openrouter
+task_types:
+  - abstraction
+  - combination
+  - transformation
+  - adaption
+task_ids:
+  - abs_012
+  - abs_028
+  - comb_008
+  - comb_055
+  - tfm_mat_001
+  - tfm_tem_016
+  - adp_0446
+  - adp_0112
+judge_model_name: deepseek-v4-flash-openrouter
+json_repair_model_name: gpt-4o-mini-20240718-openrouter
+pair_mode: all_pairs
+direction_mode: swapped
+pair_sample_rate: 0.10
+workers: 14
+bootstrap_samples: 200
+rank_probability_samples: 4000
+cliche_profiles_root: data/runs/pilot_smoke_llm_only_live/cliche_profiles_l2mo

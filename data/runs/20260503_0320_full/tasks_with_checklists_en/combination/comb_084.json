@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_084",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "thong | woolworker",
+    "distance": "0.842137"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain recognizable in the result, with neither the thong nor the woolworker being lost or reduced to a vague hint.",
+        "Whether the two sources are merged into one integrated entity rather than shown as separate objects, a person wearing an object, or one item simply attached to the other.",
+        "Whether the thong contributes to the entity’s structure, anatomy, or function instead of serving only as decoration, pattern, or labeling.",
+        "Whether the woolworker contributes to the entity’s structure, anatomy, or function instead of serving only as a costume, theme, or surface attribute.",
+        "Whether the connection between thong and woolworker is a meaningful structural or functional fusion rather than a shallow resemblance or loose thematic association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused thong–woolworker entity itself is presented as a concrete, drawable object with clear form, proportions, and merged features rather than only describing the two source items separately.",
+        "Whether the description specifies the image composition, including pose, viewpoint, framing, and the spatial relationship between the fused entity and any surrounding elements.",
+        "Whether the description provides concrete visual material cues such as color palette, texture, surface quality, and distinctive physical details that would let an illustrator render the fused figure accurately.",
+        "Whether the mood is conveyed through visible cues such as lighting, environment, and gestures rather than abstract labels.",
+        "Whether the visual details remain internally consistent in scale, style, lighting, and material treatment so the image is easy to picture."
+      ]
+    }
+  }
+}

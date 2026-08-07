@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_057",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "acuteness | gonad",
+    "distance": "0.846420"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both acuteness and gonad remain recognizable in the final entity, rather than one source disappearing or becoming only a hint.",
+        "Whether the two sources are truly fused into one unified form, instead of being merely placed side by side, stacked, or attached as separate parts.",
+        "Whether each source contributes to the entity’s core structure or function, rather than one being only surface decoration, patterning, or color treatment.",
+        "Whether the combination is based on a meaningful structural integration between the two concepts, not just a shallow shared trait such as shape, angle, or size.",
+        "Whether the result reads as a coherent single object with believable internal connections, rather than an awkward collage of unrelated parts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused acuteness+gonad entity is described as one concrete visual whole, showing what the merged result actually looks like rather than only the two source concepts separately or metaphorically.",
+        "Whether the fused entity’s form is visually specified in enough detail, including its overall shape, proportions, key parts or features, and any notable surface structures an illustrator would need to draw.",
+        "Whether the composition is clear, including the fused entity’s placement, scale, framing, viewpoint, and relation to any surrounding elements.",
+        "Whether color, lighting, and material or texture are concretely stated so the image has renderable visual qualities instead of only abstract mood words.",
+        "Whether the description is internally consistent at the visual level, with no contradictory cues about the fused entity’s form, scale, style, lighting, or material appearance."
+      ]
+    }
+  }
+}

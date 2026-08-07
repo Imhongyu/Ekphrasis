@@ -1,0 +1,44 @@
+{
+  "run_id": "final_primary_activebt_400",
+  "run_dir": "final_complete_experiment_clean_data/data/runs/final_primary_activebt_400",
+  "task_source_root": "data/runs/20260503_0320_full/tasks_with_checklists_en",
+  "clean_root": "final_complete_experiment_clean_data",
+  "models": [
+    "claude-opus-4.7-openrouter",
+    "deepseek-r1-openrouter",
+    "deepseek-v4-pro-openrouter",
+    "gemini-3.1-pro-preview-openrouter",
+    "glm-5.1-openrouter",
+    "gpt-5.4-openrouter",
+    "grok-4.3-openrouter",
+    "kimi-k2.6-openrouter",
+    "llama-3.1-8b-instruct-openrouter",
+    "llama-4-maverick-openrouter",
+    "minimax-m2.7-openrouter",
+    "phi-4-openrouter",
+    "qwen3-8b-openrouter",
+    "qwen3.6-max-preview-openrouter"
+  ],
+  "copied_or_existing_tasks": 400,
+  "copied_or_existing_extracted": 5600,
+  "validation": {
+    "tasks": 400,
+    "extracted": 5600,
+    "missing_extracted": 0
+  },
+  "budget_per_question": 50,
+  "dimensions": [
+    "usefulness",
+    "expressiveness",
+    "novelty"
+  ],
+  "expected_primary_judge_calls": 60000,
+  "workers": 200,
+  "active_batch_size": 100,
+  "effective_deepseek_concurrency_target": 20000,
+  "judge_model": "deepseek-v4-flash-official",
+  "json_repair_model": "deepseek-v4-flash-official",
+  "output_subdir": "pairwise_primary_activebt50",
+  "cliche_profiles_root": "final_complete_experiment_clean_data/tig_task_cache_full_v1/cliche_profiles_l2mo",
+  "created_at": "2026-05-24T22:23:44.814171+00:00"
+}

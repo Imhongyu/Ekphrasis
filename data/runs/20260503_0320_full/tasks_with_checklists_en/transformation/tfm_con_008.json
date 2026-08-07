@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_008",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "marsh",
+    "Sample2": "rack"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the rack remains recognizable as a rack after the transformation, rather than becoming an unrelated marsh object.",
+        "Whether marsh conditions meaningfully reshape the rack’s form or function, such as through waterlogging, sinking, rusting, plant growth, buoyancy, or altered support needs.",
+        "Whether the rack is integrated into marsh logic so the context changes how it exists, not just where it appears in a marsh scene.",
+        "Whether the proposal still centers the rack rather than replacing it with a native marsh substitute, such as reeds, roots, a mud shelf, or another marsh-born structure."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the rack itself is concretely visualized, including its shape, structure, size, and any marsh-driven changes such as bending, rust, partial submersion, reeds tangled through it, or mud and algae on its surface.",
+        "Whether the marsh is shown through specific visible details, not just named as a mood or setting, including waterlogged ground, reeds, mud, fog, cattails, pools, or wet vegetation, and how the rack sits within them.",
+        "Whether the composition is spatially clear, including the rack’s placement, viewpoint, framing, and relationship to surrounding marsh elements so the scene can be laid out without guessing.",
+        "Whether color, light, and material or texture are specified concretely and consistently for both the rack and the marsh, using renderable visual cues rather than vague atmosphere words, without contradictory details."
+      ]
+    }
+  }
+}

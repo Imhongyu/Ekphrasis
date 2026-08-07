@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0893",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Design visual proposals for urban renewal, art festivals, and installation art projects, including installation renderings, construction drawing references, promotional posters, etc. The style should adopt contemporary artistic language and integrate with the architectural/environmental context. Technical requirements include 3D visualization using Blender/UE, with a budget range of 5,000-20,000 RMB.",
+    "constraints": "1. Must provide multi-angle renderings, lighting simulation, and material references\n2. Must document communication points for collaboration with the architectural/installation design team"
+  },
+  "constraints": "1. Must provide multi-angle renderings, lighting simulation, and material references\n2. Must document communication points for collaboration with the architectural/installation design team",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the communication goals of a city renewal, art festival, or public art project, rather than drifting into a purely decorative artwork, brand campaign, or unrelated exhibition concept.",
+        "Whether the visual concept genuinely integrates architectural and environmental context as a core design basis, including site scale, surrounding surfaces, circulation, and material relationships.",
+        "Whether the proposal can be translated into the required deliverables and production outputs, including installation renderings, construction-reference drawings, poster visuals, multi-angle Blender/UE rendering, lighting simulation, and material references.",
+        "Whether the concept remains realistically buildable within the stated budget range and public-art or installation production constraints, rather than relying on overly costly or impractical fabrication.",
+        "Whether the idea provides enough collaboration information for architecture and installation teams, such as installation logic, dimensions, interfaces, materials, and key communication points, so it can be clearly documented and handed off."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject is described in concrete visual terms, including its form, pose, proportions, distinguishing features, and visible surfaces rather than as an abstract idea.",
+        "Whether the overall image is composited clearly, including framing, viewpoint, relative placement of elements, scale, and what is foreground and background.",
+        "Whether color, lighting, and material or texture are explicitly specified, including palette, light source, shadows, reflectivity, surface quality, and other rendering-critical visual attributes.",
+        "Whether the element that most needs concrete presentation in the brief is actually presented concretely, so the main intended image is rendered as a specific visual scene with the required elements visibly present rather than merely implied or symbolically described.",
+        "Whether the description is internally consistent and visually executable, with no contradictions in lighting, scale, setting, or style that would prevent a clear mental image."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:03",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

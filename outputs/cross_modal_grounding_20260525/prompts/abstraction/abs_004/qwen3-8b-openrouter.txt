@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "hatefulness" into a visual idea and image description.
+
+Core Idea:
+A twisted, barbed wire vine grows from a cracked mirror, its thorns piercing the glass and distorting the reflection into fragmented, distorted faces.
+
+Visual Description:
+A thick, barbed wire vine spirals upward from the center of a cracked mirror, its thorns piercing the glass and creating jagged fractures. The mirror's surface is smeared with dark, oily streaks, reflecting distorted, fragmented faces in varying shades of gray and brown. The vine is dark green with rust-colored thorns, and its tendrils curl around a small, rusted nail embedded in the mirror's edge. The background is a muted, desaturated gray, with faint, ghostly outlines of hands reaching toward the mirror's fractures. The light is dim, casting long shadows from the vine's twisted form.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

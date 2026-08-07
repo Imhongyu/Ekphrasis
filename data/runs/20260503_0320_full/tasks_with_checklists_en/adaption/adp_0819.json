@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0819",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Participate in the 'Blessed Fuzhou' Fuzhou Cultural Tourism Illustration Competition, with themes covering Fuzhou's humanities and history, natural ecology, intangible cultural heritage and folk customs, and new landmarks. Works must explore the essence of Fuzhou culture, showcase cultural heritage and tourism resources, and reflect the new development of Fuzhou's cultural tourism economy.",
+    "constraints": "1. Participate in the 'Blessed Fuzhou' Fuzhou Cultural Tourism Illustration Competition\n2. Works must explore the essence of Fuzhou culture, showcase cultural heritage and tourism resources, and reflect the new development of Fuzhou's cultural tourism economy"
+  },
+  "constraints": "1. Participate in the 'Blessed Fuzhou' Fuzhou Cultural Tourism Illustration Competition\n2. Works must explore the essence of Fuzhou culture, showcase cultural heritage and tourism resources, and reflect the new development of Fuzhou's cultural tourism economy",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the work is clearly positioned within the contest context of the “Youfu Fuzhou” Fuzhou culture and tourism illustration competition, and is intended as an illustration for urban cultural-tourism communication rather than a general regional-themed artwork.",
+        "Whether it captures at least one core aspect of Fuzhou culture and tourism—human history, natural ecology, intangible cultural heritage and folk customs, or new landmark architecture—and expresses the overall concept of “Fuzhou cultural essence + tourism resources” rather than merely listing a few related terms.",
+        "Whether it conveys a contemporary intent to reflect the new development of Fuzhou’s cultural-tourism economy, such as urban tourism upgrading, tourism promotion, or cultural revitalization, rather than only presenting nostalgic scenery or folk displays.",
+        "Whether the concept is sufficiently specific to Fuzhou so that the image is immediately recognizable as belonging to Fuzhou, rather than being a generic cultural-tourism illustration that could apply equally to other cities."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the main visual subject and the brief-required elements are described concretely enough to picture the entire intended image, including what the subject is, what it looks like, and any key visible features or actions rather than only the underlying idea.",
+        "Whether the composition is clearly specified, including framing, viewpoint, scale, foreground/background relationships, and the relative placement of major elements, so the image can be drawn without guessing the layout.",
+        "Whether color, lighting, and material or texture are expressed in concrete visual terms, such as specific palette choices, light direction or quality, sheen, roughness, translucency, or surface detail, rather than left vague.",
+        "Whether the mood or atmosphere is made visible through image cues instead of only being named with abstract labels like dramatic, eerie, or warm.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, setting, scale, style, or physical properties that would make the image hard to render coherently."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:59",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

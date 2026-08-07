@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "goggles" and "nightie" into one unified visual idea and image description.
+
+Core Idea:
+A silk nightie hangs on a bedroom hook, its chest panel transformed into a pair of oversized swim goggles whose lenses gaze outward like watchful eyes.
+
+Visual Description:
+A floor-length nightie of pale lavender silk hangs from a brushed-brass wall hook, its thin spaghetti straps drooping symmetrically. Across the chest, two large circular swim-goggle lenses are fused into the fabric, their tinted blue glass catching a soft window glint. A black rubber strap loops around the back of the nightie like a sash, joining the two lenses with a chrome nose-bridge clip resting at the sternum. The silk below the goggles ripples in gentle vertical folds, hem grazing weathered oak floorboards. Behind the garment, a chalky cream wall holds a faint rectangular shadow. A small porcelain dish on a nightstand to the right contains a folded white washcloth. The lighting is diffuse morning daylight, casting one long soft shadow leftward.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

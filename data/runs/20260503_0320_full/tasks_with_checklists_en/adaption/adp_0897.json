@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0897",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Create original illustrations, character designs, and decorative patterns for exhibitions/public art projects, applied to exhibition visuals, merchandise, etc. The style must closely match the project theme, with technical requirements including hand-drawing in Procreate/Clip Studio Paint, etc. Budget range: 1000-5000 RMB per set.",
+    "constraints": "1. Must provide high-resolution source files (PSD/AI), exported versions in multiple sizes, and copyright ownership must be clearly defined."
+  },
+  "constraints": "1. Must provide high-resolution source files (PSD/AI), exported versions in multiple sizes, and copyright ownership must be clearly defined.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether it directly fits the exhibition/public art use case and can be applied to exhibition visuals, signage/posters, or merchandise rather than remaining a standalone illustration concept.",
+        "Whether it captures the project’s core theme in a meaningful way instead of staying at a superficial keyword level or drifting toward a different communication goal.",
+        "Whether it can form a unified visual system suited to the project, with original illustration, character design, and decorative patterns maintaining stylistic coherence and extension potential rather than working only for a single image.",
+        "Whether it supports the needed delivery and rights workflow, including high-resolution source files (PSD/AI), multiple export sizes, and clearly defined copyright ownership."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description translates the intended image into concrete visual terms rather than abstract commentary, so the main subject and its visible qualities can be directly pictured.",
+        "Whether the task’s central visual element is fully and concretely presented, including the subject’s form, pose, key features, and any required elements, so an illustrator could start drawing without inventing the core scene.",
+        "Whether the composition is clearly specified, including framing, viewpoint, spatial arrangement, and the relative size and placement of the major elements.",
+        "Whether the description gives concrete visual cues for color, lighting, and material or texture, instead of only naming a mood or atmosphere in vague terms.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, style, or other rendered image properties."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:03",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

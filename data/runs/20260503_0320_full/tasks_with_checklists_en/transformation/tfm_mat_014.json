@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_014",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "silicone",
+    "Sample2": "scissors"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly recognizable as scissors rather than having become an unrelated silicone shape.",
+        "Whether silicone's physical properties meaningfully reshape the scissors' form, such as through softness, flexibility, compressibility, or translucence, instead of leaving a standard rigid scissor form basically unchanged.",
+        "Whether silicone is the actual constitutive material of the scissors rather than just a surface finish, color, or texture applied on top.",
+        "Whether the silicone is integrated as the body of the scissors rather than appearing only as separate added parts or decorations.",
+        "Whether the idea truly uses silicone specifically rather than quietly substituting another material that is easier to depict."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed scissors are described as a concrete, drawable object, with clear visual details about the blades, handles, hinge, and how silicone changes their silhouette, thickness, softness, or edge quality.",
+        "Whether the composition is specific enough to place the object in space, including viewpoint, framing, orientation, scale, and what the scissors are positioned against or beside.",
+        "Whether the silicone material is made visually legible through concrete cues such as translucency or opacity, sheen, surface texture, color, flexibility, or deformation that reveals the material.",
+        "Whether the description avoids vague, mood-only, or contradictory phrasing so the visual details remain mutually compatible and do not force the illustrator to invent major image decisions."
+      ]
+    }
+  }
+}

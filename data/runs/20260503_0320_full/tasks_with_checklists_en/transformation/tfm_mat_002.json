@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_002",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "leather",
+    "Sample2": "lanyard"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still clearly reads as a lanyard, preserving enough of its core function and silhouette to remain identifiable.",
+        "Whether leather is the actual substance of the lanyard rather than only a surface treatment, texture, color, or skin applied to another object.",
+        "Whether the lanyard’s shape reflects leather’s physical behavior, such as stiffness, thickness, creasing, stitching, or drape, instead of leaving the form essentially unchanged.",
+        "Whether the material remains leather rather than being replaced by a different material that merely resembles leather."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed lanyard is described concretely enough to picture as leather, including visible changes to its strap shape, thickness, edges, stitching, folds, wear, buckle, clasp, or other structural details that reveal the material.",
+        "Whether the image composition is specified well enough to stage it visually, including framing, viewpoint, orientation, and what surrounds or supports the lanyard.",
+        "Whether color, finish, and lighting are described with concrete visual cues so the leather surface qualities, such as matte, glossy, cracked, smooth, or oiled, can be rendered.",
+        "Whether the description avoids relying on abstract mood language alone and instead gives observable details that produce the intended look.",
+        "Whether the visual details are internally consistent and drawable together without conflicting material, scale, style, or lighting statements that would leave the image ambiguous."
+      ]
+    }
+  }
+}

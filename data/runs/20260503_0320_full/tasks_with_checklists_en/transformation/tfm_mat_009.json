@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_009",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "gold",
+    "Sample2": "coffee"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still immediately readable as coffee rather than becoming an unrelated gold object or abstract sculpture.",
+        "Whether gold is the actual constitutive material of the coffee instead of just a gold color, sheen, or surface coating on a normal coffee form.",
+        "Whether coffee’s form or behavior is reshaped by gold’s physical properties, such as metallic weight, rigidity, malleability, reflectivity, or brittleness, instead of coffee behaving exactly as usual.",
+        "Whether genuine gold is used as specified rather than substituting a different material that only looks gold.",
+        "Whether any gold features are integrated into the coffee itself rather than added as separate decorative pieces, toppings, or accessories."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the coffee, as the transformed object, is described concretely enough in gold terms, including its silhouette, surface finish, edges, and visible structural details that show how coffee in gold looks.",
+        "Whether the description specifies the image’s spatial setup, including framing, viewpoint, placement of the coffee in the scene, and its relation to any surrounding elements.",
+        "Whether the visual rendering cues are concrete rather than generic, especially color palette, lighting, reflections, texture, and material behavior instead of vague mood words.",
+        "Whether the described visual details are internally consistent, with no clashes in material behavior, scale, perspective, or lighting that would make the image hard to visualize or draw."
+      ]
+    }
+  }
+}

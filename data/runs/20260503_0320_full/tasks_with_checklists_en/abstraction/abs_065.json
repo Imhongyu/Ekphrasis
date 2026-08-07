@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_065",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "irrationality"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea visually expresses a breakdown of logic or reason, rather than just general weirdness, chaos, emotion, or spontaneity.",
+        "Whether it stays specific to irrationality instead of drifting into neighboring concepts such as madness, confusion, ignorance, or unpredictability.",
+        "Whether the visual meaning can be understood from the image itself, without needing text, labels, captions, or verbal explanation.",
+        "Whether the concept is carried by a direct visual contradiction, mismatch, or illogical action, rather than by a loose symbolic association that requires extra interpretive steps.",
+        "Whether the idea preserves the target’s specificity instead of diluting it into a broad idea like bad thinking or wrong behavior."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of irrationality is concretely shown through the actual visual carrier in the scene, object, or situation, rather than only through symbolic explanation.",
+        "Whether the core subject is visually specific enough to draw, including its form, pose or state, key features, and distinctive details.",
+        "Whether the composition is clearly described, including the placement of main elements, viewpoint or framing, and their spatial relationships.",
+        "Whether the description provides enough concrete visual cues for rendering, especially color, light, material or texture, and atmosphere-building details.",
+        "Whether the visual details are internally consistent, so that lighting, scale, style, and object behavior do not contradict each other or make the image impossible to visualize."
+      ]
+    }
+  }
+}

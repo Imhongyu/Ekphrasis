@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_074",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "pulpit | subbasement",
+    "distance": "0.769326"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain identifiable in the fused result, so a viewer can still recognize something of a pulpit and something of a subbasement.",
+        "Whether the two objects are merged into one unified structure rather than merely placed side by side, stacked, or kept as separate parts.",
+        "Whether the subbasement contributes a real lower-level or internal spatial role in the entity, rather than only appearing as an attached room, hollow, or decorative hint.",
+        "Whether the pulpit contributes its core preaching, lectern, or raised-speaking form or function instead of disappearing into generic architecture.",
+        "Whether the connection between the pulpit and subbasement is structurally or functionally meaningful rather than based only on a superficial shared trait such as shape, color, or material."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused pulpit-subbasement entity itself is described as a single concrete, drawable object, showing how the pulpit and subbasement visibly merge rather than describing them separately.",
+        "Whether the core form and proportions of the fused object are specific enough to sketch, including its overall silhouette, scale, structural parts, and any distinctive contours, openings, stairs, rails, platform, or foundation details.",
+        "Whether the composition is visually grounded, with clear viewpoint, framing, placement in space, and relationship to any surrounding environment or secondary elements.",
+        "Whether material, color, and surface qualities are concretely described, such as wood, stone, concrete, metal, dampness, wear, grime, polish, or other tactile visual cues that make the image renderable.",
+        "Whether the description is internally consistent and conveys atmosphere through visible cues such as lighting, mood, and style details that arise from the scene rather than abstract labels alone."
+      ]
+    }
+  }
+}

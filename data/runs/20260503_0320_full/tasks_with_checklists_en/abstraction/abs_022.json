@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_022",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "contradiction"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a genuinely self-incompatible situation, such as mutually exclusive claims, states, or actions presented together, rather than only a generic conflict, contrast, or tension.",
+        "Whether the contradiction is communicated by the visual content alone, without relying on captions, labels, typographic symbols, or verbal explanation inside the image.",
+        "Whether the idea points to contradiction specifically, rather than a neighboring concept such as paradox, ambiguity, irony, inconsistency, or simple opposition.",
+        "Whether the visual carrier is specific enough to contradiction rather than a generic stock symbol for disagreement or opposites, so the concept does not become overly broad or clichéd.",
+        "Whether the viewer can arrive at contradiction in one clear interpretive step, rather than needing a chain of metaphorical reasoning or explanation to make the connection."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of contradiction is shown concretely, rather than only explaining the concept in words.",
+        "Whether the central subject is visually specified enough to draw, including its form, pose or state, proportions, and distinguishing features.",
+        "Whether the spatial composition is described, including placement, framing, perspective, and the relationship between elements.",
+        "Whether the rendering cues are concrete, including color, lighting, material, texture, or surface quality.",
+        "Whether the visual details are internally compatible, so the lighting, scale, and setting do not conflict or create an impossible image."
+      ]
+    }
+  }
+}

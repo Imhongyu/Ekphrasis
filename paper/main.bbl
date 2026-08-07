@@ -1,0 +1,277 @@
+\begin{thebibliography}{33}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Antol et~al.(2015)Antol, Agrawal, Lu, Mitchell, Batra, Zitnick, and
+  Parikh}]{antol2015vqa}
+Stanislaw Antol, Aishwarya Agrawal, Jiasen Lu, Margaret Mitchell, Dhruv Batra,
+  C.~Lawrence Zitnick, and Devi Parikh. 2015.
+\newblock \href {https://doi.org/10.1109/ICCV.2015.279} {{VQA}: Visual question
+  answering}.
+\newblock In \emph{Proceedings of the IEEE International Conference on Computer
+  Vision}, pages 2425--2433.
+
+\bibitem[{Bhat et~al.(2025)Bhat, Browne, and
+  Bingemann}]{bhat2025creativitybenchmark}
+Ninad Bhat, Kieran Browne, and Pip Bingemann. 2025.
+\newblock \href {https://arxiv.org/abs/2509.09702} {Creativity benchmark: A
+  benchmark for marketing creativity for {LLM} models}.
+\newblock \emph{Preprint}, arXiv:2509.09702.
+
+\bibitem[{Bradley and Terry(1952)}]{bradley1952rank}
+Ralph~Allan Bradley and Milton~E. Terry. 1952.
+\newblock \href {https://doi.org/10.1093/biomet/39.3-4.324} {Rank analysis of
+  incomplete block designs: I. the method of paired comparisons}.
+\newblock \emph{Biometrika}, 39(3/4):324--345.
+
+\bibitem[{Brysbaert and New(2009)}]{brysbaert2009subtlexus}
+Marc Brysbaert and Boris New. 2009.
+\newblock \href {https://doi.org/10.3758/BRM.41.4.977} {Moving beyond kucera
+  and francis: A critical evaluation of current word frequency norms and the
+  introduction of a new and improved word frequency measure for american
+  english}.
+\newblock \emph{Behavior Research Methods}, 41(4):977--990.
+
+\bibitem[{Brysbaert et~al.(2014)Brysbaert, Warriner, and
+  Kuperman}]{brysbaert2014concreteness}
+Marc Brysbaert, Amy~Beth Warriner, and Victor Kuperman. 2014.
+\newblock \href {https://doi.org/10.3758/s13428-013-0403-5} {Concreteness
+  ratings for 40 thousand generally known english word lemmas}.
+\newblock \emph{Behavior Research Methods}, 46(3):904--911.
+
+\bibitem[{Chakrabarty et~al.(2024)Chakrabarty, Laban, Agarwal, Muresan, and
+  Wu}]{chakrabarty2024artifice}
+Tuhin Chakrabarty, Philippe Laban, Divyansh Agarwal, Smaranda Muresan, and
+  Chien-Sheng Wu. 2024.
+\newblock \href {https://doi.org/10.1145/3613904.3642731} {Art or artifice?
+  large language models and the false promise of creativity}.
+\newblock In \emph{Proceedings of the CHI Conference on Human Factors in
+  Computing Systems}.
+
+\bibitem[{Fang et~al.(2025)Fang, Chen, Lan, Ma, Ding, Liang, Zhao, Wen, Zhang,
+  Zhang, Duan, Chen, and Lin}]{fang2025creationmmbench}
+Xinyu Fang, Zhijian Chen, Kai Lan, Lixin Ma, Shengyuan Ding, Yingji Liang,
+  Xiangyu Zhao, Farong Wen, Zicheng Zhang, Guofeng Zhang, Haodong Duan, Kai
+  Chen, and Dahua Lin. 2025.
+\newblock \href {https://arxiv.org/abs/2503.14478} {Creation-mmbench: Assessing
+  context-aware creative intelligence in {MLLM}}.
+\newblock \emph{Preprint}, arXiv:2503.14478.
+
+\bibitem[{Fein et~al.(2026)Fein, Russo, Xiang, Jolly, Rafailov, and
+  Haber}]{fein2025litbench}
+Daniel Fein, Sebastian Russo, Violet Xiang, Kabir Jolly, Rafael Rafailov, and
+  Nick Haber. 2026.
+\newblock \href {https://doi.org/10.18653/v1/2026.eacl-long.362} {{LitBench}: A
+  benchmark and dataset for reliable evaluation of creative writing}.
+\newblock In \emph{Proceedings of the 19th Conference of the European Chapter
+  of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages 7740--7755, Rabat, Morocco. Association for Computational Linguistics.
+
+\bibitem[{Fleiss(1971)}]{fleiss1971measuring}
+Joseph~L. Fleiss. 1971.
+\newblock \href {https://doi.org/10.1037/h0031619} {Measuring nominal scale
+  agreement among many raters}.
+\newblock \emph{Psychological Bulletin}, 76(5):378--382.
+
+\bibitem[{Ghosh et~al.(2023)Ghosh, Hajishirzi, and Schmidt}]{ghosh2023geneval}
+Dhruba Ghosh, Hannaneh Hajishirzi, and Ludwig Schmidt. 2023.
+\newblock \href
+  {https://proceedings.neurips.cc/paper_files/paper/2023/hash/a3bf71c7c63f0c3bcb7ff67c67b1e7b1-Abstract-Datasets_and_Benchmarks.html}
+  {{GenEval}: An object-focused framework for evaluating text-to-image
+  alignment}.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
+
+\bibitem[{Guilford(1967)}]{guilford1967nature}
+Joy~Paul Guilford. 1967.
+\newblock \href
+  {https://search.worldcat.org/title/The-nature-of-human-intelligence/oclc/204270}
+  {\emph{The Nature of Human Intelligence}}.
+\newblock McGraw-Hill, New York.
+
+\bibitem[{Han et~al.(2025)Han, Wang, Li, Liang, Wang, Jiao, Wei, Gong, Jin,
+  Chen, and Wang}]{han2025unireditbench}
+Feng Han, Yibin Wang, Chenglin Li, Zheming Liang, Dianyi Wang, Yang Jiao,
+  Zhipeng Wei, Chao Gong, Cheng Jin, Jingjing Chen, and Jiaqi Wang. 2025.
+\newblock \href {https://arxiv.org/abs/2511.01295} {{UniREditBench}: A unified
+  reasoning-based image editing benchmark}.
+\newblock \emph{Preprint}, arXiv:2511.01295.
+
+\bibitem[{Hebart et~al.(2019)Hebart, Dickter, Kidder, Kwok, Corriveau,
+  Van~Wicklin, and Baker}]{hebart2019things}
+Martin~N. Hebart, Adam~H. Dickter, Ashleigh Kidder, Wan~Yan Kwok, Abigail
+  Corriveau, Caitlin Van~Wicklin, and Chris~I. Baker. 2019.
+\newblock \href {https://doi.org/10.1371/journal.pone.0223792} {{THINGS}: A
+  database of 1,854 object concepts and more than 26,000 naturalistic object
+  images}.
+\newblock \emph{PLOS ONE}, 14(10):e0223792.
+
+\bibitem[{Hessel et~al.(2021)Hessel, Holtzman, Forbes, Le~Bras, and
+  Choi}]{hessel2021clipscore}
+Jack Hessel, Ari Holtzman, Maxwell Forbes, Ronan Le~Bras, and Yejin Choi. 2021.
+\newblock \href {https://doi.org/10.18653/v1/2021.emnlp-main.595} {{CLIPScore}:
+  A reference-free evaluation metric for image captioning}.
+\newblock In \emph{Proceedings of the 2021 Conference on Empirical Methods in
+  Natural Language Processing}, pages 7514--7528.
+
+\bibitem[{Hou et~al.(2025)Hou, Zhang, Lu, Baghel, Brei, Lu, Jiang, Brahman,
+  Chaturvedi, Chang, Khashabi, and Li}]{hou2025creativityprism}
+Zhaoyi~Joey Hou, Bowei~Alvin Zhang, Yining Lu, Bhiman~Kumar Baghel, Anneliese
+  Brei, Ximing Lu, Meng Jiang, Faeze Brahman, Snigdha Chaturvedi, Haw-Shiuan
+  Chang, Daniel Khashabi, and Xiang~Lorraine Li. 2025.
+\newblock \href {https://arxiv.org/abs/2510.20091} {{CreativityPrism}: A
+  holistic evaluation framework for large language model creativity}.
+\newblock \emph{Preprint}, arXiv:2510.20091.
+
+\bibitem[{Hu et~al.(2023)Hu, Liu, Kasai, Wang, Ostendorf, Krishna, and
+  Smith}]{hu2023tifa}
+Yushi Hu, Benlin Liu, Jungo Kasai, Yizhong Wang, Mari Ostendorf, Ranjay
+  Krishna, and Noah~A. Smith. 2023.
+\newblock \href {https://doi.org/10.1109/ICCV51070.2023.01866} {{TIFA}:
+  Accurate and interpretable text-to-image faithfulness evaluation with
+  question answering}.
+\newblock In \emph{Proceedings of the IEEE/CVF International Conference on
+  Computer Vision}, pages 20406--20417.
+
+\bibitem[{Huang et~al.(2023)Huang, Sun, Xie, Li, and
+  Liu}]{huang2023t2icompbench}
+Kaiyi Huang, Kaiyue Sun, Enze Xie, Zhenguo Li, and Xihui Liu. 2023.
+\newblock \href {https://openreview.net/forum?id=weHBzTLXpH} {{T2I-CompBench}:
+  A comprehensive benchmark for open-world compositional text-to-image
+  generation}.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
+
+\bibitem[{Huang et~al.(2024)Huang, Xie, Wang, Yuan, Cun, Ge, Zhou, Dong, Huang,
+  Zhang, and Shan}]{huang2024smartedit}
+Yuzhou Huang, Liangbin Xie, Xintao Wang, Ziyang Yuan, Xiaodong Cun, Yixiao Ge,
+  Jiantao Zhou, Chao Dong, Rui Huang, Ruimao Zhang, and Ying Shan. 2024.
+\newblock \href
+  {https://openaccess.thecvf.com/content/CVPR2024/html/Huang_SmartEdit_Exploring_Complex_Instruction-based_Image_Editing_with_Multimodal_Large_Language_CVPR_2024_paper.html}
+  {{SmartEdit}: Exploring complex instruction-based image editing with
+  multimodal large language models}.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 8362--8371.
+
+\bibitem[{Hudson and Manning(2019)}]{hudson2019gqa}
+Drew~A. Hudson and Christopher~D. Manning. 2019.
+\newblock \href
+  {https://openaccess.thecvf.com/content_CVPR_2019/html/Hudson_GQA_A_New_Dataset_for_Real-World_Visual_Reasoning_and_Compositional_CVPR_2019_paper.html}
+  {{GQA}: A new dataset for real-world visual reasoning and compositional
+  question answering}.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition}, pages 6700--6709.
+
+\bibitem[{Lu et~al.(2024)Lu, Wang, Li, Jiang, Khudanpur, Jiang, and
+  Khashabi}]{lu2024neogauge}
+Yining Lu, Dixuan Wang, Tianjian Li, Dongwei Jiang, Sanjeev Khudanpur, Meng
+  Jiang, and Daniel Khashabi. 2024.
+\newblock \href {https://arxiv.org/abs/2407.09007} {Benchmarking language model
+  creativity: A case study on code generation}.
+\newblock \emph{Preprint}, arXiv:2407.09007.
+
+\bibitem[{Olson et~al.(2021)Olson, Nahas, Chmoulevitch, Cropper, and
+  Webb}]{olson2021naming}
+Jay~A. Olson, Johnny Nahas, Denis Chmoulevitch, Simon~J. Cropper, and
+  Margaret~E. Webb. 2021.
+\newblock \href {https://doi.org/10.1073/pnas.2022340118} {Naming unrelated
+  words predicts creativity}.
+\newblock \emph{Proceedings of the National Academy of Sciences},
+  118(25):e2022340118.
+
+\bibitem[{Otani et~al.(2023)Otani, Togashi, Sawai, Ishigami, Nakashima, Rahtu,
+  Heikkila, and Satoh}]{otani2023verifiable}
+Mayu Otani, Riku Togashi, Yu~Sawai, Ryosuke Ishigami, Yuta Nakashima, Esa
+  Rahtu, Janne Heikkila, and Shin'ichi Satoh. 2023.
+\newblock \href {https://arxiv.org/abs/2304.01816} {Toward verifiable and
+  reproducible human evaluation for text-to-image generation}.
+\newblock \emph{Preprint}, arXiv:2304.01816.
+
+\bibitem[{Paech(2025)}]{paech2025eqbenchcreative}
+Samuel~J. Paech. 2025.
+\newblock {EQ-Bench} creative writing benchmark v3.
+\newblock \url{https://github.com/EQ-bench/creative-writing-bench}.
+
+\bibitem[{Runco and Jaeger(2012)}]{runco2012standard}
+Mark~A. Runco and Garrett~J. Jaeger. 2012.
+\newblock \href {https://doi.org/10.1080/10400419.2012.650092} {The standard
+  definition of creativity}.
+\newblock \emph{Creativity Research Journal}, 24(1):92--96.
+
+\bibitem[{Shrout and Fleiss(1979)}]{shrout1979intraclass}
+Patrick~E. Shrout and Joseph~L. Fleiss. 1979.
+\newblock \href {https://doi.org/10.1037/0033-2909.86.2.420} {Intraclass
+  correlations: Uses in assessing rater reliability}.
+\newblock \emph{Psychological Bulletin}, 86(2):420--428.
+
+\bibitem[{Tian et~al.(2024)Tian, Ravichander, Qin, Le~Bras, Marjieh, Peng,
+  Choi, Griffiths, and Brahman}]{tian2024macgyver}
+Yufei Tian, Abhilasha Ravichander, Lianhui Qin, Ronan Le~Bras, Raja Marjieh,
+  Nanyun Peng, Yejin Choi, Thomas Griffiths, and Faeze Brahman. 2024.
+\newblock \href {https://doi.org/10.18653/v1/2024.naacl-long.297} {{MacGyver}:
+  Are large language models creative problem solvers?}
+\newblock In \emph{Proceedings of the 2024 Conference of the North American
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies (Volume 1: Long Papers)}, pages 5303--5324, Mexico City, Mexico.
+  Association for Computational Linguistics.
+
+\bibitem[{Wu et~al.(2023)Wu, Hao, Sun, Chen, Zhu, Zhao, and Li}]{wu2023hpsv2}
+Xiaoshi Wu, Yiming Hao, Keqiang Sun, Yixiong Chen, Feng Zhu, Rui Zhao, and
+  Hongsheng Li. 2023.
+\newblock \href {https://arxiv.org/abs/2306.09341} {Human preference score v2:
+  A solid benchmark for evaluating human preferences of text-to-image
+  synthesis}.
+\newblock \emph{Preprint}, arXiv:2306.09341.
+
+\bibitem[{Wu et~al.(2025)Wu, Li, Hu, Ye, Zeng, Yu, Zhu, Schiele, Yang, and
+  Yang}]{wu2025krisbench}
+Yongliang Wu, Zonghui Li, Xinting Hu, Xinyu Ye, Xianfang Zeng, Gang Yu, Wenbo
+  Zhu, Bernt Schiele, Ming-Hsuan Yang, and Xu~Yang. 2025.
+\newblock \href {https://arxiv.org/abs/2505.16707} {{KRIS-Bench}: Benchmarking
+  next-level intelligent image editing models}.
+\newblock \emph{Preprint}, arXiv:2505.16707.
+
+\bibitem[{Xia et~al.(2025)Xia, Sarkhel, Tanjim, Petrangeli, Dasgupta, Chen, Xu,
+  Liu, Mitra, and Metaxas}]{xia2025visiar}
+Zhaoyang Xia, Somdeb Sarkhel, Mehrab Tanjim, Stefano Petrangeli, Ishita
+  Dasgupta, Yuxiao Chen, Jinxuan Xu, Di~Liu, Saayan Mitra, and Dimitris~N.
+  Metaxas. 2025.
+\newblock \href {https://doi.org/10.18653/v1/2025.findings-acl.945} {{VISIAR}:
+  Empower {MLLM} for visual story ideation}.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  ACL 2025}, pages 18384--18402, Vienna, Austria. Association for Computational
+  Linguistics.
+
+\bibitem[{Zhao et~al.(2025)Zhao, Zhang, Tang, Zhu, Li, Chai, Zhang, Xia, Zhai,
+  Yan et~al.}]{zhao2025risebench}
+Xiangyu Zhao, Peiyuan Zhang, Kexian Tang, Xiaorong Zhu, Hao Li, Wenhao Chai,
+  Zicheng Zhang, Renqiu Xia, Guangtao Zhai, Junchi Yan, and 1 others. 2025.
+\newblock \href {https://arxiv.org/abs/2504.02826} {Envisioning beyond the
+  pixels: Benchmarking reasoning-informed visual editing}.
+\newblock \emph{Preprint}, arXiv:2504.02826.
+
+\bibitem[{Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li,
+  Li, Xing, Zhang, Gonzalez, and Stoica}]{zheng2023judging}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao
+  Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric~P. Xing, Hao Zhang, Joseph~E.
+  Gonzalez, and Ion Stoica. 2023.
+\newblock \href
+  {https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html}
+  {Judging {LLM}-as-a-judge with {MT-Bench} and chatbot arena}.
+\newblock In \emph{Advances in Neural Information Processing Systems}.
+
+\bibitem[{Zhou et~al.(2018)Zhou, Lapedriza, Khosla, Oliva, and
+  Torralba}]{zhou2018places365}
+Bolei Zhou, Agata Lapedriza, Aditya Khosla, Aude Oliva, and Antonio Torralba.
+  2018.
+\newblock \href {https://doi.org/10.1109/TPAMI.2017.2723009} {Places: A 10
+  million image database for scene recognition}.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}, 40(6):1452--1464.
+
+\bibitem[{Zhou et~al.(2023)Zhou, Lu, Mishra, Brahma, Basu, Luan, Zhou, and
+  Hou}]{zhou2023instructionfollowing}
+Jeffrey Zhou, Tianjian Lu, Swaroop Mishra, Siddhartha Brahma, Sujoy Basu,
+  Yi~Luan, Denny Zhou, and Le~Hou. 2023.
+\newblock \href {https://arxiv.org/abs/2311.07911} {Instruction-following
+  evaluation for large language models}.
+\newblock \emph{Preprint}, arXiv:2311.07911.
+
+\end{thebibliography}

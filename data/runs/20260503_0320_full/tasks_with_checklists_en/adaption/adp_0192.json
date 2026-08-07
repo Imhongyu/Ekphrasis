@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0192",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Design a visual scheme for an interactive subway advertising installation that engages passengers through camera capture, gamification, and other methods, emphasizing user participation and curiosity stimulation. Technical feasibility must be considered, with the goal of increasing brand touchpoints and memorability.",
+    "constraints": "1. Technical feasibility must be considered, with the goal of increasing brand touchpoints and memorability\n2. Design a visual scheme for an interactive subway advertising installation"
+  },
+  "constraints": "1. Technical feasibility must be considered, with the goal of increasing brand touchpoints and memorability\n2. Design a visual scheme for an interactive subway advertising installation",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea truly centers on interactive engagement between the metro advertising installation and passengers, rather than degrading into a static poster, ordinary screen ad, or simple brand display?",
+        "Whether the solution genuinely relies on executable camera-based capture and gamified mechanisms to involve passengers, rather than mentioning “interaction” only in the copy?",
+        "Whether the interaction method fits the pace and attention state of a metro environment, so it can be understood quickly, trigger curiosity, and be completed within a short moment?",
+        "Whether the concept clearly supports the communication goal of increasing brand touchpoints and memorability, rather than focusing mainly on pure entertainment, technical spectacle, or an experience weakly linked to the brand?",
+        "Whether the design takes technical feasibility and on-site constraints into account, such as recognition stability, response speed, installation space, and safety/operations limitations?"
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject and the key brief-required visual elements, rather than only explaining the idea or meaning behind it.",
+        "Whether the image is visually complete enough to render, with clear details about subject form, pose or arrangement, composition or framing, viewpoint, color palette, lighting, and material or texture where relevant.",
+        "Whether the core subject is specified with enough visual precision that an illustrator would not need to invent major features such as shape, proportions, distinctive parts, or spatial relationships to other elements.",
+        "Whether the description is internally coherent and visually grounded, with mood, lighting, color, scale, and style that support each other rather than conflict."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:43",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

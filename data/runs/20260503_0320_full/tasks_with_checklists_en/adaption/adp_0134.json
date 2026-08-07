@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0134",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Systematic visual upgrade for FMCG brands including LOGO design, VI visual identity system, and product packaging design, involving brand positioning, visual direction establishment, and unified visual expression for multi-SKU product lines.",
+    "constraints": "1. Requires systematic thinking and execution capability"
+  },
+  "constraints": "1. Requires systematic thinking and execution capability",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether it truly addresses the systematic visual upgrade of a fast-moving consumer goods brand, rather than only a single logo, one package, or a partial visual refinement.",
+        "Whether it first establishes a clear brand positioning and visual direction, and whether that direction directly matches the FMCG target audience, consumption scenarios, and brand personality instead of staying at a generic “brand-like” level.",
+        "Whether it provides unified rules across the logo, VI visual identity system, and product packaging, enabling multiple SKU product lines to differentiate and extend within the same visual framework rather than each SKU operating independently.",
+        "Whether it demonstrates practical system thinking and execution, meaning the concept can be translated into sustainable visual standards, layout logic, and application methods rather than relying on explanatory text to make it work."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the central intended image is presented concretely enough to see directly, especially the main subject and any brief-required elements, with specific visual form, pose, features, and other details that would otherwise be left to the reader’s imagination.",
+        "Whether the spatial composition is clearly described, including framing, viewpoint, relative placement, foreground/background relationships, and overall layout so the image can be drawn without major compositional guesswork.",
+        "Whether the description gives concrete visual cues for color, lighting, and material/texture rather than leaving these major rendering decisions implicit or vague.",
+        "Whether the mood or atmosphere is built through visible imagery instead of abstract wording, using concrete cues the eye can see rather than relying on labels like \"beautiful,\" \"dramatic,\" or \"eerie\" alone.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, style, time of day, or other elements that would prevent a coherent image from being rendered."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

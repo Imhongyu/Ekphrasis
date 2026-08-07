@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0187",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Provide visual identity design and graphic design solutions for the creative design needs service project of Beijing Capital International Airport. The project is divided into three bid sections, with the third section focusing on visual identity design and graphic design. Bidders must have more than 5 years of design work experience, and the project period is a three-year framework agreement.",
+    "constraints": "1. Provide visual identity design and graphic design solutions for the creative design needs service project of Beijing Capital International Airport.\n2. Bidders must have more than 5 years of design work experience, and the project period is a three-year framework agreement."
+  },
+  "constraints": "1. Provide visual identity design and graphic design solutions for the creative design needs service project of Beijing Capital International Airport.\n2. Bidders must have more than 5 years of design work experience, and the project period is a three-year framework agreement.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is anchored in the creative design needs service project of Beijing Capital International Airport as a service/supply scenario, rather than staying at a broad theme like \"airport,\" \"aviation,\" or \"travel.\"",
+        "Whether the idea can naturally extend into an executable visual identity and graphic design system, rather than fitting only a single poster, standalone visual, or one-off communication asset.",
+        "Whether the idea clearly falls within the third section’s required scope of visual identity design and graphic design, without drifting into spatial design, interactive design, video motion, or other out-of-scope directions.",
+        "Whether the idea has the long-term adaptability required by a three-year framework agreement, so it can stay consistent and flexibly expand across different stages, needs, and repeated project calls, rather than relying on a one-time event or short-term trend.",
+        "Whether the idea’s expression reflects the professional, standardized, and implementable service character of airport-level commercial communication, making it suitable as a long-term partnership visual solution rather than merely depending on conceptual association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual element that most needs concrete presentation is described in imageable terms so the viewer can clearly picture the intended subject.",
+        "Whether the description specifies the scene’s visual structure, including composition, framing, viewpoint, spatial arrangement, and what is placed where.",
+        "Whether the key rendering details are concretely covered, such as color palette, lighting conditions, material or texture, and other surface qualities that affect how the image looks.",
+        "Whether the description avoids internal visual contradictions, such as incompatible lighting, scale, setting, or style details that would prevent a single coherent image from being formed."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

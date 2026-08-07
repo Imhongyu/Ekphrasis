@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "predicament" and "safeness" into one unified visual idea and image description.
+
+Core Idea:
+A glass bridge suspended high above jagged rocks is shattered at the center, yet a solid, transparent safety net is stretched taut beneath the broken section.
+
+Visual Description:
+A narrow bridge of thick, transparent glass spans a deep chasm between two sheer cliff faces of dark grey granite. At the exact midpoint, the glass panels are fractured into a spiderweb of sharp white cracks radiating from a central hole, with several dagger-like shards missing entirely. Directly below this broken section, a finely woven net of braided steel cable is pulled drum-tight, its grid catching the harsh sunlight. A single person in a muted blue jacket stands frozen on the intact glass near the edge of the rupture, one hand gripping the steel cable railing with white knuckles. Far below, through the net’s mesh, the blurry forms of black, pointed rocks are visible in deep shadow.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

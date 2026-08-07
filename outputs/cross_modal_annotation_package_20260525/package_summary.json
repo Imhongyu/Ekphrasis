@@ -1,0 +1,7 @@
+{
+  "faithfulness_rows": 240,
+  "preference_rows": 160,
+  "images": 240,
+  "package_dir": "outputs/cross_modal_annotation_package_20260525",
+  "seed": 42
+}

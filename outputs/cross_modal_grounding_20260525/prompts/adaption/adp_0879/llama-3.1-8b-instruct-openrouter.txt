@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual archive system for science-themed exhibitions, designing a grid structure inspired by scientific cataloging archives and field research, and develop a systematic classification and annotation visual language. Emphasize the integration of science and art.
+
+Core Idea:
+A grid of suspended glass vials contains specimens from the natural world, each labeled with a unique combination of scientific and artistic notation.
+
+Visual Description:
+In the static image, a 3x3 grid of transparent glass vials is suspended in mid-air, each containing a unique specimen from the natural world. Vials are spaced evenly apart, with a 1-inch gap between each. The vials are made of a thick, frosted glass with a subtle texture. Specimens within the vials vary in color and shape, including a pale blue bird, a fossilized leaf, and a dried starfish. Each vial is labeled with a unique combination of scientific notation (binomial nomenclature) and artistic notation (hand-drawn illustrations) in a metallic silver ink. The labels are curved to fit the shape of the vials, creating a sense of fluidity and movement. The background is a clean, white space.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

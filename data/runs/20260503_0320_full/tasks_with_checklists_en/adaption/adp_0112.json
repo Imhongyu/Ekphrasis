@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0112",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Create a new visual identity system for a world-class art museum with a 140-year history, making it more inclusive and approachable. Core tasks include designing a new logo and visual marks, creating a dynamic ecosystem of visual elements, ensuring consistency and flexibility of the visual system across multiple touchpoints, and balancing a visual expression of solemnity and approachability.",
+    "constraints": "1. Ensure consistency and flexibility of the visual system across multiple touchpoints, balancing a visual expression of solemnity and approachability\n2. Create a new visual identity system for a world-class art museum with a 140-year history"
+  },
+  "constraints": "1. Ensure consistency and flexibility of the visual system across multiple touchpoints, balancing a visual expression of solemnity and approachability\n2. Create a new visual identity system for a world-class art museum with a 140-year history",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still develops a new visual identity for a 140-year-old world-class art museum, rather than drifting toward an exhibition poster, event promotion, or a single decorative graphic.",
+        "Whether the idea can convey both greater inclusiveness and approachability and the museum’s solemn, authoritative, classic character, rather than emphasizing only one side.",
+        "Whether the idea goes beyond a single logo or graphic motif and can naturally expand into a complete ecosystem of visual elements for use across multiple touchpoints.",
+        "Whether the idea prioritizes consistency and flexibility across touchpoints, rather than relying on one fixed layout, a single medium, or a design that works only in a specific context."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response presents the intended image concretely enough to picture the whole scene, including the main subject, the overall scene arrangement, and any brief-required visual elements, rather than only explaining the concept in words.",
+        "Whether the core subject is visually specified in concrete terms, such as shape, pose, size, clothing, material, texture, facial or body details, or other distinguishing features, instead of leaving the reader to invent them.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial relationships, foreground/background, and placement of major elements, so an illustrator would know how to lay out the image.",
+        "Whether color, lighting, and atmosphere are translated into visible cues, such as palette, light source, contrast, and surface effects, rather than being stated only as moods or abstract impressions, and without internal contradictions."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

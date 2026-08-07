@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0264",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design and production of health science popularization themed text and graphic promotional materials, including text content design and layout, graphic creative design, suitable for various promotional scenarios. Production must be completed within the specified timeframe, value-added services include transportation, and product materials are customized according to client requirements.",
+    "constraints": "1. Design and production of health science popularization themed text and graphic promotional materials\n2. Includes text content design and layout, graphic creative design"
+  },
+  "constraints": "1. Design and production of health science popularization themed text and graphic promotional materials\n2. Includes text content design and layout, graphic creative design",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept genuinely functions as a health education or science communication piece, conveying practical health knowledge or guidance rather than merely naming a health-related topic.",
+        "Whether the concept integrates text content design, layout, and graphic creativity into one coherent publicity item, instead of relying only on copy, only on illustration, or a loose combination of both.",
+        "Whether the design is adaptable to multiple publicity scenarios, such as posters, brochures, display boards, or similar public-facing formats, without being limited to a single narrow use case.",
+        "Whether the proposal is practically producible as a physical publicity item with customizable material options and service constraints in mind, rather than existing only as a digital or purely conceptual image."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the central image is presented concretely enough to picture as a complete scene, with the subject, setting, and major brief-required visual elements directly described rather than only implied or abstractly stated.",
+        "Whether the main subject is visually specific in form, appearance, pose or action, proportions, and distinguishing features, so a reader would not need to invent the subject’s look.",
+        "Whether the composition is clearly defined through framing, viewpoint, spatial arrangement, scale relationships, and placement of key elements within the image.",
+        "Whether the visual rendering cues are concrete, including color palette, lighting, material or texture, and surface qualities, rather than relying on vague aesthetic language.",
+        "Whether the described visual details are internally consistent and can coexist in one image without contradiction in scale, style, lighting, or other visible attributes."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:44",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show trombone in the state of weathered, and create a visual idea and image description.
+
+Core Idea:
+A salvaged trombone rests on a wooden dock, its original brass structure completely encrusted with calcified barnacles and thick layers of marine verdigris.
+
+Visual Description:
+The salvaged trombone lies flat across splintered, gray wooden dock planks. The instrument's bell is heavily dented, its once-smooth surface completely overtaken by a textured crust of chalky white barnacles and brittle, dried brown kelp. Thick, powdery layers of teal and mint-green verdigris coat the long slide, obscuring the original golden brass beneath. Flakes of orange rust bleed from the iron water key, staining the surrounding oxidation. A jagged crack runs down the side of the tarnished mouthpiece, which is filled with hardened, pale gray sand. Harsh, direct afternoon sunlight casts sharp, deep black shadows from the instrument's twisted tubing onto the boards. Tiny, crystalline white salt deposits glitter across the trombone's corroded metal curves where the light hits them, emphasizing the rough, pitted texture of the decaying instrument.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

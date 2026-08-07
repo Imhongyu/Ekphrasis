@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_076",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "nineteen"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates exactly nineteen rather than a nearby number, a vague quantity like \"many,\" or a generic sense of count.",
+        "Whether the visual meaning works without text, labels, or spoken explanation, so the image itself carries the concept.",
+        "Whether nineteen is shown in a direct visual structure, such as a counted set, marks, positions, or sequence, rather than through an indirect puzzle or multi-step calculation.",
+        "Whether the idea stays focused on the number nineteen instead of drifting to a related but different concept, such as \"nineteenth,\" a date, an age, or another incidental context where 19 appears."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the physical carrier of nineteen concrete, showing a drawable scene, object, or situation where nineteen-ness is visible rather than only explained abstractly.",
+        "Whether the core subject is specified clearly enough to sketch without guessing, including its form, countable parts, pose or state, and other key visible features.",
+        "Whether the composition is concretely described, including framing, viewpoint, relative placement, foreground and background, scale, or arrangement of elements.",
+        "Whether color, lighting, and material or texture are given in visual terms so the image has renderable surface and atmosphere cues.",
+        "Whether the wording stays internally consistent and imageable, with no conflicting visual details or decorative prose that does not resolve into a clear picture."
+      ]
+    }
+  }
+}

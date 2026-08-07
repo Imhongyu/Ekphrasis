@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_022",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "categorization | statics",
+    "distance": "0.759723"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts, categorization and statics, remain identifiable in the proposal rather than one being lost or replaced by an unrelated object.",
+        "Whether the two sources are merged into one single entity, rather than merely placed side by side, stacked, or attached together.",
+        "Whether each source contributes to the entity’s core form or function, instead of one source serving only as surface decoration or a label for the other.",
+        "Whether the fusion is based on a meaningful structural or functional relationship between categorization and statics, rather than a shallow shared trait like shape, color, or style."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely described, with its merged form, structure, and material qualities visible rather than only the two source objects or the fusion concept being described separately.",
+        "Whether the main subject’s visible shape is specific enough to draw, including proportions, pose or orientation, key contours, and distinctive features.",
+        "Whether the composition is visually set up, with framing, viewpoint, placement, and spatial relationships between elements made clear.",
+        "Whether color, lighting, and texture or material cues are explicit and imageable, with any mood conveyed through visual details rather than abstract atmosphere words.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, style, or lighting and no vivid but unclear description that leaves the picture ambiguous."
+      ]
+    }
+  }
+}

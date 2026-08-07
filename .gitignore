@@ -1,0 +1,43 @@
+.env
+.env.*
+!.env.example
+!.env.openrouter-image2.example
+.venv/
+__pycache__/
+*.pyc
+
+# Experiment outputs and large run artifacts
+data/runs/*/evaluations/
+data/runs/*/extracted/
+data/runs/*/raw_outputs/
+data/runs/*/_retry_missing_tasks/
+final_complete_experiment_clean_data/tig_task_cache_full_v1/
+final_complete_experiment_clean_data/data/runs/*/pairwise_primary_activebt50/
+outputs/poe_image_batch_*/
+
+# Local editor/tool state
+.DS_Store
+.cursor/
+.claude/
+.mplconfig/
+analysis/.mplconfig/
+
+# Runtime/cache artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.log
+.~*
+
+# Generated PDF previews/cache
+reports/pdf_preview/
+
+# Local paper build products
+paper/main.aux
+paper/main.blg
+paper/main.fdb_latexmk
+paper/main.fls
+paper/main.log
+paper/main.out
+paper/main.pdf

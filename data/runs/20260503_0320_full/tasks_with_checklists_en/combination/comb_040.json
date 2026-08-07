@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_040",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "frilliness | coral reef",
+    "distance": "0.823322"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea genuinely fuses frilliness and coral reef into one single entity, rather than placing a frilly element next to or on top of a reef element.",
+        "Whether both source concepts remain clearly recognizable and meaningfully contribute to the entity’s form or structure, instead of one source being lost or reduced to an afterthought.",
+        "Whether the frilliness is integrated as more than surface decoration or patterning, with some structural role in the coral reef form.",
+        "Whether the result reads as one coherent organism or object rather than a collage of separate parts awkwardly attached together.",
+        "Whether the connection between frilliness and coral reef is based on a substantive structural or functional correspondence, rather than only on a shallow shared trait like shape, texture, or color."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused frilliness–coral reef entity is presented as a single concrete object with a visible combined form, rather than only describing frilliness and coral reef separately.",
+        "Whether the subject’s physical structure is specific enough to draw, including its overall shape, proportions, how the frilly parts connect to or flow into the coral-like parts, and the key silhouette details.",
+        "Whether the description provides clear visual grounding in material and surface qualities, such as coral pores, ruffles, lace-like edges, shell-like ridges, translucency, roughness, or similar texture cues, so the fused form feels renderable.",
+        "Whether the image composition is concretely presented, including viewpoint, framing, spatial arrangement, and what the fused entity is doing or how it is positioned.",
+        "Whether the visual details are internally consistent and imageable together, with no clashes in scale, lighting, or material treatment that would make the fused concept hard to visualize."
+      ]
+    }
+  }
+}

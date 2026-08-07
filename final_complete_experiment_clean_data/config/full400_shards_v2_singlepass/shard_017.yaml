@@ -1,0 +1,96 @@
+run_id: full400_activebt_v2_singlepass_shard_017
+source_tasks_root: data/runs/20260503_0320_full/tasks_with_checklists_en
+task_types:
+- abstraction
+- combination
+- transformation
+- adaption
+task_ids:
+- abs_097
+- abs_098
+- abs_099
+- abs_100
+- abs_101
+- abs_102
+- comb_075
+- comb_076
+- comb_077
+- comb_078
+- tfm_tem_011
+- tfm_tem_012
+- tfm_tem_013
+- tfm_tem_014
+- tfm_tem_015
+- adp_0781
+- adp_0788
+- adp_0819
+- adp_0835
+- adp_0845
+subject_models:
+- gpt-5.4-openrouter
+- claude-opus-4.7-openrouter
+- gemini-3.1-pro-preview-openrouter
+- grok-4.3-openrouter
+- deepseek-v4-pro-openrouter
+- qwen3.6-max-preview-openrouter
+- glm-5.1-openrouter
+- kimi-k2.6-openrouter
+- llama-4-maverick-openrouter
+- minimax-m2.7-openrouter
+- deepseek-r1-openrouter
+- qwen3-8b-openrouter
+- phi-4-openrouter
+- llama-3.1-8b-instruct-openrouter
+samples_per_model: 3
+primary_judge: deepseek-v4-flash-official
+double_judge: 'false'
+primary_direction_mode: hash
+swap_direction_mode: hash_swapped
+auxiliary_judges:
+- gpt-5.4-mini-openrouter
+- claude-sonnet-4.6-openrouter
+auxiliary_pair_mode: all_pairs_global
+auxiliary_pair_sample_rate: 1.0
+auxiliary_pair_sample_count: 30
+auxiliary_budget_per_question: 0
+auxiliary_double_judge: 'false'
+auxiliary_task_ids:
+- abs_097
+- abs_098
+- abs_099
+- abs_100
+- abs_101
+- abs_102
+- comb_075
+- comb_076
+- comb_077
+- comb_078
+json_repair_model: deepseek-v4-flash-official
+swap_rate: 0.1
+swap_pair_mode: all_pairs_global
+swap_budget_per_question: 0
+swap_double_judge: 'false'
+pair_mode: active
+budget_per_question: 50
+active_batch_size: 2
+lazy_l2mo: true
+english_only: true
+l2mo_pair_prewarm: true
+l2mo_prewarm_pairs_per_task: 35
+doublecheck_dimensions:
+- expressiveness
+- novelty
+doublecheck_pair_mode: all_pairs_global
+doublecheck_pair_sample_count: 200
+doublecheck_double_judge: 'true'
+workers:
+  task_preparation: 20
+  generation: 16
+  extraction: 20
+  tig: 60
+  l2mo_pair_prewarm: 60
+  pairwise_primary: 45
+  swap: 30
+  doublecheck: 30
+  auxiliary_per_judge: 12
+  report: 12

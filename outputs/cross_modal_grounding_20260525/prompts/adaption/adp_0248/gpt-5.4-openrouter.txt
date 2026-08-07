@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign, aiming to inspire young people aged 15-25 to actively participate in anti-racial discrimination actions, emphasizing the importance of individuals actively opposing stereotypes in daily life. The plan needs to have cross-regional applicability.
+
+Core Idea:
+A circle of young people from different regions peel stereotype labels off a shared world map wall, revealing connected hand-drawn pathways of solidarity underneath.
+
+Visual Description:
+A large corkboard world map fills the background wall, its continents covered with torn paper labels reading short stereotype words in different languages. In the foreground, six young people aged around 15–25 stand on small stools or the floor, each removing a label by hand from a different continent. A girl in a red hoodie pulls one from Africa; a boy in a denim jacket peels one from Europe; a student in a white school shirt reaches toward Asia; another in a green bomber jacket works on South America. Beneath the ripped labels, bright marker lines and doodled symbols—hearts, speech bubbles, linked hands, protest signs—connect across the map. The cork texture is rough and visible around the tears. Their backpacks, sneakers, bracelets, and phones are scattered naturally nearby. The expressions on each face are focused and determined.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

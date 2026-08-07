@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_030",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "predicament | safeness",
+    "distance": "0.793505"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both predicament and safeness remain recognizable as meaningful contributors in the final entity, rather than one source disappearing or becoming unreadable.",
+        "Whether the two sources are fused into one unified visual entity instead of appearing as two separate objects merely placed together, stacked, or attached.",
+        "Whether the fusion is based on a real structural or functional relationship between the sources, rather than only on a superficial shared trait like color, shape, or style.",
+        "Whether neither source is reduced to mere decoration or surface patterning, but both actively participate in the entity’s form, structure, or function."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely, with its combined form, structure, proportions, and material qualities clearly presented rather than only describing the two source objects separately.",
+        "Whether the composition is visually specified, including framing, viewpoint, placement, and the subject’s relation to the surrounding space so the scene can be sketched.",
+        "Whether rendering details are concrete, with color palette, lighting, surface texture, and other visible attributes stated in imageable terms rather than left vague.",
+        "Whether the description relies on abstract mood words or rhetorical language instead of visible cues, and whether any atmosphere is supported by specific visual details that do not conflict with each other."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_086",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "family room | seesaw",
+    "distance": "0.796355"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the family room and the seesaw are fused into a single entity whose structure or function depends on both, rather than remaining two separate objects.",
+        "Whether the seesaw is integrated as a meaningful structural part of the family room concept, instead of being used only as decoration, texture, or a surface pattern.",
+        "Whether both source objects remain recognizable in the final concept, with neither the family room nor the seesaw effectively disappearing.",
+        "Whether the combination is based on a direct structural or functional correspondence between the two objects, rather than a shallow match based only on shared appearance traits like shape or color."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused family room–seesaw entity is described concretely enough to visualize as one unified form, rather than as two separate objects.",
+        "Whether the hybrid’s structure, proportions, and connection points are specified with visual clarity so its shape and construction can be understood.",
+        "Whether the spatial composition is clear, including viewpoint, framing, scale, and the relative placement of the fused object and surrounding elements.",
+        "Whether concrete visual attributes are present for rendering, such as color, material, surface texture, and lighting.",
+        "Whether the description is internally consistent and imageable, with no conflicting details and enough concrete cues to begin drawing without major invention."
+      ]
+    }
+  }
+}

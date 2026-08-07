@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_066",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "semantics"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea represents meaning or interpretation itself, rather than just showing language form such as letters, words, grammar, or sounds.",
+        "Whether it stays specific to semantics instead of drifting into broader ideas like communication, knowledge, or understanding.",
+        "Whether the visual can be understood as semantics without captions, labels, or other explanatory text inside the image.",
+        "Whether the connection between the visual carrier and the concept is direct and intuitive, rather than depending on a long metaphorical explanation.",
+        "Whether it distinguishes semantics from nearby linguistic ideas like syntax or pragmatics, instead of collapsing them into the same visual."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical carrier for \"semantics\" that can be visually depicted, rather than only explaining the concept in words.",
+        "Whether the main visible subject is sufficiently specified in form, state, placement, and distinguishing features that an illustrator can infer the core look without inventing it.",
+        "Whether the spatial composition is concrete enough to visualize, including layout, framing, viewpoint, and relationships among elements.",
+        "Whether key visual rendering cues such as color, lighting, material or texture, and atmosphere are conveyed through observable details rather than abstract mood labels alone.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, setting, or style that would make the image impossible or unclear."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_016",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "waterfall",
+    "Sample2": "beanie"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the waterfall context meaningfully reshapes the beanie’s form, material, or function, rather than leaving it as an ordinary beanie merely placed near water.",
+        "Whether the transformation reflects waterfall-specific forces or conditions, such as constant flow, spray, gravity, saturation, or scale, rather than a generic water scene.",
+        "Whether the result still reads as a beanie, rather than becoming a different natural object, a waterfall feature, or an unrelated prop.",
+        "Whether the beanie is integrated into the waterfall’s own logic or system, rather than being treated as a foreground accessory with no real contextual role."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the beanie itself is concretely transformed by the waterfall context, with its material, shape, wetness, deformation, or structural changes clearly described rather than only being said to be in a waterfall.",
+        "Whether the relationship between the beanie and the waterfall is visually specific, including where it sits relative to the falling water, how the water interacts with it, and what parts of the scene are foregrounded or backgrounded.",
+        "Whether the description gives enough scene composition to draw the image, including framing, viewpoint, scale, and the placement of major elements instead of leaving the layout to the illustrator.",
+        "Whether the description includes concrete visual properties such as color, light, and texture so the image can be rendered from the text without relying on vague mood words or generic atmosphere."
+      ]
+    }
+  }
+}

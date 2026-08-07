@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists.
+
+Core Idea:
+A trendy art toy figure of 'Xue Nini' steps out of an opened vintage travel suitcase containing a miniature pop-up of Daoli District's architecture.
+
+Visual Description:
+In the center, a glossy white art toy figure of 'Xue Nini' steps forward from an opened, distressed brown leather travel suitcase. Xue Nini features a smooth spherical head, oversized reflective black eyes, and a frosted translucent body wearing a metallic silver streetwear puffer jacket. The interior of the suitcase holds a miniature diorama featuring a matte green-domed St. Sophia Cathedral model resting on textured grey cobblestones. A neon pink acrylic tag reading "DAOLI" hangs from the suitcase's brass handle. Crisp, cool blue studio lighting highlights the metallic silver jacket and casts sharp, distinct shadows from the cathedral model onto the suitcase lid. Scattered around the suitcase base are small, iridescent plastic snowflakes reflecting the cool blue light, creating a sleek, trendy atmosphere on the seamless white backdrop.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

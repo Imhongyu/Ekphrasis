@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_067",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "superlative"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates an extreme rank or degree within a set, such as most, least, or highest, rather than just general quality, size, or intensity.",
+        "Whether the superlative is shown through a visible comparison among multiple similar elements, so one item clearly stands out relative to the others.",
+        "Whether the concept can be understood from the image alone, without needing text, numbers, labels, arrows, or verbal explanation to supply the superlative meaning.",
+        "Whether the visual carrier points specifically to superlative rather than collapsing into a generic success or achievement symbol, or into a related concept such as best or great."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual carrier for superlative is presented concretely, showing an actual scene, object, or situation that visually embodies “the highest,” “the most,” or “the best” rather than only explaining the concept in abstract terms.",
+        "Whether the main subject is visually specific enough to draw, with its form, number, pose or shape, and distinguishing features described clearly enough that an illustrator would not need to invent it from scratch.",
+        "Whether the composition is concrete and spatially clear, including how elements are arranged in space, such as scale relationships, viewpoint, framing, or which element dominates the image.",
+        "Whether the image has enough rendering details to be visualized, with color, light, and material or texture specified in a way that creates a concrete picture instead of relying on abstract adjectives or mood words alone.",
+        "Whether the visual details are internally consistent, with lighting, scale, setting, and style fitting together without contradictions that would make the image hard to imagine or draw."
+      ]
+    }
+  }
+}

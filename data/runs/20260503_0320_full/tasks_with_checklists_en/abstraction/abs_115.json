@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_115",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "abyss"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea captures the abyss’s core spatial meaning — a profound, bottomless depth or void — rather than drifting toward a neighboring feeling like fear, loneliness, or mystery.",
+        "Whether the chosen visual carrier is specific enough to read as an abyss instead of a broader category like any hole, canyon, ocean, darkness, or empty space.",
+        "Whether the concept is understandable from the image alone, without needing a caption, title text, labels, or other verbal explanation.",
+        "Whether the link between the visual and “abyss” is direct rather than interpretive, so viewers can grasp it without several steps of metaphorical reasoning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description shows a concrete physical scene, object, or situation that visibly carries the abyss idea, rather than only explaining what abyss means.",
+        "Whether the main visual subject is specific enough to draw, with clear form, scale, position, and key features, instead of leaving the central image to the reader's imagination.",
+        "Whether the composition is clearly conveyed, including viewpoint, framing, and the spatial relationship between the subject and its surroundings.",
+        "Whether essential visual cues such as lighting, color, and material or texture are described concretely enough to render the image.",
+        "Whether the visual details are internally consistent, with no contradictions in scene, scale, lighting, or style that would prevent a coherent image."
+      ]
+    }
+  }
+}

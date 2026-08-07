@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_048",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "insolvency | blazer",
+    "distance": "0.823838"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts—insolvency and blazer—remain identifiable in the fused entity rather than one being effectively lost.",
+        "Whether the result forms one integrated object rather than two separate objects merely placed together, attached, or overlapped.",
+        "Whether insolvency is built into the entity’s structure or function instead of being shown only through labels, symbols, colors, or other surface decoration on a blazer.",
+        "Whether the result still reads as a blazer-like garment in its essential form rather than turning into a generic financial object with no clear blazer identity.",
+        "Whether the connection between insolvency and blazer is conceptually meaningful rather than relying on a shallow shared trait or arbitrary association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused insolvency+blazer entity itself is concretely presented, showing the merged object or person as one combined form rather than only describing the two source concepts separately.",
+        "Whether the core visual subject is sufficiently specified, including its shape, proportions, key parts, and distinctive features so the main design can be visualized without guesswork.",
+        "Whether the composition is visually clear, including the spatial arrangement, framing, viewpoint, and relationships between major elements.",
+        "Whether the description gives concrete rendering cues, such as color, lighting, and surface texture or material, so the image can be drawn in a specific visual way.",
+        "Whether the visual details are internally consistent, with compatible form, scale, lighting, and style that do not conflict or make the image unclear."
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0205",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create popular science works related to Shenzhen's science popularization classroom, with a budget of 250,000 yuan, procurement method is open solicitation, target audience is Shenzhen science enthusiasts and students.",
+    "constraints": "1. Create popular science works related to Shenzhen's science popularization classroom\n2. Target audience is Shenzhen science enthusiasts and students"
+  },
+  "constraints": "1. Create popular science works related to Shenzhen's science popularization classroom\n2. Target audience is Shenzhen science enthusiasts and students",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea genuinely functions as a Shenzhen science popularization classroom–related educational communication work, rather than merely borrowing science or education-related keywords.",
+        "Whether the concept keeps the main focus on science popularization and knowledge delivery, rather than shifting toward city branding, a pure technology showcase, or unrelated thematic expression.",
+        "Whether the concept is appropriate for both Shenzhen technology enthusiasts and students, with a communication level and framing that is neither too specialized for students nor too superficial for tech enthusiasts.",
+        "Whether the Shenzhen connection is embedded in the concept itself, rather than appearing only as a label in the title or description, so the idea still fits the local context of Shenzhen science popularization."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the central subject is concretely specified in form, pose, scale, and distinguishing features, so an illustrator would not need to invent the main visual details.",
+        "Whether the composition is visually laid out through framing, viewpoint, placement, and foreground/background relationships, rather than mentioning elements as separate ideas.",
+        "Whether the task’s intended image is presented end-to-end, including the brief-required visual elements that most need concrete presentation, instead of only explaining the concept or message behind it.",
+        "Whether color, lighting, and material/texture are made visible through specific cues rather than left as vague mood words or general aesthetic labels.",
+        "Whether the description is internally coherent and the atmosphere is built visually, with details that do not contradict one another and mood arising from scene cues rather than being merely asserted."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

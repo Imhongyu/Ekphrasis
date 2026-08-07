@@ -1,0 +1,423 @@
+{
+  "created_at_epoch": 1779630223.218055,
+  "root": "final_complete_experiment_clean_data",
+  "source_manifest": "config/full400_shards_v2_singlepass/manifest.yaml",
+  "shards": 20,
+  "tasks": {
+    "manifest_total": 400,
+    "unique": 400
+  },
+  "models": [
+    "claude-opus-4.7-openrouter",
+    "deepseek-r1-openrouter",
+    "deepseek-v4-pro-openrouter",
+    "gemini-3.1-pro-preview-openrouter",
+    "glm-5.1-openrouter",
+    "gpt-5.4-openrouter",
+    "grok-4.3-openrouter",
+    "kimi-k2.6-openrouter",
+    "llama-3.1-8b-instruct-openrouter",
+    "llama-4-maverick-openrouter",
+    "minimax-m2.7-openrouter",
+    "phi-4-openrouter",
+    "qwen3-8b-openrouter",
+    "qwen3.6-max-preview-openrouter"
+  ],
+  "model_count": 14,
+  "idea_samples": {
+    "expected_total": 16800,
+    "valid_total": 16800,
+    "bad_total": 0,
+    "by_model": {
+      "claude-opus-4.7-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "deepseek-r1-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "deepseek-v4-pro-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "gemini-3.1-pro-preview-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "glm-5.1-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "gpt-5.4-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "grok-4.3-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "kimi-k2.6-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "llama-3.1-8b-instruct-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "llama-4-maverick-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "minimax-m2.7-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "phi-4-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "qwen3-8b-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      },
+      "qwen3.6-max-preview-openrouter": {
+        "expected": 1200,
+        "valid": 1200,
+        "bad": 0,
+        "missing": 0
+      }
+    }
+  },
+  "raw_outputs": {
+    "expected_total": 5600,
+    "valid_total": 5600,
+    "bad_total": 0,
+    "by_model": {
+      "claude-opus-4.7-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "deepseek-r1-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "deepseek-v4-pro-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "gemini-3.1-pro-preview-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "glm-5.1-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "gpt-5.4-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "grok-4.3-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "kimi-k2.6-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "llama-3.1-8b-instruct-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "llama-4-maverick-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "minimax-m2.7-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "phi-4-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "qwen3-8b-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      },
+      "qwen3.6-max-preview-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0
+      }
+    }
+  },
+  "official_extracted": {
+    "expected_total": 5600,
+    "valid_total": 5600,
+    "bad_total": 0,
+    "by_model": {
+      "claude-opus-4.7-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "deepseek-r1-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "deepseek-v4-pro-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "gemini-3.1-pro-preview-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "glm-5.1-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "gpt-5.4-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "grok-4.3-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "kimi-k2.6-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      },
+      "llama-3.1-8b-instruct-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 400,
+        "manual_review": 37,
+        "format_issue": 11,
+        "content_issue": 124
+      },
+      "llama-4-maverick-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 400,
+        "manual_review": 19,
+        "format_issue": 153,
+        "content_issue": 115
+      },
+      "minimax-m2.7-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 400,
+        "manual_review": 9,
+        "format_issue": 8,
+        "content_issue": 48
+      },
+      "phi-4-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 400,
+        "manual_review": 52,
+        "format_issue": 21,
+        "content_issue": 265
+      },
+      "qwen3-8b-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 400,
+        "manual_review": 25,
+        "format_issue": 19,
+        "content_issue": 170
+      },
+      "qwen3.6-max-preview-openrouter": {
+        "expected": 400,
+        "valid": 400,
+        "bad": 0,
+        "missing": 0,
+        "audit_fields": 0,
+        "manual_review": 0,
+        "format_issue": 0,
+        "content_issue": 0
+      }
+    }
+  },
+  "weak_model_llm_audit_check": {
+    "llama-4-maverick-openrouter": {
+      "expected": 400,
+      "valid": 400,
+      "bad": 0,
+      "missing": 0,
+      "audit_fields": 400,
+      "manual_review": 19,
+      "format_issue": 153,
+      "content_issue": 115
+    },
+    "phi-4-openrouter": {
+      "expected": 400,
+      "valid": 400,
+      "bad": 0,
+      "missing": 0,
+      "audit_fields": 400,
+      "manual_review": 52,
+      "format_issue": 21,
+      "content_issue": 265
+    },
+    "llama-3.1-8b-instruct-openrouter": {
+      "expected": 400,
+      "valid": 400,
+      "bad": 0,
+      "missing": 0,
+      "audit_fields": 400,
+      "manual_review": 37,
+      "format_issue": 11,
+      "content_issue": 124
+    },
+    "minimax-m2.7-openrouter": {
+      "expected": 400,
+      "valid": 400,
+      "bad": 0,
+      "missing": 0,
+      "audit_fields": 400,
+      "manual_review": 9,
+      "format_issue": 8,
+      "content_issue": 48
+    },
+    "qwen3-8b-openrouter": {
+      "expected": 400,
+      "valid": 400,
+      "bad": 0,
+      "missing": 0,
+      "audit_fields": 400,
+      "manual_review": 25,
+      "format_issue": 19,
+      "content_issue": 170
+    }
+  },
+  "bad_examples": [],
+  "included_directories_per_shard": [
+    "tasks",
+    "tasks_with_checklists",
+    "idea_samples",
+    "raw_outputs",
+    "extracted"
+  ],
+  "excluded_as_scratch_or_downstream_partial": [
+    "pairwise_*",
+    "cliche_profile_cache",
+    "cliche_profiles_l2mo",
+    "reports"
+  ],
+  "release_note": "Anonymized GitHub-friendly release manifest. Large caches and raw pairwise comparison logs are excluded from this repository package."
+}

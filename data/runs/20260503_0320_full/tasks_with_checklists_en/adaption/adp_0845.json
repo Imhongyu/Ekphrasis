@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0845",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Design and produce the 2026 \"Forging a Strong Sense of Community for the Chinese Nation Theme Image Touring Exhibition\" for the Guizhou Provincial Museum of Ethnology, including exhibition area layout design, main exhibition signage design, photo size adjustments, electronic version production of exhibit photography, and exhibit caption design and production, with a budget of approximately 38,000 RMB. A complete exhibition planning proposal and renderings are required, involving various mounting methods and material selections, including exhibition hall construction and lighting installation.",
+    "constraints": "1. The overall visual effect and cultural communication of the exhibition must be considered."
+  },
+  "constraints": "1. The overall visual effect and cultural communication of the exhibition must be considered.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the proposal truly centers on the exhibition communication goal of \"strengthening the sense of community for the Chinese nation,\" rather than staying at the level of ethnic themes, Guizhou regional elements, or slogan-like expression.",
+        "Whether the proposal fully covers the required exhibition production and setup work, including spatial zoning, main exhibition sign design, photo size adjustment, electronic output production, caption design, a complete installation plan and renderings, as well as mounting, material selection, hall construction, and lighting installation.",
+        "Whether the concept fits a traveling exhibition and public art context by addressing museum exhibition implementation, visitor circulation, and spatial adaptability, rather than resembling a standalone poster, static catalog, or a plan that does not require on-site construction.",
+        "Whether images, titles, captions, materials, and lighting work together to convey cultural meaning, instead of relying mainly on later explanatory text to establish relevance to the theme.",
+        "Whether the proposed mounting methods, materials, and construction approach are practical within the approximate 38,000 RMB budget and appropriate for the scale of the traveling exhibition, without significantly exceeding the budget or involving configurations that are difficult to implement."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, any brief-required elements, and their overall visual arrangement, rather than only stating the concept or meaning.",
+        "Whether the core subject is specific enough to visualize directly, with clear form, pose or action, proportions, features, and distinguishing details, so an illustrator would not need to invent the subject’s appearance.",
+        "Whether the composition is clearly defined, including framing, viewpoint, spatial layout, and the relative placement of major elements, so the scene can be staged visually without ambiguity.",
+        "Whether color, lighting, and material or texture are specified in concrete visual terms, and whether any mood or atmosphere is shown through those cues instead of merely being named.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, style, or spatial logic that would prevent the image from being rendered coherently."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:00",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

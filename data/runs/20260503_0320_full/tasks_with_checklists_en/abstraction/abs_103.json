@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_103",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "doom"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual conveys doom as impending, unavoidable ruin or catastrophe rather than a neighboring idea like fear, sadness, danger, or grief.",
+        "Whether it preserves doom’s sense of inevitability or finality instead of showing only a temporary setback or a vague threat.",
+        "Whether the viewer can recognize the doom meaning from the image itself without relying on titles, captions, labels, or other text.",
+        "Whether the chosen visual carrier is specific enough to suggest doom rather than collapsing into a generic symbol for darkness, death, or apocalypse.",
+        "Whether the connection between the visual and doom is immediate and direct rather than requiring a chain of symbolic explanation to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely shows the physical carrier of doom as an actual scene, object, or situation that can be drawn, rather than only explaining the symbol or meaning of doom.",
+        "Whether the core subject is visually specific enough to sketch, with its form, size, pose or state, and distinguishing features clearly described.",
+        "Whether the composition and spatial relations are specified, including framing, viewpoint, placement of key elements, and their relative scale or position.",
+        "Whether the rendering cues are concrete rather than generic, using identifiable color, light, material, texture, or environmental details instead of vague mood words alone.",
+        "Whether the visual details are internally consistent, without incompatible lighting, style, scale, or object states that would prevent a coherent image from being rendered."
+      ]
+    }
+  }
+}

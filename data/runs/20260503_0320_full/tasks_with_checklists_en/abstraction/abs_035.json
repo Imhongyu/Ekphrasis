@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_035",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "bottleneck"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows a true choke point or narrowing that limits passage, rather than a generic obstacle, blockage, or stop sign.",
+        "Whether it conveys restricted throughput in a larger flow or process, such as things piling up because one stage is limiting capacity, rather than crowding or congestion in general.",
+        "Whether the concept is understandable from the visual alone, without needing text, labels, arrows, or explanation to identify it as a bottleneck.",
+        "Whether the idea stays focused on a single limiting point that constrains the whole system, instead of drifting to broader themes like inefficiency, stress, scarcity, or general restriction."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “bottleneck,” rather than only explaining its metaphorical or abstract meaning.",
+        "Whether the core subject is visually specific enough to sketch, including its form, size, state, pose, or distinguishing features.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial relationships, and arrangement of the main elements.",
+        "Whether the image is grounded in concrete visual cues for color, light, and material or texture.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, lighting, setting, or style that would make the image unclear or impossible to depict."
+      ]
+    }
+  }
+}

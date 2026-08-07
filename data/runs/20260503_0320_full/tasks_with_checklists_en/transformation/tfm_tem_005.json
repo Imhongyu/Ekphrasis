@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_005",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "marbleized",
+    "Sample2": "fishbowl"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the fishbowl itself is the thing being transformed, rather than just being shown in a marble setting or surrounded by marble objects.",
+        "Whether the result still reads as a fishbowl, preserving enough bowl/container identity to anchor the source object.",
+        "Whether “marbleized” is expressed as an actual material or constitution change into marble, not just a marble pattern, color shift, or stone-like surface effect.",
+        "Whether the transformation meaningfully changes the object’s form or structure, instead of leaving the ordinary fishbowl shape intact with only a new material applied.",
+        "Whether the idea presents a single end-state marbleized fishbowl, rather than a before/after sequence, process, or story about the change over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fishbowl is rendered concretely in its marbleized state, including its shape, rim, thickness, glass-to-stone transformation, surface veining or patterning, and any visible deformation or cracking.",
+        "Whether the image’s spatial setup is specified clearly enough to compose the scene, including the fishbowl’s placement, framing, viewpoint, scale, and what surrounds or sits behind it.",
+        "Whether material, color, and lighting cues are given in visual terms, including marble texture, veining, translucency or opacity, reflections, shadows, and palette.",
+        "Whether the description is internally consistent about the transformed fishbowl’s appearance, so its glass and marble qualities, solidity, transparency, and lighting behavior do not contradict each other."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_009",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "disliking"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual points to disliking specifically, rather than a neighboring response such as disgust, anger, fear, or simple rejection.",
+        "Whether the idea preserves disliking as a negative preference or aversion toward something, instead of becoming a vague scene of unpleasantness, damage, or negativity in general.",
+        "Whether the concept can be understood from the visual content alone, without needing captions, labels, arrows, or other text to explain it.",
+        "Whether the connection between the visual carrier and disliking is direct enough to read quickly, rather than depending on several interpretive steps or a verbal explanation.",
+        "Whether the idea avoids relying on an overused stock symbol that could stand for many concepts, so the image still communicates disliking rather than just a generic bad or no meaning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the concept of disliking through a concrete visual carrier, such as a specific scene, object, action, or situation that can actually be drawn rather than only explained in words or metaphor.",
+        "Whether the central subject is visually specified enough to illustrate, with clear form, posture, expression, size, or key features so the illustrator does not have to invent them.",
+        "Whether the spatial composition is concrete, including where the main elements are placed, how they relate to each other, the framing, and the viewpoint.",
+        "Whether the description provides enough visual surface detail, such as color, lighting, material, texture, and environmental cues needed to render the image.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, lighting, setting, or style that would make the image hard to picture."
+      ]
+    }
+  }
+}

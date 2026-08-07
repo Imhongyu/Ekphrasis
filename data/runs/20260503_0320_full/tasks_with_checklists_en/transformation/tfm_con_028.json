@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_028",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "microbe_world_ruins",
+    "Sample2": "nightstand"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads as a nightstand at its core, rather than becoming a completely different microbe-world object.",
+        "Whether the microbe-world context actually rewrites the nightstand’s form, scale, material, or function, instead of leaving it basically unchanged in a microbial setting.",
+        "Whether the ruins aspect meaningfully affects the transformed nightstand’s condition, purpose, or structure, rather than serving only as background decoration.",
+        "Whether the idea reflects the logic of a world shaped by microbes—such as symbiosis, contamination, biofilm, or microscopic adaptation—rather than merely adding microbe-themed imagery around the nightstand."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the nightstand itself is described concretely as a transformed object, including what parts remain recognizable, what parts are reshaped by the microbe_world_ruins context, and what specific physical changes have occurred.",
+        "Whether the relationship between the nightstand and the microbe_world_ruins environment is visually explicit, including how the ruined microbe-scale setting surrounds, invades, supports, or consumes the nightstand and what the spatial arrangement looks like.",
+        "Whether the idea provides enough scene composition details to render the image, including viewpoint, framing, scale cues, object placement, and what is in the foreground, midground, and background.",
+        "Whether the description includes concrete visual cues for material, surface, color, and lighting rather than only mood words, including textures, decay, glow, dampness, fungus-like growth, illumination, palette, and other observable features that build the atmosphere."
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0326",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design the visual core elements of the Great Wall Grand Show, including a giant down ball installation and surrounding visual system, creating a winter fantasy fashion showcase with scenes such as polar animal fantasies, jasmine gardens, vast starry space, etc. Also design the visual extension for mall touring exhibitions, and the micro-world visuals for fabric technology displays. Target audience: children aged 3-12 and young parents. Must incorporate product selling points across multiple scenarios including outdoor, mall, and social media. Expected total reach of 2.09 billion, with over 23.36 million interactions.",
+    "constraints": "1. Target audience: children aged 3-12 and young parents\n2. Must incorporate product selling points, spanning outdoor"
+  },
+  "constraints": "1. Target audience: children aged 3-12 and young parents\n2. Must incorporate product selling points, spanning outdoor",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly supports the brief's main communication goal of a winter fantasy fashion showcase for \"Great Wall Grand Show,\" rather than becoming a generic winter, fantasy, or fashion image without a clear event or product purpose.",
+        "Whether it preserves the required core elements, including the giant down-feather-ball installation, the surrounding visual system, and the requested scene modules such as polar-animal fantasy, jasmine garden, interstellar scenes, and the microscopic fabric-tech world.",
+        "Whether the idea turns the product selling points into visible storytelling cues, especially the fabric technology and micro-world aspects, so viewers can understand the product’s value beyond visual beauty.",
+        "Whether the audience positioning fits 3–12-year-old children and young parents, using approachable, family-friendly, and educational communication rather than an adult-only fashion tone or overly abstract expression.",
+        "Whether the concept can extend consistently across outdoor, mall touring exhibitions, and social-media formats with the same core visual logic, functioning as one adaptable system instead of isolated single-scene artwork."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the intended image as a whole, including the main subject, the key brief-required elements, and how they appear together, rather than only explaining the concept or meaning behind it.",
+        "Whether the subject is visually specified enough to draw, with clear details about form, pose, proportions, features, and notable attributes, so the reader does not have to invent the core appearance.",
+        "Whether the composition is described in spatial terms, such as framing, viewpoint, placement, scale, and the relationships among elements, so the image’s layout is actually clear.",
+        "Whether the description provides enough visual rendering cues, such as color palette, lighting, materials, texture, and atmosphere-producing details, rather than leaving these major visual decisions unspecified or merely named in abstract terms."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:58",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

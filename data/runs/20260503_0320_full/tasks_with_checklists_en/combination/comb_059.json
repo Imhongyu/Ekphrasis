@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_059",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "flagrance | rice pudding",
+    "distance": "0.846200"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether rice pudding remains clearly recognizable as part of the final entity, rather than being replaced by a different food or a generic creamy mass.",
+        "Whether flagrance is integrated into the object’s form or function, instead of appearing only as a separate smell cue, label, steam, or decorative add-on.",
+        "Whether the two sources fuse into one unified entity with shared structure or material, rather than reading as two separate objects merely combined or attached.",
+        "Whether the connection between flagrance and rice pudding is based on a meaningful structural or conceptual correspondence, not just a shared surface trait like whiteness, softness, or roundness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused fragrance-and-rice-pudding entity is described as a single concrete visual object with its own merged form, structure, and material qualities, rather than as two separate source items.",
+        "Whether the core subject’s shape and key physical features are specific enough to sketch, without leaving proportions, silhouette, surface details, or transformed parts to the reader’s imagination.",
+        "Whether the composition is visually clear, including framing, viewpoint, placement, and the spatial relationship between the fused entity and any other elements in the scene.",
+        "Whether the description supplies renderable surface cues such as color, lighting, texture, and finish in a way that is internally consistent and not vague.",
+        "Whether the wording is concrete rather than abstract or purely atmospheric, showing visible details instead of relying on mood-only or evaluative language."
+      ]
+    }
+  }
+}

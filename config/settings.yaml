@@ -1,0 +1,28 @@
+# ==================================================
+# 全局设置：并发数、重试策略、输出路径等
+# ==================================================
+
+# 并发设置
+concurrency:
+  max_workers: 5
+  rate_limit_rpm: 60  # requests per minute
+
+# 重试策略
+retry:
+  max_retries: 3
+  backoff_factor: 2.0    # 指数退避因子
+  retry_on_status: [429, 500, 502, 503, 504]
+
+# 输出路径
+paths:
+  tasks_dir: tasks/
+  raw_outputs_dir: data/raw_outputs/
+  extracted_dir: data/extracted/
+  rationales_dir: data/rationales/
+  t2i_images_dir: data/t2i_images/
+  evaluations_dir: data/evaluations/
+
+# 日志
+logging:
+  level: INFO
+  file: logs/benchmark.log

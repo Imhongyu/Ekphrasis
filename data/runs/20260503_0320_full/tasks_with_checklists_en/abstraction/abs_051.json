@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_051",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "immobilization"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image clearly communicates being unable to move, rather than merely being still, resting, paused, or calm.",
+        "Whether the visual carrier is specific to immobilization instead of drifting into broader or neighboring ideas such as confinement, obstruction, weakness, or fear.",
+        "Whether the concept can be understood from the visual alone, without captions, labels, arrows, or other text cues.",
+        "Whether the connection to immobilization is direct and immediate rather than requiring a chain of metaphorical or explanatory steps to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the main physical carrier of immobilization is shown concretely as an actual scene, object, or situation rather than only explained abstractly.",
+        "Whether the immobilized subject and the immobilizing mechanism are visually specific enough that an illustrator could render them without inventing key details.",
+        "Whether the spatial composition is clearly stated, including framing, viewpoint, relative placement, and arrangement of the subject and surrounding elements.",
+        "Whether color, lighting, and material or texture are concretely described so the scene can be visually rendered.",
+        "Whether the visual details are internally consistent in scale, lighting, environment, and physical logic so the image can be drawn coherently."
+      ]
+    }
+  }
+}

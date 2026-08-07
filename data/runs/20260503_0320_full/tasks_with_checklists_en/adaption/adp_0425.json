@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0425",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create a comprehensive brand development guide for a fictional company. The task requires conceptualizing a fictional brand/company, defining its core values and positioning, designing a visual identity system (logo, colors, typography), creating brand application guidelines, demonstrating the brand's use across different media, and including a complete design rationale.",
+    "constraints": "1. Difficulty: Intermediate-Advanced | Tools: Adobe Creative Suite | Course: Cou..."
+  },
+  "constraints": "1. Difficulty: Intermediate-Advanced | Tools: Adobe Creative Suite | Course: Cou...",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea establishes a complete fictional brand/company setting and clearly defines the brand’s core values, positioning, and target audience, rather than giving only a name or style label.",
+        "Whether the idea includes an actionable visual identity system—such as a logo, color palette, typography, and usage rules—rather than only a single graphic or partial visual element.",
+        "Whether the idea extends consistently across multiple practical media applications, such as business cards, posters, packaging, social media, websites, or wayfinding, rather than stopping at a single finished image.",
+        "Whether the idea provides both a complete brand development guide and design rationale, clearly explaining how each design decision supports the brand positioning rather than only presenting visual outcomes."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, all brief-required elements, composition, color palette, lighting, and any other key visual features needed for execution.",
+        "Whether the core subject is visually specific enough to draw, with clear form, pose or action, proportions, distinctive parts, and other identifying details rather than leaving the subject broadly implied.",
+        "Whether the spatial setup is clearly described, including framing, viewpoint, placement and relationships of elements, scale, foreground/background structure, and overall composition.",
+        "Whether the visual atmosphere is built through concrete image details, with explicit color, light, material, and texture cues rather than relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, setting, style, or other depicted elements that would prevent a single coherent image."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:50",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

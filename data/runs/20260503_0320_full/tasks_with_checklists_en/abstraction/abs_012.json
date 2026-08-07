@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_012",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "pleasantness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea points specifically to pleasantness, rather than drifting toward a neighboring concept such as comfort, calmness, happiness, or relief.",
+        "Whether the concept is communicated through the image itself, without needing text, labels, captions, or other verbal cues to make the connection.",
+        "Whether the proposed carrier avoids being a generic positive symbol that could stand for almost any good feeling or favorable outcome, while still retaining a clear link to pleasantness.",
+        "Whether the association to pleasantness feels immediate and direct, rather than depending on a chain of explanation, symbolism, or interpretation to work."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the core physical carrier of pleasantness as a concrete scene, object, or situation rather than only explaining the concept in abstract terms.",
+        "Whether the main subject is visually specific enough to draw immediately, with a clear form, pose or state, and distinguishing features instead of leaving the reader to invent them.",
+        "Whether the image’s composition is clear, including spatial arrangement, framing, viewpoint, and the relationship between the subject and surrounding elements.",
+        "Whether the description supplies renderable visual cues such as color, lighting, material, and texture rather than relying on mood words alone to convey pleasantness.",
+        "Whether the visual details are internally consistent, with no conflicts in lighting, scale, setting, or style that would make the image hard to picture."
+      ]
+    }
+  }
+}

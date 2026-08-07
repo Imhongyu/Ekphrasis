@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_mat_010",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "tin",
+    "Sample2": "oven"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still clearly identifiable as an oven, rather than becoming a generic tin object or an unrelated appliance form.",
+        "Whether tin is the oven’s actual constitutive material, instead of just a tin-colored surface, texture, or coating on an otherwise unchanged oven.",
+        "Whether the oven’s shape and construction reflect tin’s physical properties, such as thin sheet form, folds, seams, dents, pliability, or brittleness, rather than treating tin as a name only.",
+        "Whether the concept uses tin specifically, rather than quietly substituting a different metal or a vague metallic material."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed oven is described concretely enough to draw, including its silhouette, proportions, door, handle, vents, hinges, seams, dents, and any tin-specific structural changes.",
+        "Whether the tin material is made visually explicit through concrete surface cues such as a dull silvery sheen, stamped panels, crumpled edges, solder joints, scratches, oxidation, or reflective highlights rather than only naming the material.",
+        "Whether the composition is visually specified, including viewpoint, framing, placement in space, and relation to surrounding objects or background, so the scene is not spatially vague.",
+        "Whether the description relies on readable visual details instead of abstract mood or evaluative language, and whether any lighting, color, or atmosphere claims are supported by specific visual cues."
+      ]
+    }
+  }
+}

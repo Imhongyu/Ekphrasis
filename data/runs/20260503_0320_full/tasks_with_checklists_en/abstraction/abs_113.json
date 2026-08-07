@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_113",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "unacceptability"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea visualizes rejection by a norm, rule, or authority—something being deemed not allowed or not admissible—rather than drifting into neighboring concepts like danger, dislike, shame, or general negativity.",
+        "Whether the idea keeps the meaning at the specific level of \"unacceptable\" instead of collapsing into a broader category such as \"bad,\" \"wrong,\" \"forbidden,\" or \"undesirable.\"",
+        "Whether the concept is conveyed through the visual content itself without depending on words, captions, labels, or other explicit text stating that it is unacceptable.",
+        "Whether the connection from the visual carrier to unacceptability is direct and easy to infer, rather than requiring several interpretive steps or a verbal explanation to make sense.",
+        "Whether the idea avoids relying on an overly generic stock symbol of prohibition or rejection that could just as easily represent many other concepts, instead of clearly carrying the specific idea of unacceptability."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept’s physical carrier is shown concretely, rather than only explaining the metaphor or its meaning.",
+        "Whether the main visual subject is specific enough to draw, with clear form, posture or condition, and key visible features.",
+        "Whether the composition is visually staged, with clear spatial layout, framing, viewpoint, and relationships between elements.",
+        "Whether the rendering cues are concrete and compatible, including color, lighting, and material or texture details without visual contradictions."
+      ]
+    }
+  }
+}

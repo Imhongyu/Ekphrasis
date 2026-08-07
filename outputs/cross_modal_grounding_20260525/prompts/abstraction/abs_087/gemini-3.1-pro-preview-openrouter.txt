@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "terseness" into a visual idea and image description.
+
+Core Idea:
+A towering stack of loose paper documents being tightly compressed by a heavy industrial vise to form a single, razor-sharp steel blade.
+
+Visual Description:
+A towering, disorganized stack of crumpled, yellowed paper sheets covered in frantic black ink scribbles sits clamped within the iron jaws of a massive, rusted industrial vise. At the exact center of the intense pressure point, the yellowed paper densely compresses and seamlessly merges into a single, perfectly flat, gleaming silver steel blade extending outward. A harsh, blinding white spotlight glares directly onto the polished, razor-thin edge of the protruding metal blade, creating a sharp specular highlight. The loose, fluttering edges of the surrounding crushed paper fall into deep, murky black shadows. The rough, pitted texture of the rusted vise contrasts sharply with the flawless, mirror-like smoothness of the newly formed steel blade, anchoring the chaotic paper into a rigid, severe horizontal line.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

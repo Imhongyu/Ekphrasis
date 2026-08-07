@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_114",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "wakefulness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to wakefulness itself rather than a nearby state like alertness, energy, insomnia, agitation, or morning time.",
+        "Whether the visual meaning is readable without text, labels, arrows, or other explicit naming devices.",
+        "Whether the chosen visual carrier connects to wakefulness directly instead of through a long cause-and-effect or storytelling chain.",
+        "Whether it stays specific to wakefulness rather than broadening into a general sign of being alive, active, or conscious.",
+        "Whether it avoids a stock “awake” symbol that is so generic it could stand for many other concepts too."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea translates wakefulness into a concrete visual carrier — a specific scene, object, person, or situation that can be drawn rather than only explained in abstract or symbolic terms.",
+        "Whether the central subject is visually specified enough to depict — including its form, pose or state, key features, and any distinctive details needed to sketch it without guessing.",
+        "Whether the composition is clearly laid out — with understandable spatial relationships, framing, viewpoint, and the placement of important elements in the image.",
+        "Whether the description supplies enough rendering cues — such as color, lighting, material or texture, and atmosphere — and keeps those cues internally consistent."
+      ]
+    }
+  }
+}

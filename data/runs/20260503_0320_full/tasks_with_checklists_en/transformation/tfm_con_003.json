@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_003",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "volcano",
+    "Sample2": "ball"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still recognizable as a ball, even after being reshaped by the volcano context.",
+        "Whether the volcano’s conditions actually change the ball’s material, form, or behavior instead of leaving it essentially the same object in a lava-colored setting.",
+        "Whether the transformation uses volcano-specific logic such as heat, magma, pressure, ash, eruption, or hardened lava rather than a generic mutation.",
+        "Whether the idea remains a transformed ball rather than a simple replacement by a native volcanic object like a rock, magma blob, or ash cloud."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the ball is concretely transformed by the volcano context, with visible changes in shape, surface, material, damage, heat effects, or other observable features.",
+        "Whether the ball’s relationship to the volcano is visually specified, including where it sits in the scene, its scale relative to lava, crater, or rock, and what surrounds it.",
+        "Whether the description provides enough rendering cues for the image to be drawable, including concrete color, lighting, texture, and material details.",
+        "Whether the idea is expressed in imageable, non-abstract language that names visible forms and scene elements rather than relying on mood words or symbolism.",
+        "Whether the visual details are internally consistent, so the ball, volcano environment, lighting, and material effects do not contradict one another."
+      ]
+    }
+  }
+}

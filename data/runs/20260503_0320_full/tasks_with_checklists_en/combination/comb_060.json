@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_060",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "bizarreness | ski boots",
+    "distance": "0.847169"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept still reads as a ski boot while also conveying bizarreness, rather than collapsing into only one source idea or into an unrelated weird object.",
+        "Whether bizarreness and ski-boot qualities are fused at the level of structure or function, rather than one source being merely attached as decoration or a surface skin.",
+        "Whether the result feels like one coherent entity, rather than two separate objects awkwardly combined, stacked, or mounted together.",
+        "Whether the bizarre quality comes from a meaningful transformation of the ski boot’s own parts or mechanics, rather than from arbitrary odd features that only superficially signal weirdness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused bizarreness–ski boots entity is described concretely as a single visible object, with clear form, structure, and material qualities, rather than only mentioning the two source concepts separately.",
+        "Whether the description gives enough visual specifics of the subject’s shape and key features that an illustrator could draw it without inventing the main design decisions.",
+        "Whether the image’s composition is clear, including framing, viewpoint, spatial arrangement, and the relationship between the fused object and any surrounding elements.",
+        "Whether the description supplies concrete visual cues for color, lighting, and texture or material so the scene can be rendered distinctly, rather than leaving those aspects implied or abstract."
+      ]
+    }
+  }
+}

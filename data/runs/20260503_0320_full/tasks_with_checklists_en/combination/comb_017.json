@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_017",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "microscopy | sensatory",
+    "distance": "0.759339"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both microscopy and sensatory remain identifiable in the final entity, rather than one source disappearing or becoming unrecognizable.",
+        "Whether the two sources are fused into one unified structure instead of being merely placed side by side, stacked, or attached.",
+        "Whether each source contributes to the entity’s core form or function, rather than one serving only as decoration, labeling, or a superficial overlay.",
+        "Whether the merger is based on a meaningful structural or functional correspondence between microscopy and sensatory, rather than on a shallow shared trait like shape, color, or texture."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused microscopy-sensatory entity is presented as one concrete visual object with a clear merged silhouette and explicit physical joining of the two source elements, rather than as two separate things placed side by side.",
+        "Whether the core subject’s form is specific enough to sketch, including its proportions, key parts, surface details, and distinctive structural features that define what it looks like.",
+        "Whether the composition is visually legible, with clear framing, viewpoint, scale, and spatial relationships that show where the subject sits in the image.",
+        "Whether the description provides renderable appearance cues such as color, lighting, and material or texture, instead of leaving those qualities generic or implied.",
+        "Whether the visual details are internally consistent, without contradictions in scale, lighting, style, or material that would prevent a single clear image from forming."
+      ]
+    }
+  }
+}

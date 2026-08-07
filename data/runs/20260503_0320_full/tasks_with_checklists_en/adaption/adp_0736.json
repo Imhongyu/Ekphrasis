@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0736",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Monthly selection of the top three winners, each receiving a pair of Vans Authentic shoes and the opportunity to customize them. The top three winners from May to July will compete for the Asia-Pacific Grand Prize ($2,000).",
+    "constraints": "1. This is the fourth consecutive year Vans has held this competition in China"
+  },
+  "constraints": "1. This is the fourth consecutive year Vans has held this competition in China",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly presents this as Vans’s fourth consecutive year hosting the event in China, rather than a one-time shoe promotion or a generic creative activity.",
+        "Whether it accurately conveys the monthly selection of top three winners, instead of using vague outcome language like “won” or “was selected.”",
+        "Whether it preserves the advancement path, where the monthly top three from May to July can go on to compete for the Asia-Pacific grand prize, rather than merging the monthly and regional awards or omitting the later stage.",
+        "Whether it clearly communicates the prize structure and reward logic: winners receive a pair of Vans Authentic real shoes and can recreate on the real shoes, while the US$2,000 Asia-Pacific grand prize serves as the higher-level incentive."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the entire intended image concretely enough to visualize directly, especially the main subject and key brief-required elements rather than abstract ideas.",
+        "Whether the spatial composition is clearly specified, including framing, viewpoint, placement of main elements, scale relationships, and foreground, midground, and background structure.",
+        "Whether the visual rendering cues are concrete enough, including color palette, lighting direction and quality, and material or texture details so the image could be drawn or generated without guessing.",
+        "Whether the mood is built through observable visual details rather than merely named, and whether the described lighting, style, scale, and scene elements are internally consistent."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:58",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

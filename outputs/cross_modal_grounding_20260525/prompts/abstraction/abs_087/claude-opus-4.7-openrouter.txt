@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "terseness" into a visual idea and image description.
+
+Core Idea:
+A single black brushstroke, executed in one unbroken motion, sits on a vast empty white paper square, ending in a sharp dry tail.
+
+Visual Description:
+A square sheet of thick, slightly fibrous off-white paper fills the frame, its edges showing faint deckled fraying. Centered slightly left of middle rests one horizontal brushstroke of dense matte black ink, roughly the width of a thumb at its start and tapering across to a thin, splintered dry-brush tail on the right. The ink's left end is blunt and rounded, holding a small glossy pool where pigment gathered. Along the stroke's underside, tiny black speckles scatter onto the paper. A faint warm shadow falls beneath the paper's lower edge, indicating it lies flat on a pale bone-colored surface. No signature, no seal, no other marks. The paper's tooth catches a soft, even daylight, casting no harsh highlights. Surrounding negative space dominates, quiet and unbroken.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

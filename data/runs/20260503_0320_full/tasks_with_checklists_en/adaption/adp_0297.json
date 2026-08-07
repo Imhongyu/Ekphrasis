@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0297",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Xiaohongshu copywriting + cover image production, requiring a strong sense of online trends and experience, with a long-term stable collaboration approach. Please include case studies when contacting.",
+    "constraints": "1. Need to understand the characteristics of the Xiaohongshu platform and user aesthetics, with opportunities for long-term collaboration."
+  },
+  "constraints": "1. Need to understand the characteristics of the Xiaohongshu platform and user aesthetics, with opportunities for long-term collaboration.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is explicitly designed for the combined 'Xiaohongshu copywriting + cover image' format rather than a generic social ad concept or only one part of the deliverable.",
+        "Whether the idea fits Xiaohongshu's platform tone and user aesthetics instead of using a style that feels more like other platforms, such as hard-sell banner ads or overly formal corporate content.",
+        "Whether the idea preserves the educational and science communication function so the content reads as useful knowledge or experience sharing rather than only brand self-promotion.",
+        "Whether the idea clearly supports long-term stable collaboration by providing a natural way to present case studies and contact information rather than treating the task as a one-off creative post."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image—the main subject, key supporting elements, spatial arrangement, framing/viewpoint, and what belongs in the foreground, midground, and background—rather than only naming a theme or central idea.",
+        "Whether the core subject is visually specified enough to draw—its form, pose or action, proportions, distinguishing features, and any important surface details—so the illustrator does not have to invent major parts of it.",
+        "Whether the image is anchored by concrete visual choices for color, lighting, and material or texture instead of leaving these aspects vague or relying on abstract adjectives.",
+        "Whether any intended mood or atmosphere is made visible through scene details—such as weather, shadows, contrast, setting cues, or object states—rather than merely stated as “warm,” “eerie,” “tense,” or similar.",
+        "Whether the described visual details are internally consistent in scale, lighting, time of day, style, and physical behavior, so the final image can be rendered as one coherent scene."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:45",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

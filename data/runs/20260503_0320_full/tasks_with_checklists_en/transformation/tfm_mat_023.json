@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_mat_023",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "glow",
+    "Sample2": "sarcophagus"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a sarcophagus rather than drifting into a different container, monument, or abstract glowing form.",
+        "Whether glow is treated as the sarcophagus’s actual constitutive material instead of merely a lighting effect, aura, or surface treatment.",
+        "Whether the concept allows glow’s material behavior, such as luminosity, translucency, or diffusion, to reshape the sarcophagus’s form rather than leaving the original form essentially unchanged.",
+        "Whether the idea avoids substituting a different material or attaching separate glowing parts in place of a genuine sarcophagus made of glow."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed sarcophagus is described concretely enough to visualize its new form as glow material, including its silhouette, surface behavior, and structural details, with specific cues like luminosity, translucence, edge emission, or internal radiance rather than a vague \"glowing sarcophagus.\"",
+        "Whether the description gives a clear visual layout, including viewpoint, framing, scale, and relation to surrounding space or elements, so an illustrator would know how to compose the image.",
+        "Whether the text specifies the material and lighting effects in concrete visual terms, such as palette, brightness, reflections, transparency, haze, shadows, or contrast, rather than leaving the glow effect implied or abstract.",
+        "Whether the description builds the image through visible cues instead of only naming a mood or meaning, so the atmosphere can be seen through color, light, texture, and form, and the wording stays internally consistent without conflicting visual claims."
+      ]
+    }
+  }
+}

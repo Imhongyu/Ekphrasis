@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_002",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "forest_path",
+    "Sample2": "pine tree"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the pine tree is actually reshaped by the forest-path context rather than merely placed beside or behind a path as a separate background element.",
+        "Whether the pine tree remains recognizably a pine tree after the transformation so the source concept is still present and not erased.",
+        "Whether the transformation reflects path-specific logic such as movement, narrowness, edge conditions, or wayfinding instead of only generic forest ecology.",
+        "Whether the idea avoids quietly replacing the pine tree with a different object that naturally belongs on a forest path such as a sign, post, trail marker, or ordinary roadside element."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the pine tree is described with concrete, drawable features such as trunk thickness, branch spread, needle density, height, curvature, or damage rather than only naming a generic pine tree.",
+        "Whether the forest path context is visually laid out in space, including where the tree sits relative to the path, how the path runs through the scene, and what viewpoint or framing shows their relationship.",
+        "Whether the pine tree is visibly reshaped by the path setting itself through bending, overgrowth, trimming, roots, leaning, framing by the trail, or other clear interactions instead of merely being placed beside a path.",
+        "Whether the description provides concrete color, lighting, and texture cues that would help render the image rather than relying only on mood words like peaceful or eerie.",
+        "Whether the visual details are internally consistent in scale, season, lighting, and style without contradictions that would make the image hard to imagine or draw."
+      ]
+    }
+  }
+}

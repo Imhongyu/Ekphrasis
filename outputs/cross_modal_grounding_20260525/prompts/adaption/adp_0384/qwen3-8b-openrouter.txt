@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.
+
+Core Idea:
+A tangled web of hands, each holding a key, forming a bridge that leads upward from a cracked earth surface toward a sky.
+
+Visual Description:
+A large, intricate web of interlocked hands, each hand holding a golden key, stretches across the frame. The hands are rendered in textured, weathered skin tones, some with calloused fingers. The web is anchored to a cracked, dry earth surface below, with faint cracks radiating outward. Above, the web connects to a glowing, open sky filled with soft, diffused light. The keys are polished and reflective, catching the light. The hands are partially translucent, revealing faint outlines of faces within them.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

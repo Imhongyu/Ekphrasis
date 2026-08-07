@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_024",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "disenfranchisement"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual concept directly conveys loss of voting power, political voice, or participation in decision-making rather than a nearby but different idea like poverty, general oppression, loneliness, or broad social exclusion.",
+        "Whether the concept uses a concrete visual carrier whose meaning is specific to disenfranchisement instead of becoming a generic symbol of injustice or control that could stand for many unrelated ideas.",
+        "Whether the connection to disenfranchisement is readable from the image itself without relying on text, labels, captions, or verbal explanation.",
+        "Whether the visual relationship is immediately understandable on first glance rather than requiring several inferential steps or a symbolic chain to reach the idea of being denied rights or a voice."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical scene, object, or situation that visibly carries disenfranchisement, rather than only explaining the concept in abstract terms.",
+        "Whether the main subject is specified with enough visual detail—form, condition, pose, scale, or identifying features—that an illustrator would know what to draw without inventing the core design.",
+        "Whether the spatial composition is clear, including setting, viewpoint, framing, and the relative placement of the main elements.",
+        "Whether the image includes concrete rendering cues such as color palette, lighting, material texture, and other visible surface details instead of relying on vague mood words.",
+        "Whether the described visual details are mutually consistent, with no contradictions in lighting, scale, setting, or style that would make the image hard to realize."
+      ]
+    }
+  }
+}

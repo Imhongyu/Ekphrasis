@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_065",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "pothole | spire",
+    "distance": "0.735335"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain recognizable in the fused entity, so the result still reads as having a pothole and a spire rather than only one of them.",
+        "Whether the pothole and spire are truly merged into one entity, instead of being merely placed next to each other, stacked, or attached as separate objects.",
+        "Whether each source object contributes to the entity’s structure or function, rather than one source being reduced to decoration, surface pattern, or an accessory on the other.",
+        "Whether the fusion is based on a meaningful structural correspondence, not just a shallow shared trait like shape, color, or general vertical or hollow appearance.",
+        "Whether the final result reads as a single coherent object, rather than a collection of parts that still feels glued together or internally disconnected."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described as a single concrete hybrid form, showing what the pothole–spire combination actually looks like rather than only naming the two source objects separately or abstractly.",
+        "Whether the subject’s shape and structure are specified clearly enough to sketch, including its proportions, silhouette, openings, tapering, surface breaks, or other key physical features.",
+        "Whether the spatial composition is concretely set up, including viewpoint, framing, placement in the scene, and how the fused object relates to its surroundings.",
+        "Whether material, texture, color, and lighting are explicitly visualized so the image has renderable surface qualities instead of only a named mood or idea.",
+        "Whether the described visual details are internally consistent, with no conflicts in scale, style, lighting, or physical logic that would make the image hard to realize."
+      ]
+    }
+  }
+}

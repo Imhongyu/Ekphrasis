@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "oblivion" and "symbolism" into one unified visual idea and image description.
+
+Core Idea:
+A lone, wispy thread represents the fragile bridge between oblivion and symbolism, severed by a pair of broken scissors.
+
+Visual Description:
+In the crisp, white background, a delicate, silver thread hangs loose, suspended between a pair of rusted, old-fashioned scissors. The scissors' blades are snapped apart, with one blade lying on the ground, its tip pointing towards the thread, while the other blade is stuck in the ground nearby, as if it had been yanked away with great force. The thread itself is frayed and unraveling, with a few loose ends trailing off into the distance. The scissors' handles are worn and rough, with a patina of rust forming on the metal.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

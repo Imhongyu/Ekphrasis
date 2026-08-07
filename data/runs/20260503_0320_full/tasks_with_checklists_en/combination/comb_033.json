@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_033",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "exportability | carmaker",
+    "distance": "0.795145"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea keeps both source concepts recognizable, especially preserving the identity of a carmaker rather than turning it into a generic factory, vehicle, or transport object.",
+        "Whether exportability is integrated as an inherent property or function of the same entity, rather than appearing as a separate label, icon, package, or shipping scene attached to it.",
+        "Whether the fusion is structural or functional instead of merely decorative or symbolic, meaning the two concepts jointly shape what the entity is or does.",
+        "Whether the result reads as one unified entity, not as two objects simply placed together, layered, or glued into a composite.",
+        "Whether the connection between exportability and carmaker is conceptually direct rather than based only on a shallow shared trait or a loose business or industrial association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused exportability-carmaker entity itself is described concretely, with its shape, structure, and visible parts specified rather than only naming the two source concepts separately.",
+        "Whether the description gives enough visual form detail to draw the fused object without guessing, including proportions, silhouette, surface features, orientation or pose, and any distinctive design elements.",
+        "Whether the scene includes clear spatial composition, including viewpoint, framing, and the arrangement of the fused object relative to other elements or the background.",
+        "Whether color, lighting, and material or texture are concretely expressed and internally consistent, so the image can be rendered without contradictions or vague mood words standing in for actual visual cues."
+      ]
+    }
+  }
+}

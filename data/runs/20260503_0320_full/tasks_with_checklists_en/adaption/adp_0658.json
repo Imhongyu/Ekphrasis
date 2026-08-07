@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0658",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design a series of twelve dialect posters, using the fun aspects of Hengyang dialect as the entry point, combining dialect homophones with illustrations to showcase regional cultural symbols.",
+    "constraints": "1. Design a series of twelve dialect posters\n2. Use the fun aspects of Hengyang dialect as the entry point"
+  },
+  "constraints": "1. Design a series of twelve dialect posters\n2. Use the fun aspects of Hengyang dialect as the entry point",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly supports a 12-poster series structure, with each poster functioning as one coherent part of the set rather than as a single standalone image.",
+        "Whether the core communication relies on Hengyang dialect itself, rather than only generic local culture or ordinary Mandarin text, so the regional linguistic identity is central.",
+        "Whether the concept genuinely combines dialect homophones with illustration in the visual logic, instead of only adding dialect words as captions or using illustrations unrelated to the language play.",
+        "Whether the idea uses the dialect’s funny and interesting quality as the entry point while still clearly expressing Hengyang regional cultural symbols, rather than drifting into a broader folklore or city-promotion theme."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the entire intended image concretely, including the central subject, what is visibly present in the scene, and the key brief-required elements that should actually appear on the canvas.",
+        "Whether the main subject is visually specified enough to draw, with concrete details such as form, pose, proportions, appearance, and distinguishing features rather than leaving the reader to invent them.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial arrangement, scale relationships, and what is foregrounded or backgrounded.",
+        "Whether the image’s look is rendered through concrete visual cues, such as color palette, lighting, material or texture, and atmosphere shown through visible details rather than merely named as mood words."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:58",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_062",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "lectern | pool table",
+    "distance": "0.733986"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the lectern and pool table are genuinely fused into one continuous object, rather than merely placed side by side, stacked, or attached as separate parts.",
+        "Whether both source objects remain recognizably present in the final concept, instead of one being absorbed or erased by the other.",
+        "Whether the result reads as a single coherent entity with integrated structure or function, rather than as two distinct objects awkwardly joined together.",
+        "Whether the fusion is based on meaningful structural or functional correspondence between lectern and pool table parts, rather than on superficial shared traits or surface decoration."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused lectern-pool table is presented as one integrated object with a clearly described merged form, rather than merely mentioning the lectern and pool table separately.",
+        "Whether the description gives enough visual structure to picture the object’s proportions, silhouette, viewpoint, and spatial arrangement, including height, width, angles, and base or leg structure.",
+        "Whether the description concretely specifies the color, material, and surface texture of the fused entity and any key parts, so the image can be rendered without inventing details.",
+        "Whether the description avoids internal visual contradictions and unsupported vagueness, such as conflicting size, placement, or lighting cues, or abstract mood words not backed by visible details."
+      ]
+    }
+  }
+}

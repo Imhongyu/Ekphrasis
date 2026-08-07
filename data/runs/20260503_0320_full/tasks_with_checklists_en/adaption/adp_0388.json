@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0388",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design a comprehensive communication campaign for the international animal protection organization PETA. Tasks include print materials and outdoor advertising. The creative work must cover multiple media and formats, and the integrated marketing campaign requires a unified creative concept across channels.",
+    "constraints": "1. Design a comprehensive communication campaign for the international animal protection organization PETA\n2. Tasks include print materials and outdoor advertising"
+  },
+  "constraints": "1. Design a comprehensive communication campaign for the international animal protection organization PETA\n2. Tasks include print materials and outdoor advertising",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly centers on PETA’s animal protection advocacy rather than generic animal, environmental, or purely emotional expression?",
+        "Whether the visual itself can directly communicate the stance or appeal, so viewers can understand the campaign’s main message without extra explanation?",
+        "Whether the creative concept maintains consistency across integrated communications, allowing the same idea to run through both print materials and outdoor advertising without each channel saying something different?",
+        "Whether the message is suitable for outdoor and print use, remaining effective at a glance and not relying on long copy, interaction, or expression only suited to online media?",
+        "Whether the concept still works for an international audience, avoiding reliance on local jokes, language-specific puns, or niche background knowledge only a small group would understand?"
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the main visual elements concretely enough to picture them, including the subject’s form, appearance, pose or action, and any defining details the illustrator would otherwise have to invent.",
+        "Whether the idea specifies the overall image composition clearly enough to guide drawing, such as framing, viewpoint, spatial arrangement, scale relationships, and what is placed in the foreground or background.",
+        "Whether the description covers the image’s concrete visual surface qualities, especially color palette, lighting, and material or texture, instead of leaving those aspects vague or implied.",
+        "Whether the brief-required elements of the intended image are all actually shown in visual terms, rather than only being named abstractly or explained as a concept.",
+        "Whether the visual details are internally consistent, with no contradictions in scene setting, lighting, style, scale, or other observable features that would make the image hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:48",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

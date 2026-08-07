@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_072",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "cleanser | meal",
+    "distance": "0.769208"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the cleanser and meal are truly merged into one object, rather than simply placed side by side, stacked, or attached to each other.",
+        "Whether both source objects remain recognizable in the final concept, with each contributing something essential to the fused entity instead of one disappearing.",
+        "Whether the fusion is based on a meaningful structural or functional connection, rather than only a shared color, shape, or other surface trait.",
+        "Whether the result reads as a single coherent hybrid with unified form and purpose, rather than a loose assembly of separate parts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused cleanser-and-meal entity itself is concretely depicted so the reader can directly see what the combined object looks like, rather than only seeing the two source objects described separately.",
+        "Whether the fused entity’s shape, structure, proportions, connected parts, and other key visible details are specific enough to guide a drawing.",
+        "Whether the composition and spatial relationships are clearly described, including the subject’s position, viewpoint, depth, size relationships, and any background elements.",
+        "Whether sufficient color, material, and lighting information is provided, such as transparency, metallicity, plasticity, glossiness, wetness, matte finish, and light direction or temperature.",
+        "Whether the description avoids contradictions and unsupported abstract wording, and instead provides coherent, visual, and imageable details."
+      ]
+    }
+  }
+}

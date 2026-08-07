@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_005",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "bronze",
+    "Sample2": "spear"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still clearly reads as a spear, with the essential weapon form preserved enough to identify it as a spear rather than some other bronze object.",
+        "Whether the spear is actually made of bronze rather than merely bronze-colored, bronze-patterned, or made from a different material that only imitates bronze.",
+        "Whether bronze’s physical behavior meaningfully shapes the spear’s form, such as appearing cast, solid, heavy, rigid, or metal-formed in a way that reflects bronze as the constitutive material rather than a surface treatment.",
+        "Whether bronze is integrated as the spear itself rather than added on as decoration, so the bronze is not just separate ornaments, attachments, or accents glued onto an otherwise unchanged spear."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the bronze spear is described with enough concrete detail to sketch it, including its head shape, shaft thickness, proportions, edges, joins, wear, and bronze-specific surface features such as patina, oxidation, cast seams, or polished highlights.",
+        "Whether the description explains how the spear is visually presented in space, including whether it is shown as a single object or in use, its angle or viewpoint, framing, orientation, and what surrounds or supports it.",
+        "Whether the image’s material appearance is made visible through specific color, light, and texture cues such as warm bronze tones, green verdigris, reflective edges, tarnished patches, or rough cast-metal texture.",
+        "Whether any intended mood or atmosphere is built from observable visual details rather than only named with abstract words, using lighting, surface condition, and setting instead of just saying “dramatic,” “ancient,” or “mysterious.”",
+        "Whether the description avoids internal visual contradictions, such as incompatible lighting, mutually exclusive material effects, or details that conflict with the spear’s form and bronze construction."
+      ]
+    }
+  }
+}

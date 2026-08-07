@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "foulness" into a visual idea and image description.
+
+Core Idea:
+A rotten, overripe fruit.
+
+Visual Description:
+The image depicts a maggot-infested, dark purple mango with dry, withered skin. The fruit's once-smooth surface is now cracked and shriveled, with dark green veins visible beneath. A few live maggots burrow through the fruit's pulp, their translucent bodies glowing in the dim light. The background is a faded, dirty white, with a few scattered, torn leaves and a fine layer of dust.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

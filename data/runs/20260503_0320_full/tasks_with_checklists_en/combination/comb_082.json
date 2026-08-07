@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_082",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "life jacket | sternum",
+    "distance": "0.769300"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both a life jacket and a sternum remain recognizable in the fused entity, rather than one source disappearing.",
+        "Whether the two sources are truly merged into one object, instead of being merely placed side by side, stacked, or attached as separate pieces.",
+        "Whether the sternum contributes to the entity’s structure or function, rather than appearing only as decoration, texture, or a printed motif on the life jacket.",
+        "Whether neither source is reduced to a minor detail or token accent while the other does all the conceptual work.",
+        "Whether the connection between life jacket and sternum is direct and meaningful, rather than based only on a superficial shared shape, color, or loose chest association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused life jacket–sternum is presented as one concrete integrated object, rather than only describing the two source objects separately.",
+        "Whether the fused entity’s actual form is clearly specified — including shape, structure, proportions, and the way the life-jacket features merge with the sternum-like core — so an illustrator could sketch it without inventing the design.",
+        "Whether the description gives enough spatial and compositional information, such as viewpoint, framing, placement, and relation to any surrounding elements, to locate the object visually.",
+        "Whether color, lighting, and material or texture are stated concretely enough to render the image, instead of being left vague or purely abstract.",
+        "Whether any mood or atmosphere is supported by visible cues in the scene, rather than only asserted with evaluative words like “eerie,” “powerful,” or “beautiful.”"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0324",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design creative holiday-themed wallpapers as promotional posters, requiring deep exploration of holiday cultural connotations, covering multiple holiday nodes, with the goal of achieving high likes and saves on platforms like Xiaohongshu and Huaban.",
+    "constraints": "1. Design creative holiday-themed wallpapers as promotional posters\n2. Deeply explore the cultural connotations of the holidays"
+  },
+  "constraints": "1. Design creative holiday-themed wallpapers as promotional posters\n2. Deeply explore the cultural connotations of the holidays",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly combines a festival-themed wallpaper with a communication poster, rather than functioning as only a decorative festival image or a standalone wallpaper.",
+        "Whether the design genuinely explores the cultural meaning of the festivals by reflecting origins, customs, seasonal significance, or emotional value, rather than merely stacking festival symbols and keywords.",
+        "Whether the concept covers multiple festival moments and forms a series-like expression across different festivals, rather than focusing on only one festival.",
+        "Whether the overall concept is suitable for sharing and saving on platforms like Xiaohongshu and Huaban, naturally supporting high-like and high-save behavior rather than feeling like a print poster or long-form explainer.",
+        "Whether the visual idea itself can make the educational and cultural communication intent immediately clear even without extra text, rather than relying on titles or copy to explain it."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea presents the entire intended image concretely, including the main subject, what it is doing or how it is posed, and the key visible elements that make the scene immediately drawable.",
+        "Whether the spatial composition is specified enough to see the picture, such as viewpoint, framing, relative placement of major elements, foreground/background, and where the viewer’s eye should go.",
+        "Whether the description gives concrete visual attributes rather than vague impressions, including specific colors, materials, textures, shapes, and distinctive details instead of only abstract or evaluative language.",
+        "Whether lighting and atmosphere are built through visible cues, for example a specific light source, direction, intensity, time of day, shadows, haze, or environmental signs, rather than merely naming a mood.",
+        "Whether the visual details are internally consistent and renderable together, with no contradictions in scale, style, lighting, or physical properties that would prevent a coherent image from being pictured."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:44",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

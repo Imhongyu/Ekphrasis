@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0644",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design a complete brand VI visual identity system for an AI image generation tool, including logo application schemes on different backgrounds, standard color value specifications, extended design of auxiliary graphics, material and texture indications, and application scenarios such as business cards, envelopes, and tote bags. Requires commercial photography-level lighting and texture performance, with a starting period of 2 weeks, achievable within 2 hours with AI assistance.",
+    "constraints": "1. Requires precise editing capability, supporting region-level modifications\n2. Maintain lighting and shadow continuity"
+  },
+  "constraints": "1. Requires precise editing capability, supporting region-level modifications\n2. Maintain lighting and shadow continuity",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept focuses on a complete brand VI visual identity system rather than only a single logo or one brand poster, covering logo, standard colors, auxiliary graphics, material textures, and standardized presentation methods.",
+        "Whether the design explicitly considers logo applications on different backgrounds and maintains recognition stability instead of providing only a static brand graphic on one default background.",
+        "Whether the result truly supports the practical use of the AI image generation tool, including region-level editing logic and smooth light-and-shadow continuity, rather than stopping at a purely aesthetic brand mood.",
+        "Whether the brief’s specified application materials and scenarios, such as business cards, envelopes, and tote bags, are covered instead of shifting to unrelated promotional illustrations, app interfaces, or generic packaging concepts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, with the main subject, setting, and any brief-required visual elements described as visible things rather than as an abstract idea or theme.",
+        "Whether the composition is clearly specified, with enough information about framing, viewpoint, spatial layout, scale, and relative placement of elements to let someone draw the scene without guessing.",
+        "Whether the image has renderable appearance details, with color palette, lighting, and material or texture cues concrete enough that the visual surface of the scene can be imagined and depicted.",
+        "Whether the mood is built through visual cues instead of just named, with atmosphere supported by observable details like light quality, weather, posture, environment, or color rather than only labels such as “eerie,” “warm,” or “dramatic.”",
+        "Whether the visual details are internally consistent, with the described subject, setting, lighting, scale, and style not conflicting in ways that would make the image hard to realize."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:58",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

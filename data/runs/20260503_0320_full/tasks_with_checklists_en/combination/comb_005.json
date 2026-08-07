@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_005",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "ambiance | seediness",
+    "distance": "0.715348"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether ambiance and seediness are both integrated into the same entity’s core form or function, rather than one merely decorating or surrounding the other.",
+        "Whether both source concepts remain recognizable in the result, so neither ambiance nor seediness is effectively lost or overwritten.",
+        "Whether the result reads as one unified visual entity, rather than two separate objects, a collage, or a simple side-by-side pairing.",
+        "Whether the connection between ambiance and seediness is structural or functional, rather than based only on a superficial shared trait, mood cue, or visual resemblance."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely described as one merged visual object, with identifiable form, structure, proportions, and material qualities, rather than only describing ambiance and seediness as separate source concepts.",
+        "Whether the description gives enough visual composition information, such as framing, viewpoint, placement, and the relationship between the fused entity and its surroundings, so an illustrator would know how to lay out the image.",
+        "Whether the mood is made visible through concrete scene cues, such as grime, dampness, clutter, peeling surfaces, dim fixtures, haze, or other texture and light details, instead of merely naming an atmosphere like \"gritty\" or \"moody.\"",
+        "Whether the visual details are internally consistent and physically compatible, with no clashes in scale, style, material, or lighting that would make the fused image hard to render clearly."
+      ]
+    }
+  }
+}

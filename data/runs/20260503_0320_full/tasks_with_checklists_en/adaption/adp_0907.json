@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0907",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Create original monster companion character illustrations for OPPO ColorOS Kids Space (a product for children aged 3-12), including complete story settings such as the monster's appearance design, personality traits, favorite food, and hobbies. Winning entries will be recreated by ColorOS designers and ultimately integrated into various usage scenarios within the Kids Space app.",
+    "constraints": "1. Must include complete story settings such as the monster's appearance design, personality traits, favorite food, and hobbies\n2. Winning entries will be recreated by ColorOS designers and ultimately integrated into various usage scenarios within the Kids Space app"
+  },
+  "constraints": "1. Must include complete story settings such as the monster's appearance design, personality traits, favorite food, and hobbies\n2. Winning entries will be recreated by ColorOS designers and ultimately integrated into various usage scenarios within the Kids Space app",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is centered on a friendly \"monster partner\" for OPPO ColorOS children’s space, rather than drifting into a generic monster, animal, or unrelated character concept.",
+        "Whether the concept explicitly includes all required story elements: appearance design, personality traits, favorite food, and hobbies, forming a complete character setting.",
+        "Whether the character positioning and style are appropriate for children ages 3–12, avoiding adult, scary, overly complex, or hard-to-understand framing.",
+        "Whether the idea is suitable for later adaptation into multiple in-app usage scenarios by ColorOS designers, rather than being locked into one single scene or one-off illustration."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the entire intended image concretely, including the main subject, any brief-required elements, and the specific visual details needed to actually picture them rather than only naming the concept.",
+        "Whether the composition is clearly visualized, with enough information about framing, viewpoint, spatial layout, relative placement, scale, and foreground/background relationships for an illustrator to start drawing.",
+        "Whether the image’s appearance is grounded in concrete visual cues, including color palette, lighting, and material or texture details, instead of relying on abstract mood words or evaluative language.",
+        "Whether the described visual details are internally consistent, so that the subject, setting, lighting, scale, and style do not contradict one another or force the reader to resolve incompatible cues."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:04",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Design and build the 2026 West Plaza Slow Flash Block for Taiyuan Mixc. The core task is to plan and execute the overall West Plaza Slow Flash Block with the theme 'WEST PARK 7.0'. The scope of services includes theme creative planning, KV design, theme atmosphere area creation, material production, transportation, on-site installation, and recycling. Qualification requirements: at least 2 signed or completed art installation projects in the past 2 years.
+
+Core Idea:
+A monumental open-air greenhouse-pavilion blooms across the West Plaza, its translucent geodesic shell cracked open to release oversized fabric flora and suspended drifting seed-sculptures over a winding boardwalk.
+
+Visual Description:
+A static frame shows the West Plaza centered on a 7-meter-tall geodesic dome with milky polycarbonate triangular panels framed in matte sage-green aluminum, its top hemisphere hinged open like a blooming bud. Spilling outward are oversized fabric tulips, ferns, and monstera leaves in dusty coral, butter yellow, and moss green, anchored to powder-coated white steel stems. Translucent acrylic "seed pods" hang on thin steel cables above a curving light-oak plank boardwalk that loops through the installation. A bold ivory archway at the entrance carries embossed sans-serif lettering reading "WEST PARK 7.0" with a small Mixc logo. Scattered cream pebble-shaped seating in matte resin dots the boardwalk. Behind, a low hedge wall of preserved reindeer moss forms a soft green horizon line.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

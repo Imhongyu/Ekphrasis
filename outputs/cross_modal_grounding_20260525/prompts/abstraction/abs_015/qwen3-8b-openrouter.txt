@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "accomplishment" into a visual idea and image description.
+
+Core Idea:
+A spiral staircase made of stacked puzzle pieces, each piece representing a completed task, leading to a glowing summit where a single golden key is held aloft.
+
+Visual Description:
+A spiral staircase constructed from interlocking puzzle pieces, each a different color, rises into a dark sky. The steps are made of polished wood with metallic edges. At the summit, a glowing golden key is held by a translucent, humanoid figure made of light. The key emits a soft amber glow. Below, the puzzle pieces are arranged in a circular pattern, some partially assembled, others scattered. The atmosphere is serene, with subtle shadows casting from the staircase. The figure's face is hidden, but its arms are outstretched toward the key. The background is a deep indigo with faint constellations.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

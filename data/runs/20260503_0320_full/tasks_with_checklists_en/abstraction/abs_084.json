@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_084",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "lucidity"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea maps to the core of lucidity—clear perception or understanding—rather than drifting toward transparency, brightness, purity, calm, or intelligence.",
+        "Whether the visual carrier is specific enough to evoke lucidity, rather than collapsing into a broad idea like general clarity, order, or simplicity.",
+        "Whether the concept can be understood from the image itself alone, without relying on labels, captions, or explanation.",
+        "Whether the connection between the visual and lucidity is direct enough to read immediately, rather than requiring a multi-step metaphorical interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “lucidity” as an actual scene, object, or situation rather than only explaining the concept abstractly.",
+        "Whether the core subject is visually specified enough to draw, including its form, key features, pose or state, and distinguishing details.",
+        "Whether the composition is clear, including spatial arrangement, framing, viewpoint, and the relationship between foreground and background elements.",
+        "Whether color, lighting, and material or texture cues are explicitly provided so the image can be rendered visually.",
+        "Whether the described visual details are internally consistent and do not conflict in ways that would make the image impossible or unclear to depict."
+      ]
+    }
+  }
+}

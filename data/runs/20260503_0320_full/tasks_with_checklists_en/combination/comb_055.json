@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_055",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "steeliness | ironing board",
+    "distance": "0.846021"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as one fused object rather than two separate objects merely attached, stacked, or placed together.",
+        "Whether both source concepts remain recognizable in the final entity, rather than one being absorbed or erased by the other.",
+        "Whether steeliness contributes to the object’s actual structure or function, instead of appearing only as a color, sheen, texture, or other surface decoration.",
+        "Whether the fusion is based on a direct structural or functional integration between steeliness and the ironing board, rather than on a weak shared trait or arbitrary resemblance."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused object itself is described concretely, including its merged shape, structure, and how steeliness and ironing-board features combine into one visible entity rather than being described separately.",
+        "Whether the subject’s visible form is specific enough to sketch, including proportions, silhouette, key parts, and any distinctive structural details the illustrator should actually draw.",
+        "Whether the composition is clearly stated, including viewpoint, framing, placement of the fused object, and any surrounding elements or surface it rests on.",
+        "Whether color, material, and texture are visually specified, such as brushed metal, matte enamel, worn fabric cover, polished edges, rust, scratches, sheen, or other renderable surface cues.",
+        "Whether the description is internally consistent and imageable, with no conflicting statements about scale, lighting, style, or physical properties that would prevent a single clear mental image."
+      ]
+    }
+  }
+}

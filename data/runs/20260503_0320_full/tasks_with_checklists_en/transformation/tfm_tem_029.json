@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_029",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "ancient-buried lithified",
+    "Sample2": "kettle"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object remains recognizable as a kettle through preserved kettle-defining cues, rather than becoming an unidentifiable lump or generic fossil.",
+        "Whether the transformation clearly reads as ancient-buried and lithified, such as mineralized, stone-like, or sediment-embedded, rather than merely old, rusty, dusty, or weathered.",
+        "Whether the kettle’s underlying form or material is substantially altered by the temporal state, such as being replaced by rock, compressed by burial, or fossilized in sediment, instead of only receiving a surface patina.",
+        "Whether the idea presents the kettle in one transformed state rather than as a story across time, an excavation scene, or multiple stages of change."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the kettle’s transformed ancient-buried lithified state is shown concretely through visible changes to its form, surface, and structural condition rather than only being labeled as such.",
+        "Whether the scene’s composition is clear enough to picture, including how much of the kettle is exposed, how deeply it is buried, its orientation, and the surrounding ground or strata.",
+        "Whether the description gives concrete visual cues for material, color, and texture, such as stone-like crust, sediment layers, erosion marks, muted earth tones, or other renderable surface details.",
+        "Whether any atmosphere or time-deepening effect is conveyed through visible evidence rather than abstract wording, and whether those details remain internally consistent with a kettle buried and lithified over time."
+      ]
+    }
+  }
+}

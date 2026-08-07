@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_022",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "translucence",
+    "Sample2": "cymbal"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object remains clearly identifiable as a cymbal, preserving core cues like its circular disc form, central mounting area, and percussion-instrument identity.",
+        "Whether translucence is treated as the cymbal’s actual constitutive material, rather than as a color filter, texture, or finish applied to an otherwise ordinary cymbal.",
+        "Whether the translucent material meaningfully shapes the cymbal’s form or structure, so the object feels rebuilt by the property of translucence rather than only visually labeled as translucent.",
+        "Whether translucence is integrated throughout the cymbal’s body rather than added as separate transparent pieces or decorative overlays, so it reads as a material transformation instead of an attachment."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed cymbal is described with concrete visual details that make its translucence visible, such as silhouette, thickness, edge clarity, internal glow, refraction, or see-through areas.",
+        "Whether the image composition is specified clearly enough to draw the scene, including viewpoint, framing, placement of the cymbal, and nearby elements or background arrangement.",
+        "Whether the description gives concrete material, color, and lighting cues instead of only mood words, such as glassy, milky, prismatic, backlit, rim-lit, shadowed, or color-shifted surfaces.",
+        "Whether the wording stays visually specific rather than abstract or decorative, describing what is actually seen rather than generalized ideas like elegant, ethereal, or beautiful.",
+        "Whether the visual details are internally consistent, with the cymbal’s translucence, reflections, illumination, and surrounding environment not contradicting one another."
+      ]
+    }
+  }
+}

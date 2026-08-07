@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a set of highly visually impactful AIGC posters for an international environmental organization, using AI technology to achieve high-precision image fusion, transforming consumer products into images of threatened animals to form a strong metaphor, with the theme of the "hidden cost" of industrial production on animal habitats, to enhance communication efficiency.
+
+Core Idea:
+Consumer products are digitally fused with the bodies of endangered animals, revealing the hidden cost of industrial production on natural habitats through a stark visual metaphor.
+
+Visual Description:
+A close-up of a plastic bottle fused with the body of a sea turtle, its shell textured with the bottle’s ridges. The turtle’s eyes are replaced by the bottle’s cap, glowing faintly with a synthetic light. Behind it, a blurred factory chimney spews a dark, oily mist. The background shows a fragmented forest, with trees morphed into cardboard boxes and plastic bags. The color palette is muted blues and grays, interrupted by the bright, artificial yellow of the bottle. The turtle’s flippers are wrapped in tangled wires, and its tail is partially replaced by a spout from a water bottle. The overall mood is eerie and unsettling.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

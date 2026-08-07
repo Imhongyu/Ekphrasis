@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_090",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "dander | stem cell",
+    "distance": "0.796339"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both dander and stem cell remain recognizable in the final entity, rather than one source being lost or overwritten by the other.",
+        "Whether the two sources are fused into a single unified form, rather than merely placed side by side, stacked, or loosely attached.",
+        "Whether the fusion is structural or functional, with each source contributing to the entity’s form or role, rather than one source acting only as decoration or surface patterning.",
+        "Whether the connection between dander and stem cell reflects a meaningful conceptual or structural correspondence, rather than only a superficial shared trait such as color, texture, or shape."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused result is shown as a single concrete hybrid entity with visible form, structure, and material qualities, rather than only describing dander and stem cells as separate source objects.",
+        "Whether the core subject’s shape, proportions, surface features, and transformation details are specific enough that an illustrator would not need to invent the main design.",
+        "Whether the description clearly establishes composition and spatial arrangement, including viewpoint, framing, placement, and how the fused entity sits in the scene.",
+        "Whether color, lighting, and texture or material are explicitly described in visual terms instead of being left as abstract or generic impressions.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, style, lighting, or material behavior, and whether any mood is supported by visible cues rather than just named."
+      ]
+    }
+  }
+}

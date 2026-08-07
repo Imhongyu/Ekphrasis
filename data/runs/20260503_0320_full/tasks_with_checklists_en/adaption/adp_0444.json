@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0444",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Participate in the 2025 Zhejiang Love Public Interest Campaign Call for Entries, requiring the design of an IP image that reflects Red Cross elements and Zhejiang cultural characteristics, with submission of three-view drawings and design descriptions. The call period is from April to June 30, 2025.",
+    "constraints": "1. Each participant may submit no more than 3 works, and the copyright of the works must be clear\n2. No advertising may be embedded"
+  },
+  "constraints": "1. Each participant may submit no more than 3 works, and the copyright of the works must be clear\n2. No advertising may be embedded",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the IP design takes red cross public-interest communication as its core function rather than becoming a generic cartoon mascot.",
+        "Whether the character concept and visual logic directly integrate red cross elements and Zhejiang cultural characteristics instead of relying only on the name, explanation text, or later added interpretation.",
+        "Whether the concept can be naturally developed into the required deliverables, including clear front, side, and back views plus a design explanation, rather than remaining a single concept image or scene-based idea.",
+        "Whether the proposal is original and independent enough to support clear authorship and clean submission, without borrowing existing commercial characters or introducing advertising elements."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject, composition, color, lighting, and other brief-critical visual elements, well enough that an illustrator could begin rendering it without making major design decisions.",
+        "Whether the main subject is visually specified rather than merely named or interpreted, with enough detail about form, pose, scale, distinguishing features, and materials or textures to make the subject drawable.",
+        "Whether the spatial composition is clearly described, including framing, viewpoint, placement of elements, and their relative arrangement in the scene, rather than leaving the layout to the reader’s imagination.",
+        "Whether the image’s color, lighting, and surface qualities are concretely described instead of being replaced by abstract mood words or vague evaluative language.",
+        "Whether the description’s visual details are internally consistent, with no clashes in lighting, setting, scale, or style that would make the image impossible or ambiguous to visualize."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:50",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

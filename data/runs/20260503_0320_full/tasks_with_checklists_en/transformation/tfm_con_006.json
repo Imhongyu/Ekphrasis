@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_006",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "swamp",
+    "Sample2": "beet"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the swamp is actively transforming the beet rather than merely serving as a background scene for an unchanged beet.",
+        "Whether swamp-specific conditions like mud, waterlogging, decay, buoyancy, or amphibious ecology visibly change the beet’s form or function.",
+        "Whether the result still reads as a beet after the transformation instead of becoming an unrecognizable generic swamp organism or object.",
+        "Whether the idea avoids replacing the beet with a native swamp thing that already belongs to the context, rather than transforming the beet itself."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the beet is concretely visualized as the object being transformed by the swamp context, with shape, surface, growth, damage, or deformation an illustrator can directly depict.",
+        "Whether the relationship between the beet and the swamp is shown through clear spatial composition, such as being half-submerged in mud, surrounded by reeds, or tangled with roots.",
+        "Whether the description supplies enough concrete visual details to render the image without guessing, including form, color, texture, lighting, and distinctive surface features.",
+        "Whether the mood or atmosphere is built through visible cues instead of only being named, such as mist, murky water, decay, shadow, or sickly green tones.",
+        "Whether the visual details are internally consistent and compatible, so lighting, environment, scale, and material cues do not conflict or make the image impossible to picture."
+      ]
+    }
+  }
+}

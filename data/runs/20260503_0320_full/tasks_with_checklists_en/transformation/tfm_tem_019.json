@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_019",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "crumbled-fragmented",
+    "Sample2": "bird"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the bird’s body is actually broken into crumbly or fragmented parts, rather than remaining an intact bird with only surface aging, dust, or cracking.",
+        "Whether the fragmentation reads as a time-based state of the bird itself, instead of generic damage, injury, collapse, or breakage from an external event.",
+        "Whether the bird is still recognizable as a bird despite the crumbled-fragmented transformation, so the source object is preserved.",
+        "Whether the idea presents the bird as a single transformed state, rather than a before/after sequence or a narrative of the bird crumbling over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the bird in its crumbled-fragmented temporal state is described with concrete visible structure, including what remains intact, what has broken off, how the fragments are arranged, and what the altered silhouette looks like.",
+        "Whether the description gives enough scene composition to visualize the image, including framing, viewpoint, placement of the bird relative to the background or other elements, and the spatial relationship among fragments.",
+        "Whether the material and surface condition are made visually explicit, including texture, color, surface damage, erosion, dusting, cracks, edges, or other cues that help an illustrator render the transformed form.",
+        "Whether the description builds a clear visual atmosphere through observable cues rather than labels alone, using lighting, contrast, environment, or surrounding details instead of only emotional descriptors.",
+        "Whether the visual details are internally consistent and drawable together, so the bird’s transformed state, scale, pose, lighting, and material cues do not conflict or leave major parts implied but unspecified."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_033",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "stalemate"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual centers on two opposing forces that are mutually blocking each other, so the lack of progress comes from their interaction rather than from a single obstacle or accident.",
+        "Whether the image makes the sides feel evenly matched or balanced, preserving the sense of an unresolved tie rather than a one-sided defeat, dominance, or rescue.",
+        "Whether the idea reads as stalemate specifically—an active impasse with no possible advance—rather than a broader adjacent concept like generic conflict, indecision, delay, or simple stillness.",
+        "Whether the concept is communicated through the visual scene itself, without relying on text, labels, symbolic naming, or explanation to make the stalemate meaning clear."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete visible scene, object, or situation that can physically carry the idea of stalemate, rather than only explaining the concept’s meaning.",
+        "Whether the central subject is specified closely enough in form, pose, state, and key visible features that an illustrator would not need to invent the main visual details.",
+        "Whether the spatial composition is clear, including arrangement, relative positions, framing, and viewpoint, instead of leaving the layout vague.",
+        "Whether the description provides enough rendering cues such as color, lighting, material, or texture to make the image concretely drawable, rather than relying on mood words alone.",
+        "Whether the visual details are internally consistent, with no contradictions in scene logic, scale, style, or lighting that would make the image hard to visualize."
+      ]
+    }
+  }
+}

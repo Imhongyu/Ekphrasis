@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_056",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "digestion"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows digestion as a process of breaking down and transforming food inside the body, rather than just eating, chewing, or a stomach-related object.",
+        "Whether the image stays specific to digestion instead of drifting to a neighboring or broader concept such as hunger, nutrition, metabolism, or elimination.",
+        "Whether the concept can be understood from the visual alone, without relying on labels, arrows, captions, or verbal explanation.",
+        "Whether the chosen visual carrier maps to digestion directly, rather than through a long metaphorical chain or an overly abstract symbolic substitute."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of digestion, such as a specific scene, object, or body-related situation that can actually be drawn.",
+        "Whether the central visual subject is specified with enough detail, including form, state, pose or action, scale, and other key features needed to visualize it without invention.",
+        "Whether the image layout is visually reconstructable, with composition, viewpoint, spatial relationships, and the placement of important elements in the frame clearly described.",
+        "Whether the rendering cues are concrete and usable, including color, lighting, material or texture, and atmosphere that produce visible imagery rather than vague metaphorical wording."
+      ]
+    }
+  }
+}

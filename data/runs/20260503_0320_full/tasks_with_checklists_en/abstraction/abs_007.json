@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_007",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "letdown"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea depicts letdown specifically as disappointment after hope or anticipation, rather than as sadness, frustration, or general failure.",
+        "Whether the visual alone makes the expected uplift followed by emotional drop readable without text or explanation.",
+        "Whether the chosen visual carrier suggests diminished promise, deflation, or unrealized expectation instead of only generic negativity, damage, or emptiness.",
+        "Whether the idea avoids an overused broad symbol and instead points distinctly to the feeling of letdown."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea presents a concrete physical carrier of \"letdown\"—such as a specific scene, object, or situation that can actually be drawn—rather than only explaining the concept metaphorically.",
+        "Whether the core subject is visually specified enough to illustrate without guesswork, including its form, pose or state, size, and distinguishing features.",
+        "Whether the composition is clear, showing the spatial arrangement, framing, viewpoint, and relationship between the main elements.",
+        "Whether the rendering cues are concrete, including color, lighting, and material or texture details that help a viewer actually picture the image.",
+        "Whether the description builds the intended atmosphere through visible details and keeps those details consistent instead of merely naming a mood or mixing incompatible visual conditions."
+      ]
+    }
+  }
+}

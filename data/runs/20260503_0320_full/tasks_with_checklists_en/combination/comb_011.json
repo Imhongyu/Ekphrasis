@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_011",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "heartlessness | hope",
+    "distance": "0.759307"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea forms one single entity in which heartlessness and hope are structurally integrated, rather than appearing as two separate objects placed together or attached.",
+        "Whether both source concepts remain recognizable in the fused result, so neither heartlessness nor hope is lost, replaced, or reduced to an incidental detail.",
+        "Whether the fusion is based on a meaningful structural or functional merge between the two concepts, rather than a shallow shared feature like color, shape, or surface decoration.",
+        "Whether the combined entity avoids single-source dominance, meaning one concept does not overpower the other so completely that the result effectively reads as only heartlessness or only hope."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused heartlessness-and-hope entity itself is concretely described, including its merged form, structure, body parts, proportions, and material qualities, rather than only naming or separately describing the two source concepts.",
+        "Whether the image composition is visually specified well enough to sketch the scene, including framing, viewpoint, placement, scale, and the relationship between the fused entity and any surrounding elements.",
+        "Whether concrete render cues are included, such as color palette, lighting, texture, surface treatment, and other visible attributes that make the image directly drawable.",
+        "Whether the visual details are internally consistent, so the fused form, environment, lighting, and material descriptions do not conflict or require the reader to invent missing details."
+      ]
+    }
+  }
+}

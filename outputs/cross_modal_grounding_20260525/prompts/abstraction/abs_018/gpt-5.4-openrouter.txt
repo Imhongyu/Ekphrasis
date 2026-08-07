@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "empowerment" into a visual idea and image description.
+
+Core Idea:
+A solitary woman stands atop a snapped marionette crossbar, raising the severed strings overhead while the oversized wooden controller hangs uselessly behind her.
+
+Visual Description:
+At the center of the frame, a woman in a plain charcoal jumpsuit balances barefoot on a broken marionette crossbar made of pale splintered wood. Her right arm lifts a fistful of cut puppet strings; the black cords curl loosely above her head. Behind her, an oversized controller bar hangs tilted from two remaining cords, its varnished oak surface scratched and cracked. Several severed strings dangle around her shoulders and wrists without touching them. Her posture is upright and defiant, with her chin slightly raised and her feet planted wide on the fractured wood. Below her, the floor is a matte concrete slab scattered with short string fragments and tiny wood chips. A clean white wall fills the background, keeping every object sharply isolated.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

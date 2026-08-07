@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "common law" and "matrimony" into one unified visual idea and image description.
+
+Core Idea:
+A wooden judge's gavel features a long handle that splits and curls outward to form two seamlessly interlocking wedding bands at its base.
+
+Visual Description:
+A rich, dark brown mahogany judge's gavel rests diagonally across a sheet of cream-colored, heavily textured parchment paper. The solid, cylindrical head of the gavel sits near the top left, gleaming under a warm amber spotlight that highlights its glossy varnish. As the wooden handle extends toward the bottom right, the solid wood splits seamlessly into two thin, curved branches. These branches curl back on themselves to form two perfectly interlocking wooden wedding bands, maintaining the exact same polished wood grain as the gavel head. A crisp, dark shadow falls beneath the interlocking rings, emphasizing their three-dimensional overlap against the rough paper. Near the bottom edge of the parchment, slightly out of focus, sits a thick crimson wax seal pressed with a smooth, blank center, anchoring the composition.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

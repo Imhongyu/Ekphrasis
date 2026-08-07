@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0678",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design a collage-style creative visual system for the '#IdealBoyfriendMakeoverSeason' campaign, covering multiple touchpoints such as news feeds, posters, and landing pages. It should showcase men's diverse states across scenarios like work, home, daily life, and sports, using collage and overlay techniques to enhance layout depth and coherence.",
+    "constraints": "1. Adopt a collage-style design concept, involving mixed elements such as fonts, color blocks, illustrations, and graffiti"
+  },
+  "constraints": "1. Adopt a collage-style design concept, involving mixed elements such as fonts, color blocks, illustrations, and graffiti",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual clearly serves the communication goal of '#IdealBoyfriendMakeoverSeason' by showing men’s diverse states across work, home, daily life, and sports scenarios rather than staying at a generic theme of men, attractiveness, or makeover.",
+        "Whether the collage style functions as the core organizing logic of the composition, with typography, color blocks, illustrations, and doodles working together to build structure and layering instead of being stacked as isolated decorative elements.",
+        "Whether the concept can be extended consistently across multiple placements such as social feeds, posters, and landing pages while maintaining clear hierarchy and recognizable visual identity at different sizes and information densities.",
+        "Whether the overall expression fits the usage context and audience expectations of an activity-based digital campaign, attracting social and promotional audiences without drifting into unrelated directions such as a pure fashion editorial or purely illustrative style."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response presents the intended image concretely enough to picture it, rather than explaining its meaning or theme in abstract terms.",
+        "Whether the main subject is visually specific enough to draw or render without guesswork, including its form, pose or action, proportions, and distinguishing features.",
+        "Whether the spatial composition is clearly described, including framing, viewpoint or camera angle, relative placement of elements, and what appears in the foreground and background.",
+        "Whether the visual rendering cues are concretely covered, especially color, lighting, material or texture, and atmosphere, rather than merely named as moods or left implicit.",
+        "Whether the described visual details are internally consistent so the scene can be imagined as one coherent image without contradictory lighting, scale, style, or object relationships."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:57",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

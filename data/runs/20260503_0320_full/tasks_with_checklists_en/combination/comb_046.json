@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_046",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "egomania | papyrus",
+    "distance": "0.823106"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both egomania and papyrus remain clearly recognizable in the result, rather than one source disappearing or becoming too abstract to identify.",
+        "Whether the two sources are genuinely fused into one structure or function, instead of one merely decorating, labeling, or riding on the other.",
+        "Whether the concept reads as a single coherent entity, rather than two separate objects or symbols awkwardly attached together.",
+        "Whether the linkage between egomania and papyrus is conceptually grounded in their actual properties, not just a superficial shared trait like “old,” “ornate,” or “self-important.”"
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused egomania–papyrus entity is described as a single concrete visual form, with its merged structure, body shape, and papyrus-like material qualities clearly shown rather than only naming the two source objects separately.",
+        "Whether the core subject’s visible design is specific enough to draw, including proportions, silhouette, pose or orientation, and any distinctive parts or surface details that define what the fused object actually looks like.",
+        "Whether the composition is visually legible, with clear spatial arrangement, framing, viewpoint, and the relationship between the fused entity and any surrounding elements or background.",
+        "Whether color, lighting, and texture are concretely specified, so the image can be rendered from the description without guessing the palette, light source, finish, or paper-like surface behavior.",
+        "Whether the description is internally consistent as a visual image, with no clashes in scale, material, style, or lighting that would prevent a single coherent illustration."
+      ]
+    }
+  }
+}

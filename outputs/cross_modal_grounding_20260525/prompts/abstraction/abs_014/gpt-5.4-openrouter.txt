@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ridicule" into a visual idea and image description.
+
+Core Idea:
+A peacock spreads its full fan, but every usual eye-spot is replaced by a miniature human hand with one pointed finger aimed at the bird’s face.
+
+Visual Description:
+Centered on a plain stone plinth, a peacock stands in strict profile while its tail opens into a near-perfect circle behind it. The bird’s neck carries glossy blue-green feathers, and the chest shows a dense, scaled texture. Each long tail feather has the usual stem and fringe, but at every tip sits a tiny pale hand, sculpted with soft knuckles and a single extended index finger. The dozens of fingers angle inward toward the peacock’s head from every direction. The bird’s beak is narrow and ivory, its eye is black and beadlike, and its small crest rises in neat spikes. The plinth’s surface is cool gray, and the blank background is matte off-white, leaving the fan and fingers sharply isolated.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

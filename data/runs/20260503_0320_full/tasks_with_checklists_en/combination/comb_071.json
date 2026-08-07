@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_071",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "manger | parlor",
+    "distance": "0.769247"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain recognizable contributors, with the manger and parlor each still identifiable rather than one being erased or absorbed by the other.",
+        "Whether the fusion is structural or functional, so features of the manger and parlor genuinely combine into one shared entity instead of one merely decorating the other.",
+        "Whether the result reads as one coherent unified form rather than two separate objects awkwardly attached, stacked, or placed side by side.",
+        "Whether the connection between manger and parlor is based on meaningful integration of form or use, rather than only a superficial shared trait such as shape, material, or color."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused manger-parlor entity is presented as one coherent hybrid object, with clear form, proportions, and joining details, rather than as a manger and a parlor described separately.",
+        "Whether the composition is concrete enough to visualize, including viewpoint, framing, and the relative placement of the fused object and any surrounding elements.",
+        "Whether the description supplies observable visual attributes such as color palette, material or texture, and lighting instead of leaving these qualities vague or implied.",
+        "Whether the atmosphere is conveyed through visible scene cues, such as objects, surfaces, and light, rather than only through abstract mood words.",
+        "Whether the visual details are internally consistent and drawable, with no contradictions in scale, function, style, or lighting."
+      ]
+    }
+  }
+}

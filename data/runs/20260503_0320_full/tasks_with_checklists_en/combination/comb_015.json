@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_015",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "imprecision | otherworldliness",
+    "distance": "0.760342"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both imprecision and otherworldliness remain clearly present and jointly contribute to one entity, rather than one source effectively disappearing.",
+        "Whether the two sources are fused into a single integrated form or function, instead of being merely placed together or assembled as separate parts.",
+        "Whether imprecision is intrinsic to the entity’s structure, behavior, or identity, rather than reduced to surface blur, haze, or other decoration.",
+        "Whether otherworldliness is intrinsic to the same entity, rather than coming only from an alien backdrop, styling, or added atmosphere.",
+        "Whether the connection between imprecision and otherworldliness is conceptually meaningful, rather than based on a shallow similarity like strange, unclear, or vague."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely—its merged form, structure, and material qualities are clearly visualized, rather than only naming the two source objects separately.",
+        "Whether the core subject’s physical appearance is sufficiently specified—shape, proportions, key features, and any unusual imprecision or otherworldly distortions are detailed enough that an illustrator would not have to invent the main look.",
+        "Whether the description provides enough visual scene information—composition, viewpoint, spatial arrangement, and relative placement of elements are clear enough to indicate what the image should look like on the page.",
+        "Whether color, lighting, and texture are concretely presented—the palette, surface qualities, and illumination are described in a way that makes the image renderable rather than merely implied.",
+        "Whether the description is internally coherent and visually grounded—any atmosphere or strange effects are supported by specific visual cues, and the stated details do not conflict with one another."
+      ]
+    }
+  }
+}

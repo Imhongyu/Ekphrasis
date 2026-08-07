@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_032",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "vigilance | record",
+    "distance": "0.793547"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea fuses vigilance and record into one object whose structure or function genuinely depends on both, rather than merely attaching one to the other.",
+        "Whether both source concepts remain recognizable in the final entity, so neither vigilance nor record is effectively lost or replaced by the other.",
+        "Whether the result is perceived as one unified object, not as two separate objects merely placed together or crudely assembled.",
+        "Whether the connection between vigilance and record is based on a meaningful structural or functional correspondence, not just a shallow shared trait or visual resemblance."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely visualized, showing what the vigilance-record fusion actually looks like as one object rather than only describing the two source objects separately.",
+        "Whether the subject is specific enough to draw without guessing, with key visible features, proportions, pose or state, and distinguishing details described concretely.",
+        "Whether the composition is visually anchored, specifying spatial arrangement, framing, viewpoint, and the relationship between the fused entity and any surrounding elements.",
+        "Whether the imageable surface qualities are fully stated, providing concrete color, lighting, and texture or material cues that would let an illustrator render the scene.",
+        "Whether the visual details are internally consistent, with lighting, scale, materials, and style working together without contradictions that would make the image hard to visualize."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_087",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "butternut | giant",
+    "distance": "0.804126"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both butternut and giant remain recognizable in the final entity without either source becoming unidentifiable.",
+        "Whether the two sources are fused into one unified object or creature rather than merely placed side by side, stacked, or attached as separate parts.",
+        "Whether giant contributes more than a simple size increase, with its concept integrated into the entity’s form or structure.",
+        "Whether the connection between butternut and giant is structural or functional rather than based only on shallow visual similarity or decoration."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused butternut-giant is presented as one integrated visual form, with clear shape, proportions, anatomy or structure, and a convincing merge of the two source elements rather than two separate objects.",
+        "Whether the composition is concrete enough to draw, including framing, viewpoint, pose or orientation, and the spatial relationship of the fused entity to any surrounding elements.",
+        "Whether the description gives visible surface details, such as color palette, material or texture, surface finish, and lighting effects, instead of relying mainly on abstract mood words.",
+        "Whether the visual details are internally consistent, so that scale, anatomy, lighting, and material cues do not contradict one another or require the reader to invent missing specifics."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show nightstand in the state of chipped-and-cracked, and create a visual idea and image description.
+
+Core Idea:
+A weathered wooden nightstand stands alone in an empty bedroom corner, its surface chipped along every edge and split by deep, branching cracks running down its drawer face.
+
+Visual Description:
+A single squat nightstand occupies the center of the frame, set against a bare cream-colored plaster wall. The nightstand is built from pale oak stained a faded walnut brown, its rectangular top edge chipped in jagged bites that expose raw, lighter wood beneath the finish. A long diagonal crack splits the single drawer front, branching into two thinner fissures near the small brass knob, which hangs slightly loose and tarnished green. Flakes of varnish curl up along the side panels, and a triangular shard has broken away from the front-left leg, leaving a splintered stump resting on dusty wide-plank floorboards. A fine powder of wood dust collects at the base. Soft, even daylight from an unseen window falls across the surface, casting shallow gray shadows into each crevice.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

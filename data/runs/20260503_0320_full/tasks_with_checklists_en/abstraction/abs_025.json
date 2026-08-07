@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_025",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "incompatibility"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a true mismatch that prevents things from working together, rather than just general difference, tension, or opposition.",
+        "Whether the incompatibility is communicated through the visual relationship itself instead of relying on words, labels, captions, or explanatory symbols.",
+        "Whether the concept stays specific to incompatibility rather than drifting toward nearby ideas like conflict, separation, disagreement, or contrast.",
+        "Whether the visual carrier makes the “cannot fit” or “cannot combine” logic immediately legible without requiring a multi-step verbal explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the main physical carrier of incompatibility as a concrete scene, object, or situation that an illustrator could actually draw, rather than only explaining the concept in words.",
+        "Whether the core visual subject is sufficiently specified in form and arrangement—what it is, how it looks, where it is placed, and how the parts relate spatially—so the composition is not left to the reader’s imagination.",
+        "Whether the image includes enough concrete rendering details such as color, lighting, material, texture, and environment to make the scene visually buildable, instead of relying on vague mood words alone.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, style, lighting, or physical conditions that would make the image hard to realize."
+      ]
+    }
+  }
+}

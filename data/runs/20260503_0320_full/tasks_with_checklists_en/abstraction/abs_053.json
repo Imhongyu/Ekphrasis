@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_053",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "recirculation"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows something being routed back into the same system for reuse or another pass, rather than simply moving forward or repeating by coincidence.",
+        "Whether the image communicates recirculation visually on its own, without needing labels, words, arrows with text, or an external explanation.",
+        "Whether it stays specific to recirculation instead of drifting into a broader idea like any cycle, loop, repetition, or circulation in general.",
+        "Whether the connection to recirculation is direct and easy to infer from the visual setup, rather than requiring several metaphorical steps or a verbal chain of reasoning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description clearly presents a concrete physical carrier for recirculation, such as a specific object, machine, scene, or situation that can actually be drawn.",
+        "Whether the core visual subject is sufficiently specified in form and behavior, including shape, parts, motion, state, or arrangement, so the illustrator does not have to invent the main visual details.",
+        "Whether the image composition is concretely described, including where the subject sits in the frame, how elements relate spatially, what viewpoint is used, and what appears in the foreground and background.",
+        "Whether the description includes enough renderable visual cues such as color, lighting, material, texture, and atmosphere rather than relying on abstract or evaluative language.",
+        "Whether all visual details are internally consistent, with no contradictions in lighting, scale, setting, or style that would make the scene impossible to picture."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_095",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "crispiness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea conveys crispiness specifically, rather than drifting toward a broader or adjacent quality such as dryness, brittleness, crunchiness, freshness, or general texture.",
+        "Whether the visual meaning is readable without text or explanation, so the viewer can infer crispiness from the image itself.",
+        "Whether the chosen carrier is a direct visual analogue of crispiness, such as something thin, flaky, fractured, or snap-like, rather than a generic food or surface symbol that only loosely points to the concept.",
+        "Whether the connection to crispiness is immediate and single-step, rather than relying on symbolic decoding, cultural convention, or a chain of metaphorical reasoning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept is embodied in a concrete visual carrier that can actually be drawn, rather than only explained abstractly.",
+        "Whether the main subject is visually specific enough to sketch, with clear form, shape, surface texture, and distinguishing features.",
+        "Whether the image is grounded in a renderable visual setup, including composition, viewpoint, and surrounding spatial arrangement.",
+        "Whether essential visual cues for crispiness are present through concrete texture, color, lighting, and material details rather than abstract mood language.",
+        "Whether the visual details work together consistently without conflicting cues in style, lighting, scale, or material that would make the scene hard to visualize as one coherent image."
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0122",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication (Commercial Communication)",
+  "task_properties": {
+    "task_breif": "Recruit a professional graphic designer for brand identity system creation; specific requirements must be discussed with the client.",
+    "constraints": "1. Recruit a professional graphic designer for brand identity system creation; specific requirements must be discussed with the client.\n2. Recruit a professional graphic designer for brand identity system creation."
+  },
+  "constraints": "1. Recruit a professional graphic designer for brand identity system creation; specific requirements must be discussed with the client.\n2. Recruit a professional graphic designer for brand identity system creation.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the core request is accurately focused on recruiting a professional graphic designer rather than being generalized into ordinary design promotion, agency promotion, or recruitment for other roles.",
+        "Whether the content truly matches the work of creating a brand identity system rather than staying at the level of a single logo, poster, or partial visual style.",
+        "Whether it preserves the premise that specific requirements need to be discussed with the client, so the proposal reflects collaboration, customization, and requirement confirmation rather than presenting a closed final outcome.",
+        "Whether it still serves the purpose of recruitment communication by helping attract and screen suitable professional designers rather than shifting the focus to brand storytelling, portfolio display, or other unrelated goals."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the entire intended image is described concretely enough to visualize directly, including the main subject, required visual elements, pose or action, setting, and how they relate to each other.",
+        "Whether the composition is specified, including framing, viewpoint or camera angle, spatial arrangement, and the relative placement or scale of major elements.",
+        "Whether the description gives concrete color, lighting, and material or texture details rather than leaving these aspects generic or implied.",
+        "Whether the atmosphere is built through visible cues in the scene instead of relying mainly on abstract mood words or evaluative language.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, style, or environment."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:49",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

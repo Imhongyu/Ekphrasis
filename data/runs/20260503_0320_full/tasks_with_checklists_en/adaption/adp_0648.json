@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0648",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design page layouts and advertising graphics for e-commerce platforms, specifically for semi-product purchase pages and ad graphics on platforms like Vipshop and Jumei. The design should be grand, simple, and bright, highlighting jewelry brand elements and showcasing product features, while strictly adhering to platform design specifications.",
+    "constraints": "1. Requires originality verification; the designer must not reuse this work elsewhere."
+  },
+  "constraints": "1. Requires originality verification; the designer must not reuse this work elsewhere.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is clearly aimed at an e-commerce half-price jewelry page or ad, rather than drifting into a generic brand poster or offline campaign.",
+        "Whether the concept directly foregrounds the jewelry brand and the product’s specific selling points, instead of relying only on broad cues like luxury, beauty, or fashion.",
+        "Whether the proposed page structure and ad composition fit Vipshop/Jumei platform norms for digital commerce, including merchandising hierarchy, module logic, and platform-appropriate display constraints.",
+        "Whether the idea matches the intended shopping scenario and audience for a discount-driven jewelry promotion, so it supports browsing and purchase intent rather than a different communication goal.",
+        "Whether the concept can be created as an original, exclusive work without relying on reused templates, borrowed layouts, or external assets that would conflict with originality requirements."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual subject is described concretely enough to picture it, including its form, pose or action, scale, distinguishing features, and any key objects directly attached to it.",
+        "Whether the entire intended image is specified as a scene rather than just a concept, covering the main subject plus all brief-required visual elements with enough detail to show what is actually present.",
+        "Whether the composition is clear, including viewpoint, framing, spatial arrangement, relative placement of elements, and what the viewer should notice first.",
+        "Whether the visual rendering cues are concrete, including color palette, lighting, material or texture, and atmosphere expressed through observable details rather than abstract mood words.",
+        "Whether the description is internally consistent and imageable, with no conflicting visual details and no major areas left so vague that an illustrator would have to invent them."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:55",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

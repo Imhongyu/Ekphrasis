@@ -1,0 +1,14 @@
+{
+  "sample_index": 7,
+  "task_id": "tfm_con_029",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "brief": "Complete the contextual transformation task: place scarf in the context of pressure_bomb_cathedral and let that context reshape it, and create a visual idea and image description.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/transformation/tfm_con_029__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/transformation/tfm_con_029__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/transformation/tfm_con_029/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/transformation/tfm_con_029/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

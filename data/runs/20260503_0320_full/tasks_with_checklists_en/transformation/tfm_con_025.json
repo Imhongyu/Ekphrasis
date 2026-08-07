@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_025",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "atom_shell_citadel",
+    "Sample2": "stretcher"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the stretcher is genuinely transformed by the atom_shell_citadel context’s scale, structure, or physical logic, rather than remaining an ordinary stretcher merely placed there.",
+        "Whether the citadel’s rules act as the governing force on the stretcher’s form or function, instead of treating atom_shell_citadel as a decorative backdrop.",
+        "Whether the result still reads as a stretcher after transformation, rather than quietly becoming a different, context-native object that replaces the target concept.",
+        "Whether the stretcher’s purpose or use is adapted to fit the atom_shell_citadel environment, instead of being transplanted unchanged into that setting."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely shows how the stretcher is reshaped by the atom_shell_citadel context, including what physical parts change, what new structures or materials appear, and how the transformation is visibly expressed rather than merely implied.",
+        "Whether the stretcher itself is visually specific enough to draw, with clear form, proportions, supports, surface details, and distinctive features instead of leaving its appearance to the illustrator’s imagination.",
+        "Whether the spatial composition is clear, including the relation between the stretcher and the atom_shell_citadel, as well as viewpoint, framing, scale, and placement in the scene.",
+        "Whether color, lighting, and texture are specified in concrete visual terms, including actual palette, light source, material finish, and surface qualities that help render the image."
+      ]
+    }
+  }
+}

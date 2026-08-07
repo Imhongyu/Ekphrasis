@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_002",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "egomania"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to egomania specifically, rather than drifting toward simple confidence, pride, vanity, or generic narcissism.",
+        "Whether the visual carrier conveys excessive self-importance and self-obsession as the core meaning, rather than only a generic self, ego, or identity symbol.",
+        "Whether the concept is understandable from the image alone, without relying on captions, labels, wordplay, or other text to explain the mapping.",
+        "Whether the link to egomania feels direct and immediate, rather than depending on a long metaphorical chain or multiple interpretive steps."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely describes the physical carrier of \"egomania\"—the actual person, object, scene, or situation that would appear in the image—rather than only explaining the psychological meaning of the concept.",
+        "Whether the central subject is visually specific enough to draw, with its form, pose, proportions, and distinctive features clearly stated instead of leaving the main figure or object generic.",
+        "Whether the image’s composition is concretely described, including spatial arrangement, viewpoint or framing, and how the main elements relate to one another so the scene can be visualized.",
+        "Whether the description includes enough renderable visual details such as color, lighting, and material or texture, rather than relying on abstract or evaluative language to carry the scene."
+      ]
+    }
+  }
+}

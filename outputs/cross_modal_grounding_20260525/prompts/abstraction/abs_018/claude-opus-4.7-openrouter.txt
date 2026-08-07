@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "empowerment" into a visual idea and image description.
+
+Core Idea:
+A small child stands on tiptoes before a vast wall-mounted mirror, and the reflection shows a towering adult silhouette with arms raised wide, breaking through the mirror's frame.
+
+Visual Description:
+A barefoot child of around six stands centered in a bare concrete room, heels lifted, wearing a plain oversized white t-shirt and faded blue shorts. Before them rises a tall rectangular mirror in a thin brass frame, twice the child's height. Inside the mirror's surface stands a powerful adult figure in matching white shirt, arms stretched fully overhead in a V-shape, fists clenched, chin lifted. The adult reflection's raised hands push past the brass frame's top edge, cracking the mirror outward in radiating silver fractures that glint sharply. Warm golden light pours from behind the mirror, casting a long shadow of the small child across the gray concrete floor. The child's own arms hang loosely at their sides, palms open, head tilted upward.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

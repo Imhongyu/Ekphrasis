@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create cover, illustration, and interior visual designs for a children's book series, using images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value. Consider child psychology and visual development stages; the illustration style needs consistency and recognizability, emphasizing the integration of storytelling and educational significance.
+
+Core Idea:
+A giant, open pop-up book sprouts a towering beanstalk constructed from interlocking alphabet blocks, which a young child and an owl actively climb together.
+
+Visual Description:
+The image centers on a giant, open pop-up book with thick, cream-colored pages resting on a flat surface. From the book's spine, a twisting beanstalk emerges, built from primary-colored red, blue, and yellow wooden cubes featuring carved uppercase letters. A toddler wearing a bright yellow raincoat and oversized red rubber boots climbs the spiral, reaching a hand toward a blue "C" block. Beside the child, a plump, snowy white owl perches on a green "A" block, holding a brass magnifying glass in its beak. Oversized, emerald-green fern fronds unfurl from the binding, intertwining with the wooden alphabet blocks. Floating, translucent dandelion seeds drift around the climbers, catching soft, golden sunlight. The scene is set against a pastel-blue sky backdrop dotted with fluffy, cotton-like clouds.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

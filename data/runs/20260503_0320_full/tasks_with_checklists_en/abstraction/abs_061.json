@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_061",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "foresight"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea depicts anticipation of what is coming next, rather than a nearby concept such as planning, caution, wisdom, or hindsight.",
+        "Whether the concept is communicated through the visual content itself, without needing written words, labels, captions, or verbal explanation to identify foresight.",
+        "Whether the chosen visual carrier is specific to foresight, instead of being a generic symbol for seeing, thinking, or future-related ideas in general.",
+        "Whether the connection between the image and foresight is direct and immediate, rather than requiring a multi-step metaphor or story to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the image concretely presents the physical carrier of “foresight” — the actual person, object, scene, or situation that would appear in the image — rather than only explaining the metaphorical meaning of foresight.",
+        "Whether the core visual subject is specific enough to draw, with its form, pose, size, distinguishing features, and key details described clearly enough that the illustrator would not need to invent the main look.",
+        "Whether the composition is visually legible, with the relative placement of elements, framing, viewpoint, and spatial relationships described so the scene can be pictured without guessing.",
+        "Whether the rendering cues are concrete and consistent, with color, lighting, material, texture, and atmosphere expressed through visible details and no conflicting visual statements or decorative wording that obscures the image."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_026",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "erosion-worn",
+    "Sample2": "rhubarb"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads as rhubarb after the transformation, rather than becoming an unidentifiable or unrelated form.",
+        "Whether erosion has changed the rhubarb’s underlying structure or silhouette in a meaningful way, not just added cracks, stains, dust, or other surface wear.",
+        "Whether the temporal state specifically communicates erosion-worn, such as abrasion, smoothing, pitting, truncation, or material worn away by wind or water, rather than generic aging, decay, rot, or rust.",
+        "Whether the image presents a single erosion-worn state of rhubarb rather than a before/after sequence, time-lapse, or narrative about the rhubarb eroding over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the rhubarb itself is described concretely in its erosion-worn state, with visible thinning, roughened skin, pitting, frayed ends, cracked ribs, or other specific signs of erosion that let an illustrator see the transformed object rather than just the idea of wear.",
+        "Whether the visual description gives enough form and structural detail to draw the subject, including shape, size, posture or orientation, damaged parts, and how the rhubarb’s stalks or leaves are arranged after erosion, so the altered silhouette is clear.",
+        "Whether the description supplies concrete rendering cues for color, surface, and material texture, such as dulling, desiccated flesh, mottled discoloration, brittle fibers, dusty residue, or other tactile visual properties that make the erosion-worn state imageable.",
+        "Whether any mood or atmosphere is supported by specific visible cues rather than only asserted in abstract terms, such as showing age, battering, or neglect through lighting, surroundings, debris, or surface condition instead of stating a feeling alone.",
+        "Whether the description remains internally consistent in its visual details, without mixing incompatible cues like fresh, glossy rhubarb with heavily abraded, weathered erosion, or contradictory lighting and material treatments that would confuse the image."
+      ]
+    }
+  }
+}

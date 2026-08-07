@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_013",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "grotto",
+    "Sample2": "flamethrower"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the grotto’s conditions meaningfully reshape the flamethrower’s operation, form, or materials, rather than leaving it as an ordinary flamethrower simply placed inside a cave.",
+        "Whether the grotto’s enclosure and scale change the flamethrower’s proportions, reach, or mode of use in a way that fits the space.",
+        "Whether the idea still clearly reads as a flamethrower, rather than quietly becoming a different grotto-native object such as a torch, lantern, vent, or natural flame source.",
+        "Whether the transformation is driven by grotto-specific logic—such as damp stone, tight passages, water, echoes, or mineral formations—rather than generic fire-in-a-cave imagery."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the flamethrower is described concretely as a grotto-shaped object, including how its form, materials, and key parts change under the grotto context rather than being mentioned only by name or in abstract terms.",
+        "Whether the grotto scene is laid out clearly, with enough detail about placement, framing, scale, viewpoint, and the flamethrower’s relationship to cave features like stone walls, stalactites, pools, or openings.",
+        "Whether the description gives concrete visual cues for color, light, and texture, such as damp rock surfaces, mineral sheen, torchlike glow, shadows, smoke, or other renderable surface and lighting details.",
+        "Whether the image remains internally consistent and drawable without major guessing, with no conflicting visual claims and no missing core details that would force the illustrator to invent the main appearance."
+      ]
+    }
+  }
+}

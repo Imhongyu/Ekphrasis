@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0402",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Create digital marketing visual content to support the Alzheimer's prevention efforts of the Jian Ai public welfare organization. The core creative concept is 'I CAN'T FRY CHICKEN ANYMORE', using the KFC brand IP to depict memory decline symptoms in Alzheimer's patients. Tasks include designing visuals for the disappearing APP menu, the visual presentation of the 'AD Defense Bucket', visual communication of prevention recipes for the WeChat mini-program, and supporting rapid creative execution within 24 hours.",
+    "constraints": "1. Need to enable judges to quickly understand within 3 minutes"
+  },
+  "constraints": "1. Need to enable judges to quickly understand within 3 minutes",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly preserves the core concept of “I CAN'T FRY CHICKEN ANYMORE” and uses the KFC IP to clearly express Alzheimer’s memory decline, rather than only talking about a generic Alzheimer’s theme.",
+        "Whether the idea covers the brief-required communication forms — a disappearing app menu, an “AD Defense Bucket,” and a WeChat mini-program prevention recipe — instead of responding with only one standalone ad visual.",
+        "Whether the idea serves the public-interest prevention goal by helping audiences understand or act on Alzheimer’s prevention, rather than stopping at sympathy, brand humor, or abstract awareness.",
+        "Whether the idea can be understood by judges within 3 minutes from the visual concept itself, without depending on long text explanations to connect it to the brief.",
+        "Whether the idea is compatible with rapid 24-hour digital execution, meaning it can be built as a fast-turn marketing visual system for app and WeChat contexts rather than requiring heavy production or a long-form campaign."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image—including the main subject, overall composition, color palette, lighting, and any brief-required visual elements—so an illustrator could begin rendering it without inventing major details.",
+        "Whether the core subject is visually specified enough—its form, pose, proportions, distinguishing features, material, texture, and any defining details are described concretely rather than left generic or implied.",
+        "Whether the spatial arrangement is clear—framing, viewpoint, relative placement of elements, foreground/background structure, and scale relationships are described well enough to picture the scene.",
+        "Whether the mood is built through visible cues rather than merely named—for example, through lighting, color, weather, setting, and textures instead of abstract labels like “dramatic,” “peaceful,” or “eerie.”",
+        "Whether the visual details are internally consistent—the lighting, scale, setting, style, and object properties do not contradict one another, so the image can be rendered as a coherent whole."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:48",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

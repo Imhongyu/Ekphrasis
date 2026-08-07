@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_012",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "common law | matrimony",
+    "distance": "0.759570"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both common law and matrimony remain recognizable in the final entity, with neither source disappearing or becoming only a vague hint.",
+        "Whether the two sources are fused into one integrated structure or function, rather than simply placed on top of, beside, or inside each other.",
+        "Whether the result reads as a single coherent object instead of a collage, costume, or assembly of separate legal and wedding parts.",
+        "Whether the connection between common law and matrimony is conceptually meaningful and structural, not based only on superficial shared traits or decorative motifs."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused common law-and-matrimony entity itself is described concretely enough to visualize, including its form, structure, and how the two concepts are physically combined into one figure or object rather than left as separate source concepts.",
+        "Whether the description gives a clear visual composition, including viewpoint, framing, relative placement of parts, and how the fused entity sits in the scene so the foreground, center, and background are understandable.",
+        "Whether the description specifies key renderable surface details, such as color, material, texture, lighting, and finish, instead of relying mainly on abstract or interpretive wording.",
+        "Whether any mood or symbolism is supported by visible cues and remains internally consistent, rather than being only asserted in words or contradicted by other details."
+      ]
+    }
+  }
+}

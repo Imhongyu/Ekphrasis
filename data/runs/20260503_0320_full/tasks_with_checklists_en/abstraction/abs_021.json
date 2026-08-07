@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_021",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "coercion"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows one party’s will being overridden or constrained by another, rather than only generic conflict, violence, or intimidation.",
+        "Whether the visual points specifically to coercion, not just a broader idea such as control, domination, oppression, or authority.",
+        "Whether the concept can be understood from the image itself without captions, labels, arrows, or other explanatory text.",
+        "Whether the connection to coercion is direct and immediate rather than depending on a multi-step symbolic interpretation or forced association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of coercion is presented through a concrete visual carrier, such as a specific scene, object, or situation that can actually be drawn.",
+        "Whether the main subject and coercive interaction are visually specific enough to render, including who or what is present and how pressure, restraint, threat, or force is visibly shown.",
+        "Whether the composition is clearly described, including the setting, spatial arrangement, framing or viewpoint, and the relative positions of the figures or objects.",
+        "Whether the image includes concrete visual cues for color, light, material, or texture instead of relying only on abstract mood words.",
+        "Whether the visual details are internally consistent, with no contradictions in scene logic, scale, or lighting."
+      ]
+    }
+  }
+}

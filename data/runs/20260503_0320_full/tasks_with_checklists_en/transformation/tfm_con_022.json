@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_022",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "astral_ocean_below",
+    "Sample2": "racket"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still clearly reads as a racket, rather than being replaced by a different object that merely belongs in an astral_ocean_below setting.",
+        "Whether the astral_ocean_below context materially reshapes the racket’s form, function, scale, or materials instead of leaving it essentially unchanged as a racket in a backdrop.",
+        "Whether the racket is transformed by the setting’s own rules, such as pressure, buoyancy, gravity, currents, light, or life-forms, rather than following ordinary terrestrial logic.",
+        "Whether the racket is integrated into the context’s ecosystem or cultural and functional system, instead of being simply placed inside the scene without doing anything context-specific."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the racket is concretely transformed by the \"astral_ocean_below\" context, with visible changes to its frame, strings, handle, surface, or attached oceanic or stellar elements, rather than simply being placed in a new setting.",
+        "Whether the scene clearly shows how the racket relates to the surrounding environment, including its placement, orientation, scale, and what is above or below it, so the composition is unambiguous.",
+        "Whether the description provides enough visual detail about color, light, and material or texture to render the image, such as reflective, translucent, wet, metallic, luminous, or cosmic surfaces.",
+        "Whether the image relies on concrete visual cues rather than abstract mood words or decorative language, so any astral or oceanic atmosphere is supported by visible features and the details remain internally consistent."
+      ]
+    }
+  }
+}

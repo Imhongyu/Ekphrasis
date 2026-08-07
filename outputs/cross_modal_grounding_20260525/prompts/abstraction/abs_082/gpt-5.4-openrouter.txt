@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "foulness" into a visual idea and image description.
+
+Core Idea:
+A ceremonial silver serving cloche is lifted to reveal not food but a dense nest of rotting scraps and crawling vermin, turning hospitality into visible contamination.
+
+Visual Description:
+At the center of a white banquet plate, an ornate silver cloche hangs slightly raised by a gloved hand, exposing a compact heap of blackened lettuce, gray meat scraps, collapsed fruit peels, and wet bread crusts. Thick greenish slime coats the pile’s surface, while glossy brown cockroaches cling to the meat and pale maggots writhe through the soft fruit. A torn fish skeleton juts upward from the mound, its silvery bones slick with residue. Dark flies hover just above the opening, and a thin thread of yellowish liquid drips from the cloche rim onto the plate. The white tablecloth beneath the plate is sharply pressed but marked by a spreading olive stain near the base, and the glove holding the lid remains crisp and spotless.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_005",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "beach",
+    "Sample2": "strawberry"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the strawberry remains identifiable as a strawberry after the transformation, even if its form or material changes.",
+        "Whether the beach context actively reshapes the strawberry’s form, scale, function, or behavior, rather than just placing it in a beach setting.",
+        "Whether the transformation is driven by beach-specific rules or forces such as sand, surf, saltwater, tide, erosion, sun, shoreline ecology, or beach culture instead of generic outdoor cues.",
+        "Whether the idea still centers on a transformed strawberry rather than quietly replacing it with a different beach-native object or a mere strawberry-themed prop."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the strawberry is described in a concrete, drawable way as the main transformed object, with its shape, surface, proportions, and beach-related changes specified rather than only named as “a strawberry at the beach.”",
+        "Whether the strawberry’s relationship to the beach is visually shown, not just stated, such as how it sits in the sand, touches water, merges with shells, or is affected by wind or sun so the transformation is clear in the scene.",
+        "Whether the idea gives enough visual detail for composition and setting, including placement, viewpoint or framing, and the key beach elements around the strawberry instead of leaving the scene layout for the illustrator to invent.",
+        "Whether the description includes concrete color, light, and texture cues, such as sun-bleached red, wet sand, reflective water, glossy skin, or grainy surfaces, rather than relying on abstract mood words.",
+        "Whether the visual details are internally consistent, with the strawberry’s form, beach environment, scale, and lighting working together without contradictions or incompatible effects."
+      ]
+    }
+  }
+}

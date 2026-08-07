@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place scarf in the context of pressure_bomb_cathedral and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A scarf becomes a conduit for tension, wrapping around the cathedral's arches like a silent warning, transforming the sacred space into a vessel of restrained energy.
+
+Visual Description:
+A dark crimson scarf is draped across the pointed arches of a Gothic cathedral, its fabric taut and rippling with tension. The scarf's edges are frayed and uneven, suggesting strain. Light from a single high window casts long shadows across the stone walls, illuminating the scarf in deep reds and blacks. The cathedral's vaulted ceiling is shadowed, with faint cracks running through the stonework, adding a sense of fragility. The scarf appears to be in motion, caught between stillness and release, with subtle folds and creases that suggest impending movement.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

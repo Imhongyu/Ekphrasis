@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_102",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "certainty"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea points specifically to certainty rather than a neighboring concept such as confidence, trust, proof, truth, or safety.",
+        "Whether the concept is conveyed by the image itself without relying on text, labels, numbers, or captioning to make the certainty meaning clear.",
+        "Whether the proposed carrier expresses certainty directly instead of only a broader parent idea like correctness, knowledge, stability, or decisiveness.",
+        "Whether the connection from the visual to certainty is immediate and intuitive, not dependent on several steps of explanation or metaphorical decoding.",
+        "Whether the idea avoids a generic symbol that could stand for many positive or resolved states, and instead preserves the distinctive meaning of certainty."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core physical carrier of certainty is shown concretely enough to picture, with the actual object, scene, or situation described in visible terms rather than only explaining the metaphor or meaning.",
+        "Whether the main subject is visually specific rather than generic, including its form, pose or state, scale, and distinctive features that let an illustrator know exactly what to draw.",
+        "Whether the image has clear visual staging, including where the subject is placed, what else is in the frame, the viewpoint or framing, and how the elements relate spatially.",
+        "Whether key rendering details are present, especially color, lighting, and material or texture cues that make the scene drawable instead of leaving those choices entirely open.",
+        "Whether the description is internally coherent as an image, with no conflicting visual cues about time, light, scale, style, or setting that would make the scene hard to render consistently."
+      ]
+    }
+  }
+}

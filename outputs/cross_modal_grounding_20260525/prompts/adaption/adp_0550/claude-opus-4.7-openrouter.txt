@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a set of highly visually impactful AIGC posters for an international environmental organization, using AI technology to achieve high-precision image fusion, transforming consumer products into images of threatened animals to form a strong metaphor, with the theme of the "hidden cost" of industrial production on animal habitats, to enhance communication efficiency.
+
+Core Idea:
+A crushed plastic water bottle morphs seamlessly into a curled-up polar bear cub, its translucent ridged body forming the animal's hunched spine and folded limbs.
+
+Visual Description:
+Centered on a matte charcoal-grey backdrop sits a half-crushed transparent PET water bottle, its ridged plastic walls bending into the unmistakable silhouette of a sleeping polar bear cub. The bottle's threaded neck twists into the bear's tucked snout, with a tiny black nose-cap and two closed eyes etched into the plastic. Crinkled bottle ribs flow along the cub's curved spine, catching cool blue highlights that suggest icy translucency, while shadowed creases form folded paws beneath the belly. A faint barcode label wraps the bear's hind leg like a tag. Beneath the figure, small white sans-serif type reads "The Hidden Cost." In the upper-right corner sits the environmental organization's compact green logo. The background carries subtle grain, with one soft spotlight isolating the fused object.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

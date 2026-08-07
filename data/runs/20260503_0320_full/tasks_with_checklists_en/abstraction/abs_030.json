@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_030",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "counterbalance"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows an active offsetting relationship, with one force, weight, or element compensating for another rather than a static state of balance or symmetry.",
+        "Whether the visual clearly preserves the counter- aspect by showing two sides acting in opposition, pushing back, or compensating from opposite directions instead of a generic sense of harmony or stability.",
+        "Whether the meaning can be understood from the visual alone without relying on text, labels, arrows, or a verbal explanation to make the balancing relationship clear.",
+        "Whether the idea uses a specific balancing mechanism or scene rather than a clichéd all-purpose symbol that could stand for balance, support, or equilibrium in general."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “counterbalance” — the actual object, scene, or situation in the image — rather than only explaining the metaphor or concept in words.",
+        "Whether the main visual subjects are sufficiently specified to draw, including their form, size, pose or orientation, proportions, and any distinctive features.",
+        "Whether the composition is clearly visualized, with understandable spatial relations, placement, framing, viewpoint, and how the balancing elements are arranged relative to each other.",
+        "Whether the description provides concrete rendering cues such as color, lighting, material, and texture instead of relying on vague mood words.",
+        "Whether the visual details are internally consistent, with no contradictions in scale, lighting, setting, or style that would make the scene hard to imagine or depict."
+      ]
+    }
+  }
+}

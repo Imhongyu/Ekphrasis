@@ -1,0 +1,306 @@
+{
+  "run_id": "final_primary_activebt_400",
+  "created_at": "2026-05-24T23:42:42.470172+00:00",
+  "primary_pairwise": {
+    "usefulness": {
+      "comparison_count": 20000,
+      "raw_comparison_count": 20000,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.00405,
+      "tie_rate": 0.1326,
+      "a_win_rate_including_ties": 0.5179,
+      "b_win_rate_including_ties": 0.3495,
+      "winner_longer_rate": 0.5910191376527554,
+      "mean_winner_len": 24.03297210053032,
+      "mean_loser_len": 21.534124971178233
+    },
+    "expressiveness": {
+      "comparison_count": 20000,
+      "raw_comparison_count": 20000,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.01005,
+      "tie_rate": 0.099,
+      "a_win_rate_including_ties": 0.5596,
+      "b_win_rate_including_ties": 0.3414,
+      "winner_longer_rate": 0.6677025527192009,
+      "mean_winner_len": 123.18507214206437,
+      "mean_loser_len": 112.54206437291897
+    },
+    "novelty": {
+      "comparison_count": 20000,
+      "raw_comparison_count": 20000,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.01355,
+      "tie_rate": 0.1028,
+      "a_win_rate_including_ties": 0.48525,
+      "b_win_rate_including_ties": 0.41195,
+      "winner_longer_rate": 0.5639768167632635,
+      "mean_winner_len": 23.78678109674543,
+      "mean_loser_len": 21.87399687917967
+    }
+  },
+  "swap_pairwise": {
+    "usefulness": {
+      "comparison_count": 4000,
+      "raw_comparison_count": 4000,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.00375,
+      "tie_rate": 0.1165,
+      "a_win_rate_including_ties": 0.53375,
+      "b_win_rate_including_ties": 0.34975,
+      "winner_longer_rate": 0.5922467458970005,
+      "mean_winner_len": 24.110073571024333,
+      "mean_loser_len": 21.584323712507075
+    },
+    "expressiveness": {
+      "comparison_count": 4000,
+      "raw_comparison_count": 4000,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.00975,
+      "tie_rate": 0.09075,
+      "a_win_rate_including_ties": 0.5635,
+      "b_win_rate_including_ties": 0.34575,
+      "winner_longer_rate": 0.6681330767115755,
+      "mean_winner_len": 123.09733296673082,
+      "mean_loser_len": 112.56282650536156
+    },
+    "novelty": {
+      "comparison_count": 4000,
+      "raw_comparison_count": 4000,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.01325,
+      "tie_rate": 0.0875,
+      "a_win_rate_including_ties": 0.50225,
+      "b_win_rate_including_ties": 0.41025,
+      "winner_longer_rate": 0.541095890410959,
+      "mean_winner_len": 23.696164383561644,
+      "mean_loser_len": 22.167671232876714
+    }
+  },
+  "doublecheck_pairwise": {
+    "usefulness": {
+      "comparison_count": 0,
+      "raw_comparison_count": 0,
+      "source_file": "comparisons.jsonl",
+      "json_repair_rate": 0.0,
+      "tie_rate": 0.0,
+      "a_win_rate_including_ties": 0.0,
+      "b_win_rate_including_ties": 0.0,
+      "winner_longer_rate": 0.0,
+      "mean_winner_len": 0.0,
+      "mean_loser_len": 0.0
+    },
+    "expressiveness": {
+      "comparison_count": 200,
+      "raw_comparison_count": 400,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.0025,
+      "tie_rate": 0.085,
+      "a_win_rate_including_ties": 0.7,
+      "b_win_rate_including_ties": 0.215,
+      "winner_longer_rate": 0.6120218579234973,
+      "mean_winner_len": 124.95628415300547,
+      "mean_loser_len": 116.28415300546447
+    },
+    "novelty": {
+      "comparison_count": 200,
+      "raw_comparison_count": 400,
+      "source_file": "consensus_comparisons.jsonl",
+      "json_repair_rate": 0.0225,
+      "tie_rate": 0.065,
+      "a_win_rate_including_ties": 0.545,
+      "b_win_rate_including_ties": 0.39,
+      "winner_longer_rate": 0.5347593582887701,
+      "mean_winner_len": 23.74866310160428,
+      "mean_loser_len": 22.192513368983956
+    }
+  },
+  "order_effects": {
+    "usefulness": {
+      "primary_source_file": "comparisons.jsonl",
+      "swap_source_file": "comparisons.jsonl",
+      "overlap_records": 2169,
+      "reversed_order_records": 2169,
+      "same_order_records": 0,
+      "reversed_order_rate": 1.0,
+      "model_winner_stability": 0.7049331489165515,
+      "decisive_overlap_pairs": 1719,
+      "decisive_model_winner_stability": 0.8196625945317044,
+      "decisive_flip_rate": 0.18033740546829552
+    },
+    "expressiveness": {
+      "primary_source_file": "comparisons.jsonl",
+      "swap_source_file": "comparisons.jsonl",
+      "overlap_records": 2213,
+      "reversed_order_records": 2213,
+      "same_order_records": 0,
+      "reversed_order_rate": 1.0,
+      "model_winner_stability": 0.6886579304112065,
+      "decisive_overlap_pairs": 1825,
+      "decisive_model_winner_stability": 0.8010958904109589,
+      "decisive_flip_rate": 0.1989041095890411
+    },
+    "novelty": {
+      "primary_source_file": "comparisons.jsonl",
+      "swap_source_file": "comparisons.jsonl",
+      "overlap_records": 2256,
+      "reversed_order_records": 2256,
+      "same_order_records": 0,
+      "reversed_order_rate": 1.0,
+      "model_winner_stability": 0.7823581560283688,
+      "decisive_overlap_pairs": 1901,
+      "decisive_model_winner_stability": 0.8884797475013151,
+      "decisive_flip_rate": 0.1115202524986849
+    }
+  },
+  "auxiliary_rank_correlations": {
+    "pairwise_aux_gpt-5.4-mini-openrouter": {
+      "usefulness": {
+        "common_models": 14,
+        "spearman_bt_skill": 0.5164835164835165
+      },
+      "expressiveness": {
+        "common_models": 14,
+        "spearman_bt_skill": 0.7626373626373626
+      },
+      "novelty": {
+        "common_models": 14,
+        "spearman_bt_skill": 0.7274725274725274
+      }
+    },
+    "pairwise_aux_claude-sonnet-4.6-openrouter": {
+      "usefulness": {
+        "common_models": 14,
+        "spearman_bt_skill": 0.5824175824175825
+      },
+      "expressiveness": {
+        "common_models": 14,
+        "spearman_bt_skill": 0.7934065934065934
+      },
+      "novelty": {
+        "common_models": 14,
+        "spearman_bt_skill": 0.7802197802197802
+      }
+    }
+  },
+  "auxiliary_pair_agreement": {
+    "pairwise_aux_gpt-5.4-mini-openrouter": {
+      "usefulness": {
+        "overlap_pairs": 55,
+        "pair_majority_agreement": 0.7818181818181819,
+        "decisive_pairs": 48,
+        "decisive_agreement": 0.8541666666666666,
+        "primary_duplicate_consistency": {
+          "groups_with_duplicates": 2,
+          "consistent_groups": 1,
+          "duplicate_consistency": 0.5
+        },
+        "aux_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        }
+      },
+      "expressiveness": {
+        "overlap_pairs": 55,
+        "pair_majority_agreement": 0.7636363636363637,
+        "decisive_pairs": 47,
+        "decisive_agreement": 0.8723404255319149,
+        "primary_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        },
+        "aux_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        }
+      },
+      "novelty": {
+        "overlap_pairs": 54,
+        "pair_majority_agreement": 0.6296296296296297,
+        "decisive_pairs": 39,
+        "decisive_agreement": 0.8717948717948718,
+        "primary_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        },
+        "aux_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        }
+      }
+    },
+    "pairwise_aux_claude-sonnet-4.6-openrouter": {
+      "usefulness": {
+        "overlap_pairs": 55,
+        "pair_majority_agreement": 0.7636363636363637,
+        "decisive_pairs": 46,
+        "decisive_agreement": 0.8913043478260869,
+        "primary_duplicate_consistency": {
+          "groups_with_duplicates": 2,
+          "consistent_groups": 1,
+          "duplicate_consistency": 0.5
+        },
+        "aux_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        }
+      },
+      "expressiveness": {
+        "overlap_pairs": 55,
+        "pair_majority_agreement": 0.7090909090909091,
+        "decisive_pairs": 39,
+        "decisive_agreement": 0.8974358974358975,
+        "primary_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        },
+        "aux_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        }
+      },
+      "novelty": {
+        "overlap_pairs": 54,
+        "pair_majority_agreement": 0.7222222222222222,
+        "decisive_pairs": 37,
+        "decisive_agreement": 0.9459459459459459,
+        "primary_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        },
+        "aux_duplicate_consistency": {
+          "groups_with_duplicates": 0,
+          "consistent_groups": 0,
+          "duplicate_consistency": 0.0
+        }
+      }
+    }
+  },
+  "doublecheck_duplicate_consistency": {
+    "expressiveness": {
+      "groups_with_duplicates": 200,
+      "consistent_groups": 135,
+      "duplicate_consistency": 0.675
+    },
+    "novelty": {
+      "groups_with_duplicates": 200,
+      "consistent_groups": 153,
+      "duplicate_consistency": 0.765
+    }
+  },
+  "record_counts": {
+    "swap": 12000,
+    "doublecheck": 800,
+    "pairwise_aux_gpt-5.4-mini-openrouter": 300,
+    "pairwise_aux_claude-sonnet-4.6-openrouter": 300
+  }
+}

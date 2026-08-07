@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_mat_011",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "stone",
+    "Sample2": "teddy bear"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still clearly recognizable as a teddy bear, preserving the bear’s core silhouette and features rather than turning into an unrelated stone object.",
+        "Whether stone is the actual constitutive material of the teddy bear, not just a stone-colored surface, texture, or coating applied to a normal plush bear.",
+        "Whether the bear’s form is meaningfully shaped by stone’s physical properties, such as hardness, weight, brittleness, carving, or erosion, instead of retaining a soft stuffed-toy look.",
+        "Whether the concept avoids treating stone as a separate decorative add-on, such as rocks glued onto a bear, and instead presents a single teddy bear made out of stone."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed teddy bear is described concretely enough to draw, including its silhouette, proportions, pose, key teddy-bear features, and how stone changes them.",
+        "Whether the stone material is made visually legible through specific surface cues such as roughness, cracks, chips, grain, chisel marks, weathering, or matte weightiness, rather than only naming the material.",
+        "Whether the composition and spatial presentation are clear, including full-body versus close-up framing, angle or viewpoint, isolation versus in-scene placement, and how the object sits in space.",
+        "Whether lighting, color, and atmosphere are grounded in visible details rather than abstract mood words, and remain internally consistent with a stone teddy bear image."
+      ]
+    }
+  }
+}

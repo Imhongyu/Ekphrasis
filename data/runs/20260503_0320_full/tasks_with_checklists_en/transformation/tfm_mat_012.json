@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_012",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "copper",
+    "Sample2": "basketball"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object remains clearly recognizable as a basketball in its overall form and key basketball features, rather than becoming an unidentifiable copper object.",
+        "Whether copper is the actual constitutive material of the basketball rather than just a copper-colored coating, skin, or painted surface on an otherwise ordinary ball.",
+        "Whether copper’s physical properties meaningfully reshape the basketball’s structure, such as through metal-like rigidity, weight, seams, or fabrication, rather than leaving the ball’s form essentially unchanged.",
+        "Whether the design uses copper specifically and directly instead of substituting a different material or treating copper as separate attached decoration rather than part of the ball itself."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed basketball is described concretely enough to draw, including its shape, size, seams or panels, any deformation, and the copper-driven changes to silhouette, surface, and structure.",
+        "Whether the description includes clear material cues for copper, such as metallic sheen, tarnish or patina, hammered or brushed texture, reflective highlights, edge wear, or oxidation.",
+        "Whether the image’s composition is visually specified, including framing, viewpoint, placement of the basketball in space, and any surrounding elements or background needed to understand how the object is presented.",
+        "Whether color, light, and surface finish are concrete enough to render, including palette, lighting direction and intensity, reflections, shadows, and gloss or matte qualities.",
+        "Whether the wording stays visually grounded and internally consistent, avoiding abstract praise or mood-only language and not mixing incompatible visual details that would make the image hard to picture."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_098",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "sheen"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea conveys sheen specifically as a glossy, reflective surface quality rather than drifting into nearby ideas like brightness, sparkle, cleanliness, or general attractiveness.",
+        "Whether the concept is understandable from the visual itself alone, without needing text, labels, captions, or verbal explanation to identify it.",
+        "Whether the proposal uses a direct visual carrier for surface luster instead of relying on an overused generic symbol or stand-in that could mean many other positive or shiny things.",
+        "Whether the link to sheen is immediate and visually inferable rather than requiring several interpretive steps or a metaphorical chain to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea provides a concrete visual carrier for \"sheen\"—a specific object, surface, or scene that can be drawn, rather than only explaining the concept abstractly.",
+        "Whether the main subject is visually specific enough to sketch, with clear form, scale, key features, and surface characteristics instead of leaving its appearance to the illustrator's imagination.",
+        "Whether the composition is concretely described, including the setting, framing, viewpoint, and the spatial relationship between the main elements.",
+        "Whether the rendering cues that create sheen are explicit, such as material or finish, light direction, highlight shape, color, and reflective behavior, rather than only naming a mood or quality.",
+        "Whether the visual details are internally consistent, so the lighting, material response, and scene conditions do not contradict each other."
+      ]
+    }
+  }
+}

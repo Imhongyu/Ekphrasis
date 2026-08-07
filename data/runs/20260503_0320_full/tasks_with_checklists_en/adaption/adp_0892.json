@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0892",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Design brand IP characters, visual identity system, and signage for scenic spots/attractions, applied to entrance signs, site maps, etc. The style should highlight regional characteristics, be simple and recognizable, and adapt to multiple media.",
+    "constraints": "1. Consider visibility distance, accessibility design, and multilingual adaptation\n2. Provide Figma design system files for future iterations"
+  },
+  "constraints": "1. Consider visibility distance, accessibility design, and multilingual adaptation\n2. Provide Figma design system files for future iterations",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the work truly covers all three deliverables at once: brand IP character, visual identity system, and wayfinding signs, rather than only a cute mascot or a poster-style concept.",
+        "Whether the design clearly reflects the scenic area’s regional characteristics and source of recognition, instead of relying on generic tourism symbols or a broadly applicable scenic-image style.",
+        "Whether it is suitable for real wayfinding use cases, with strong long-distance legibility, simplicity, and clear hierarchy on entrance signs, attraction maps, and other media.",
+        "Whether the design considers accessibility, multilingual adaptation, and can be organized into an iterative Figma design system for future updates."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the main visible subject and action so the intended image can actually be drawn, rather than only explained in terms of meaning or message.",
+        "Whether the spatial composition is clear, including framing, viewpoint, placement of elements, and their relative sizes and positions.",
+        "Whether the description specifies the visual qualities needed for rendering, such as color palette, lighting conditions, and material or texture.",
+        "Whether any mood or atmosphere is conveyed through concrete visual cues instead of only being named with abstract adjectives like \"eerie,\" \"warm,\" or \"powerful.\"",
+        "Whether the described visual details are internally consistent, with no contradictions in lighting, scale, style, or scene conditions."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:03",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

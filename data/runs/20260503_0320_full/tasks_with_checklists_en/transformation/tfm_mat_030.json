@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_030",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "translucence",
+    "Sample2": "snowsuit"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly identifiable as a snowsuit after the transformation, with its key garment features preserved.",
+        "Whether translucence is treated as the snowsuit’s actual material condition rather than as a transparent tint, sheen, lighting effect, or surface pattern on a normal suit.",
+        "Whether the snowsuit’s shape and construction change in response to translucence’s physical behavior, such as see-through layering, visible internal structure, or softened partial opacity, rather than keeping the original form unchanged.",
+        "Whether any translucent elements are constitutive of the suit itself instead of being added separately as patches, decorations, or inserts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the snowsuit is translated into concrete translucence cues, such as semi-transparent fabric, light passing through it, visible inner padding or seams, and other specific visual signs of translucence.",
+        "Whether the snowsuit’s form is visually specific enough to draw, including its silhouette, bulk, hood, sleeves, cuffs, zipper, quilting, and fit on the body rather than just being described as a translucent snowsuit.",
+        "Whether the composition is clearly described, including full-body vs. close-up framing, pose, viewpoint, placement in the scene, and other staging details needed to visualize the image.",
+        "Whether color, lighting, and surface texture are concretely stated in ways that support translucence, such as frosted highlights, glassy sheen, rim light, pale icy tones, or soft internal glow.",
+        "Whether the visual details are internally consistent, without mixing incompatible states like fully opaque and fully transparent fabric or lighting and material cues that would not coexist in the same image."
+      ]
+    }
+  }
+}

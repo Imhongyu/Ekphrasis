@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0446",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Participate in the 'May 8th Humanitarian Public Welfare Day' creative work design solicitation, requiring the design of a logo and thematic creative poster, submit electronic drafts, with a deadline of March 24, 2025.",
+    "constraints": "1. The work must be combined with the theme of 'May 8th Humanitarian Public Welfare Day', and the logo must not violate trademark law."
+  },
+  "constraints": "1. The work must be combined with the theme of 'May 8th Humanitarian Public Welfare Day', and the logo must not violate trademark law.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly centers on 'May 8th Humanitarian Public Welfare Day' as the campaign theme, rather than relying only on broad humanitarian or charity imagery.",
+        "Whether the idea can function as a coherent pair of deliverables—a logo and a theme poster—instead of working well only as one of them.",
+        "Whether the concept communicates a public-interest campaign purpose such as recognition, advocacy, or participation, rather than shifting toward a different adjacent topic like general kindness, disaster relief, or anti-poverty messaging.",
+        "Whether the logo concept is sufficiently distinct and legally safe, avoiding obvious similarity to existing trademarks, brand marks, or protected symbols."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, especially the main subject and all required visual elements, so the scene can be pictured without inventing major details.",
+        "Whether the key subject(s) are visually specified with enough detail about form, pose, scale, and distinctive features to be drawable.",
+        "Whether the spatial setup is clear, with framing, viewpoint, placement, and relationships among elements explicitly described.",
+        "Whether color, lighting, and material or texture are clearly stated through visual cues rather than vague mood words, and whether any mood is supported by those cues.",
+        "Whether the described visual details are internally consistent, with no contradictions in lighting, style, scale, or environment."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:51",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_060",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "taper"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual shows a clear wide-to-narrow transition, not merely a pointed tip or a uniformly thin object.",
+        "Whether the narrowing is built into the object or scene itself, rather than arising from perspective, distance, motion, or a before-and-after setup.",
+        "Whether the idea specifically communicates taper, instead of drifting toward nearby abstractions such as shrinking, fading, weakening, or decreasing in amount.",
+        "Whether the concept is readable from the visual form alone, without needing text labels, arrows, or verbal explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of \"taper\" is presented concretely, showing an actual scene, object, or situation rather than only explaining the concept in words.",
+        "Whether the main subject’s tapering form is visually specified, so it is clear what narrows where without requiring the illustrator to invent the geometry.",
+        "Whether the image’s composition is described concretely, including framing, viewpoint, scale, and the arrangement of elements in space.",
+        "Whether the visual rendering cues are sufficiently grounded, with concrete color, lighting, material, or texture rather than vague mood words.",
+        "Whether the described visual details are internally consistent, with scene, scale, lighting, and style fitting together without conflict."
+      ]
+    }
+  }
+}

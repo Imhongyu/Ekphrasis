@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_018",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "frozen-in-time",
+    "Sample2": "headlight"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads unmistakably as a headlight, even after the frozen-in-time transformation.",
+        "Whether the freezing meaningfully reshapes the headlight’s structure or material constitution, rather than only adding frost, ice, or cold surface effects.",
+        "Whether the concept presents a single halted temporal state of the headlight, instead of a before/after sequence or other narrative about it being frozen.",
+        "Whether the temporal logic is specifically frozen-in-time, rather than a generic sense of age, preservation, or wintery damage."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the headlight is concretely depicted in its frozen-in-time state, with visible cues on the object’s surface or structure that show time has stopped rather than only stating that it is frozen or paused.",
+        "Whether the headlight’s form and structural condition are specified clearly enough to draw, including shape, intact or broken parts, deformation, cracks, dents, or suspended fragments, instead of leaving the transformed object visually underdefined.",
+        "Whether the description gives enough composition and spatial framing detail—viewpoint, scale, placement, and relation to surrounding elements—so the image can be staged without the illustrator having to invent the scene layout.",
+        "Whether the description provides concrete color, material, and lighting cues that make the image visible, and whether any mood is conveyed through those visual details rather than only through abstract atmosphere words."
+      ]
+    }
+  }
+}

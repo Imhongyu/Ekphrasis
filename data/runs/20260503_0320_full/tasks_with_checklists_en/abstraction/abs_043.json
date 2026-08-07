@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_043",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "deterioration"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to deterioration specifically—a gradual decline, wear, decay, or breakdown—rather than a neighboring idea like generic damage, destruction, aging, or loss.",
+        "Whether the visual carrier shows an evident process of worsening over time, not just a static broken, old, or ruined state.",
+        "Whether the concept is readable from the image itself without captions, labels, arrows, or verbal explanation.",
+        "Whether the proposal uses a direct, concept-fitting visual metaphor or object instead of an overused cliché or an unrelated symbol that only works after extra interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of deterioration is shown through a concrete physical carrier, such as an actual object, scene, or situation that can be pictured.",
+        "Whether the main subject is visually specific enough to draw, including its form, wear, damage, condition, or other defining features.",
+        "Whether the description gives enough spatial and compositional information, such as setting, framing, viewpoint, placement, and relationships between elements.",
+        "Whether the description supplies concrete visual rendering cues, especially material, texture, color, lighting, and atmosphere.",
+        "Whether the visual details are internally consistent, so lighting, condition, scale, and style can coexist without contradiction."
+      ]
+    }
+  }
+}

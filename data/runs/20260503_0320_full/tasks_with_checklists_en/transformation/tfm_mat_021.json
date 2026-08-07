@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_021",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "translucence",
+    "Sample2": "timer"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still clearly identifiable as a timer, with enough timer-specific structure or cues that it does not become a generic abstract translucent object.",
+        "Whether translucence is the constitutive material of the timer rather than a surface treatment, so the body and parts are rebuilt from a translucent substance instead of being merely tinted, glazed, or coated.",
+        "Whether the physical behavior of translucence meaningfully reshapes the timer’s form, such as light passing through, diffusion, fragility, layering, or softness influencing the casing and components, rather than only its color or sheen.",
+        "Whether translucence is integrated into the whole object instead of added as separate decorative pieces, so the timer reads as made of that material rather than being decorated with translucent accents."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the timer is described with concrete transformed-object details, including its silhouette, body proportions, clock face or buttons, and how translucence alters its surface and reveals any internal structure.",
+        "Whether the translucence is made visually legible through specific cues such as visible edges, partial see-through areas, refraction, highlights, tint, or depth in the material rather than by naming the material alone.",
+        "Whether the composition is drawable from the text, including viewpoint, framing, scale, and the timer’s placement relative to any surrounding elements.",
+        "Whether the description relies on concrete visual language rather than abstract or decorative wording, so an illustrator could begin sketching without inventing the major visual details.",
+        "Whether the visual details are internally consistent, with lighting, material behavior, and structural features not contradicting one another."
+      ]
+    }
+  }
+}

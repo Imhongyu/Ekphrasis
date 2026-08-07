@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity.
+
+Core Idea:
+An oversized bathroom mirror made from mismatched tiles is being fitted together by diverse men, turning one grooming ritual into a collective self-portrait.
+
+Visual Description:
+A wide bathroom set centers on a round concrete sink island with a dark green Kahf face wash tube, a white moisturizer bottle, a folded rust towel, and a silver razor. Above the sink, a large mirror is assembled from uneven hexagonal and rectangular tiles. A Black father in a sand overshirt steadies one tile while a toddler in a mustard romper rests on his shoulder. A slim East Asian man in a navy knit top adjusts another tile with cobalt-painted nails. A bearded Arab man in a cream thobe and gray sneakers looks into a lower tile. A muscular man with a titanium running blade wears a soft blue tank. An older man with silver hair and a lilac scarf smiles beside a tattooed Latino man in a charcoal blazer. Each mirror tile catches a face, hand, or gesture.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

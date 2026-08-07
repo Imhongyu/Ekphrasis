@@ -1,0 +1,14 @@
+{
+  "sample_index": 11,
+  "task_id": "adp_0384",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "brief": "Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/adaption/adp_0384__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/adaption/adp_0384__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/adaption/adp_0384/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/adaption/adp_0384/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

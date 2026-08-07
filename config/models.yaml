@@ -1,0 +1,257 @@
+# ==================================================
+# OpenRouter embeddings (same OPENROUTER_API_KEY as chat)
+# JS SDK equivalent: openrouter.embeddings.generate({ model, input, encodingFormat })
+# ==================================================
+
+embedding_models:
+  - name: qwen3-embedding-8b-openrouter
+    provider: openrouter
+    model_id: qwen/qwen3-embedding-8b
+    params:
+      encoding_format: float
+
+# ==================================================
+# OpenRouter models: judge (eval only) + subjects (generation)
+# ==================================================
+
+models:
+  - name: gpt-5.4-mini-openrouter
+    provider: poe
+    model_id: gpt-5.4-mini
+    run_generation: false
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: claude-sonnet-4.6-openrouter
+    provider: poe
+    model_id: claude-sonnet-4.6
+    run_generation: true
+    params:
+      temperature: 0.3
+      max_tokens: 8192
+
+  - name: gpt-5.4-openrouter
+    provider: poe
+    model_id: gpt-5.4
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: gpt-5.4-nano-openrouter
+    provider: openrouter
+    model_id: openai/gpt-5.4-nano
+    run_generation: false
+    params:
+      temperature: 0.3
+      max_tokens: 2048
+      reasoning:
+        enabled: false
+
+  - name: deepseek-v4-flash-openrouter
+    provider: deepseek
+    model_id: deepseek-v4-flash
+    run_generation: false
+    params:
+      temperature: 0.2
+      max_tokens: 4096
+      response_format:
+        type: json_object
+      reasoning:
+        enabled: false
+
+  - name: gpt-4o-mini-20240718-openrouter
+    provider: openrouter
+    model_id: openai/gpt-4o-mini-2024-07-18
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: false
+
+  - name: llama-3.1-8b-instruct-openrouter
+    provider: openrouter
+    model_id: meta-llama/llama-3.1-8b-instruct
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: false
+
+  - name: gpt-4o-2024-08-06-openrouter
+    provider: openrouter
+    model_id: openai/gpt-4o-2024-08-06
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: false
+
+  - name: qwen3-8b-openrouter
+    provider: openrouter
+    model_id: qwen/qwen3-8b
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: false
+
+  - name: gpt-5.5-openrouter
+    provider: openrouter
+    model_id: openai/gpt-5.5
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: claude-opus-4.7-openrouter
+    provider: poe
+    model_id: claude-opus-4.7
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: false
+
+  - name: gemini-3.1-pro-preview-openrouter
+    provider: poe
+    model_id: gemini-3.1-pro
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: grok-4.3-openrouter
+    provider: openrouter
+    model_id: x-ai/grok-4.3
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: deepseek-v4-pro-openrouter
+    provider: deepseek
+    model_id: deepseek-v4-pro
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning_effort: high
+      reasoning:
+        enabled: true
+
+  - name: qwen3.6-max-preview-openrouter
+    provider: openrouter
+    model_id: qwen/qwen3.6-max-preview
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: false
+
+  - name: glm-5.1-openrouter
+    provider: openrouter
+    model_id: z-ai/glm-5.1
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: false
+
+  - name: kimi-k2.6-openrouter
+    provider: openrouter
+    model_id: moonshotai/kimi-k2.6
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: false
+
+  - name: llama-4-maverick-openrouter
+    provider: openrouter
+    model_id: meta-llama/llama-4-maverick
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: false
+
+  - name: minimax-m2.7-openrouter
+    provider: openrouter
+    model_id: minimax/minimax-m2.7
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: true
+
+  - name: deepseek-r1-openrouter
+    provider: openrouter
+    model_id: deepseek/deepseek-r1
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: o3-openrouter
+    provider: openrouter
+    model_id: openai/o3
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning:
+        enabled: true
+
+  - name: phi-4-openrouter
+    provider: openrouter
+    model_id: microsoft/phi-4
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 4096
+      reasoning:
+        enabled: false
+
+  - name: deepseek-v4-flash-official
+    provider: deepseek
+    model_id: deepseek-v4-flash
+    run_generation: false
+    params:
+      temperature: 0.2
+      max_tokens: 4096
+      response_format:
+        type: json_object
+      reasoning:
+        enabled: false
+
+  - name: deepseek-v4-pro-official
+    provider: deepseek
+    model_id: deepseek-v4-pro
+    run_generation: true
+    params:
+      temperature: 0.7
+      max_tokens: 8192
+      reasoning_effort: high
+      reasoning:
+        enabled: true

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0106",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Create a print advertisement poster for Jianlibao sports drink, with the theme 'Enjoy the Thrill, China Jianlibao', highlighting product features such as containing honey and electrolytes. The target audience is young people aged 16-35 who enjoy food and sports. Creative directions include a youthful expression of the brand story, product creative posters combined with sports scenes, and festive creative posters (such as Children's Day, 520, back-to-school season, Mid-Autumn Festival, etc.). The work must be original, use the brand's copyrighted fonts from the provided material package, and must include the Jianlibao LOGO and product.",
+    "constraints": "1. Encourage innovation, reject vulgar or negative information; AIGC technology must be labeled"
+  },
+  "constraints": "1. Encourage innovation, reject vulgar or negative information; AIGC technology must be labeled",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly supports the core communication goal of a Jianlibao print advertisement poster by conveying 'Enjoy the Thrill, China Jianlibao' as the main brand message rather than using the brand name or slogan only as decoration.",
+        "Whether the concept clearly communicates the product’s key selling points, such as honey, electrolytes, and sports-drink attributes, through the visual idea itself instead of relying on vague ideas like simply being youthful, sporty, or tasty.",
+        "Whether the proposal fits the specified target audience and usage context, including 16-35-year-old young people who like food and sports, as well as the intended directions of brand-story, sports-scene, or festival-themed posters.",
+        "Whether the creative plan is complete enough to support the required production elements, including the presence of the Jianlibao LOGO and product, use of the brand copyright font from the provided material package, original expression, non-vulgar and non-negative tone, and AIGC labeling if applicable."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual subject is specified concretely enough to draw, including its form, pose or action, proportions, distinguishing features, and other key defining details.",
+        "Whether the entire intended image is visually described rather than only the idea behind it, including the main element, essential supporting objects, and their arrangement in the frame.",
+        "Whether the description gives enough compositional and spatial information, such as viewpoint, framing, scale, placement, foreground-background relationships, and how elements relate visually.",
+        "Whether the image includes concrete color, lighting, and material or texture cues so a renderer can infer how surfaces look and how the scene is illuminated.",
+        "Whether the visual details are internally consistent and mutually compatible, with no contradictions in lighting, time, setting, scale, or style that would make the image difficult to realize."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:43",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_027",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "taboo"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows taboo as a socially or culturally forbidden boundary or rule, rather than merely something unpleasant, dangerous, or hidden.",
+        "Whether it stays specific to taboo instead of drifting into nearby concepts like shame, secrecy, sin, or simple prohibition.",
+        "Whether the visual meaning can be understood from the image itself without relying on captions, labels, or verbal explanation.",
+        "Whether the connection between the visual carrier and taboo is direct enough to read in one step rather than requiring a chain of metaphorical reasoning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the taboo concept is shown through a concrete visual carrier such as a specific scene, object, action, or situation that can actually be pictured.",
+        "Whether the core subject is specified clearly enough to draw, including its form, pose or state, key features, and distinctive details.",
+        "Whether the composition is described clearly, including foreground and background, relative placement of elements, viewpoint or framing, and spatial arrangement.",
+        "Whether the description provides concrete cues for color, light, material, and texture rather than relying on vague mood words or abstract language.",
+        "Whether the visual details are internally consistent, with no conflicts in lighting, scale, setting, or style that would make the image difficult to visualize or illustrate."
+      ]
+    }
+  }
+}

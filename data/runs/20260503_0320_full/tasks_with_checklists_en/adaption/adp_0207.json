@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0207",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create illustrations to tell Chinese stories, themed 'Tell Chinese Stories in Your Own Way'. This task emphasizes narrative and cultural heritage, involving picture book creation, children's literature, and visual design, suitable for designers with experience in picture book creation.",
+    "constraints": "1. Create illustrations to tell Chinese stories, themed 'Tell Chinese Stories in Your Own Way'\n2. Create illustrations to tell Chinese stories"
+  },
+  "constraints": "1. Create illustrations to tell Chinese stories, themed 'Tell Chinese Stories in Your Own Way'\n2. Create illustrations to tell Chinese stories",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept itself, without relying on explanatory text, clearly communicates a Chinese story rather than only using Chinese-looking symbols or decoration.",
+        "Whether the idea genuinely reflects 'in your own way' by leaving room for a personal storytelling angle or viewpoint, instead of becoming a generic, official, or formulaic China-themed image.",
+        "Whether the concept fits an illustration, picture-book, or children’s communication format, with a readable narrative or sequence that can effectively tell a story to young audiences.",
+        "Whether the idea stays anchored in Chinese cultural inheritance and the brief’s core subject, rather than drifting toward a broad universal theme or a non-Chinese story."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the entire intended image’s core visual element is presented concretely enough to picture directly, including the subject’s form, key features, and any brief-required visual details that need explicit depiction.",
+        "Whether the composition is visually specified, including framing, viewpoint, placement of elements, scale relationships, and what is in the foreground, midground, and background.",
+        "Whether color, lighting, and material or texture are concretely described rather than left implicit or replaced by vague adjectives.",
+        "Whether abstract ideas or moods are translated into visible cues so the description shows how the image looks, not just what it means or feels like.",
+        "Whether the visual details are internally consistent, with no conflicting lighting, scale, style, or physical properties that would make the image hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "hatefulness" into a visual idea and image description.
+
+Core Idea:
+A porcelain teacup painted with delicate roses, but its surface is entirely shattered by sharp, jagged shards of broken mirror that have violently erupted outward from within the cup itself.
+
+Visual Description:
+A single, white porcelain teacup sits on a weathered wooden table. The cup's exterior is decorated with hand-painted, soft pink roses and green leaves, but its smooth surface is violently disrupted. Several long, sharp shards of mirrored glass pierce through the porcelain from inside the cup, creating jagged holes rimmed with fine, dark cracks. The mirror shards jut outward at harsh angles, their reflective surfaces catching a cold, clinical light that contrasts with the warm, muted pink of the painted flowers. The largest shard reflects a distorted, fragmented view of the empty room beyond. The cup’s handle remains intact, but a single, needle-like splinter of glass has pierced through one of the painted roses, its tip glinting sharply. The wooden table beneath the cup is littered with a fine, gritty dust of crushed porcelain and tiny, glittering glass splinters.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

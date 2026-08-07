@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_108",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "actuality"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows something concretely realized or happening, rather than something merely imagined, planned, promised, or possible.",
+        "Whether the visual carrier makes it clear that this is the actual instance or event, not just a copy, representation, appearance, or symbol of it.",
+        "Whether the connection to actuality can be understood from the image alone, without relying on labels, text, or verbal explanation.",
+        "Whether the idea stays specific to actuality instead of drifting toward a nearby but different concept such as truth, existence, proof, or correctness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the actual visual carrier of \"actuality\" is shown concretely, with a specific scene, object, or situation that can be illustrated rather than only an abstract explanation.",
+        "Whether the core subject is visually specific enough, with its form, state, size, pose, or other distinguishing features described so the main subject does not need to be invented.",
+        "Whether the spatial composition is clear, including framing, viewpoint, foreground/background relationships, and placement of the main elements.",
+        "Whether the image includes concrete visual cues for color, lighting, and material or texture, not just mood words but renderable details.",
+        "Whether the description is internally consistent and visually grounded, with no conflicting details and with any mood or atmosphere supported by observable image cues."
+      ]
+    }
+  }
+}

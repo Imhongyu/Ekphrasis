@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0582",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Based on the different spatial points and requirements provided by Taiyuan Mixc, plan and execute the overall atmosphere packaging, including theme creative planning, theme atmosphere creation, material production, transportation, on-site installation, and recycling services.",
+    "constraints": "1. Based on the different spatial points and requirements provided by Taiyuan Mixc, plan and execute the overall atmosphere packaging\n2. Including theme creative planning, theme atmosphere creation, material production, transportation, on-site installation, and recycling services"
+  },
+  "constraints": "1. Based on the different spatial points and requirements provided by Taiyuan Mixc, plan and execute the overall atmosphere packaging\n2. Including theme creative planning, theme atmosphere creation, material production, transportation, on-site installation, and recycling services",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the proposal is essentially designed as overall atmosphere packaging for multiple spatial points in Taiyuan Vanke Mall, rather than staying at the level of a single poster, one installation, or an isolated visual concept.",
+        "Whether it clearly explains how each provided spatial point and site requirement is adapted individually while still connecting into a cohesive, coordinated overall experience.",
+        "Whether it covers the full implementation chain, including theme creative planning, thematic atmosphere building, material production, transportation, on-site installation, and recycling, rather than presenting only a concept without execution.",
+        "Whether it genuinely serves the atmosphere-building and communication goals of a public commercial space, fitting Taiyuan Vanke Mall’s daily usage scenarios and audience, rather than relying on generic brand expression or unrelated themes."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including all brief-required visual elements, rather than only one partial idea or standout detail.",
+        "Whether the main subject is specified in visible terms such as form, pose, proportions, and distinguishing features, so an illustrator would not need to invent them.",
+        "Whether the composition and spatial layout are clear, including framing, viewpoint, placement, relative scale, and how the elements are arranged in the scene.",
+        "Whether color, lighting, and material or texture are described with concrete visual cues rather than left implicit or expressed only in abstract terms.",
+        "Whether any mood or atmosphere is conveyed through visible details and remains internally consistent without conflicting visual instructions."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:54",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

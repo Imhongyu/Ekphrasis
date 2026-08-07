@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_010",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "pressure-pressed",
+    "Sample2": "tape recorder"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the tape recorder is structurally compressed, flattened, or otherwise reshaped by pressure rather than merely scratched, dusty, or surface-aged.",
+        "Whether the transformation reads specifically as pressure-pressed, such as squashed, compacted, or force-imprinted, instead of a generic old, broken, or decayed state.",
+        "Whether the object remains identifiable as a tape recorder despite the transformation, with enough source-specific features preserved to recognize it.",
+        "Whether the image presents the tape recorder in one transformed temporal state rather than as a before-and-after sequence or as a scene depicting the pressing event itself."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the tape recorder’s pressure-pressed state is shown through concrete deformation details such as a flattened casing, bent buttons, cracked plastic, compressed reels, or a warped faceplate, rather than only being described as damaged or deformed.",
+        "Whether the tape recorder itself is described with enough form-level specificity to visualize or draw it, including its body shape, front panel, cassette slot, knobs, speakers, reels, and proportions.",
+        "Whether the description supplies the key renderable surface cues, including material, texture, color, scratches, dents, dust, gloss, or other wear, so the pressed condition is visually legible.",
+        "Whether the spatial presentation is clear enough to stage the image, including viewpoint, framing, orientation, and what the recorder is pressed against or under.",
+        "Whether the visual details remain internally consistent, so the degree of compression, the shape changes, and the stated materials or components do not contradict one another."
+      ]
+    }
+  }
+}

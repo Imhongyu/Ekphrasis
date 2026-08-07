@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_028",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "carbon_fiber",
+    "Sample2": "syringe"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly identifiable as a syringe, with enough core syringe anatomy preserved to read as the same object.",
+        "Whether carbon fiber is the actual constitutive material of the syringe, rather than just a coating, printed texture, wrap, or surface skin on a normal syringe.",
+        "Whether the syringe’s form or construction is genuinely shaped by carbon fiber’s material properties, instead of keeping the usual syringe structure unchanged.",
+        "Whether the idea uses true carbon fiber as specified, rather than substituting a different material or treating carbon-fiber elements as separate decorative attachments."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed syringe is described with concrete carbon-fiber visual cues, such as woven fiber weave, glossy resin sheen, dark composite panels, layered structure, or reinforced seams that visibly change the syringe’s silhouette and surface.",
+        "Whether the syringe’s core form is specified clearly enough to draw, including its overall shape, proportions, tip, barrel, plunger, and any modified structural details rather than leaving it as a vague syringe-like concept.",
+        "Whether the description gives enough spatial and compositional information, such as viewpoint, framing, orientation, and the syringe’s placement relative to the background or other elements, so the image does not have to be invented from scratch.",
+        "Whether material, color, and lighting are concretely stated rather than merely implied, so the carbon-fiber texture is paired with a specific palette, surface reflectivity, and light behavior that would let an illustrator render the material convincingly.",
+        "Whether the visual details are internally consistent, so the material treatment, surface finish, and lighting cues do not conflict with each other or with the syringe’s physical structure."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "common law" and "matrimony" into one unified visual idea and image description.
+
+Core Idea:
+A weathered, leather-bound law book and a delicate white wedding veil are physically stitched together along their edges with thick surgical thread, binding them into one inseparable object.
+
+Visual Description:
+A single, static frame shows a large, open book lying flat. The book’s heavy leather cover is dark brown, cracked, and worn at the corners. A sheer, ivory-white wedding veil cascades from the book’s spine, its fine tulle pooling onto the surface beneath. A thick, waxy, black surgical suture thread crudely pierces through the rigid leather edge and the soft, gathered netting in a continuous, running stitch, physically binding the two materials. The book’s exposed pages are yellowed and dense with black printed text. Resting directly on the open pages is a single, fresh white rose, its petals velvety and slightly unfurled, with one petal showing a small, brown bruise. The entire composition is bathed in a stark, clinical light, casting a sharp, defined shadow of the stitched binding onto the dark wood grain below.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_010",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "helplessness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea directly communicates lack of agency or control, rather than drifting toward a nearby emotion or state such as fear, sadness, loneliness, weakness, or simple defeat.",
+        "Whether the chosen visual carrier is specific to helplessness rather than a broad parent category like generic suffering, distress, vulnerability, or adversity.",
+        "Whether the helplessness is understandable from the image alone, without relying on text, labels, captions, or explanation to make the connection clear.",
+        "Whether the link between the visual scene and helplessness is direct and immediate, instead of depending on a multi-step metaphor, symbolic chain, or overly forced interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “helplessness” as an actual scene, object, or situation that can be visually depicted.",
+        "Whether the core subject is specified clearly enough to draw, including its form, posture, condition, and distinguishing features.",
+        "Whether the image provides enough scene-building detail to visualize composition, including spatial arrangement, framing or viewpoint, and relationships among major elements.",
+        "Whether the description includes essential rendering cues such as color, light, and material or texture, rather than only a mood label."
+      ]
+    }
+  }
+}

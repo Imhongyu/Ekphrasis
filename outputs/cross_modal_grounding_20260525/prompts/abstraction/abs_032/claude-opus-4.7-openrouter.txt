@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "negotiation" into a visual idea and image description.
+
+Core Idea:
+Two hands from opposite sides each grip one end of a single taut rope tied into a knot at the center, mid-pull, equally matched.
+
+Visual Description:
+A single thick hemp rope stretches horizontally across the frame, its fibers frayed and golden-brown, pulled tight enough to vibrate. At the exact center of the rope, a complex bowline knot bulges, its loops slightly cinched and shadowed in deep umber. On the left, a weathered hand with sun-tanned skin, calloused knuckles, and a rolled gray sleeve grips the rope, tendons raised. On the right, a smoother hand in a crisp white cuff and silver cufflink grips with equal force, fingertips whitened by pressure. The background is a flat, muted slate-gray void. A soft, even light falls from directly above, casting twin short shadows beneath each hand onto an unseen surface, the knot suspended perfectly still at the midpoint.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

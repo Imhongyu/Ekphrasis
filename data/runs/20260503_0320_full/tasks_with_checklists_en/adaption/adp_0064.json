@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0064",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Cross-border collaboration visual content matrix creativity, such as brand × photography tool linkage content creativity, including unified theme visuals, multi-blogger secondary creation styles, and user-generated content (UGC) visual guidance. It requires establishing a unified visual language to lower the barrier for user creation, involving adaptation of visual styles across multiple circles such as photography, beauty, and parenting.",
+    "constraints": "1. Cross-border collaboration visual content matrix creativity\n2. It requires establishing a unified visual language to lower the barrier for user creation, involving adaptation of visual styles across multiple circles such as photography, beauty, and parenting."
+  },
+  "constraints": "1. Cross-border collaboration visual content matrix creativity\n2. It requires establishing a unified visual language to lower the barrier for user creation, involving adaptation of visual styles across multiple circles such as photography, beauty, and parenting.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea establishes a clear, reusable cross-border visual language that can unify an entire content matrix rather than functioning only as a standalone visual concept.",
+        "Whether the idea provides concrete UGC guidance, templates, or modular rules that genuinely lower the creation threshold for users instead of leaving participation to vague inspiration.",
+        "Whether the idea can adapt the same core visual system across photography, beauty, and parenting contexts without collapsing into a generic style that fits none of them well.",
+        "Whether the idea directly serves the brief’s communication goal of a brand × photography-tool collaboration rather than drifting toward unrelated product promotion or general brand storytelling."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, with the main subject and all brief-required visual elements described as specific visible things rather than abstract concepts or themes.",
+        "Whether the core subject is visually specified enough to draw, including its form, pose or action, proportions, distinctive features, and any important details.",
+        "Whether the composition and spatial layout are described, including framing, viewpoint, placement of elements, and relationships in the scene, so the image can be laid out without major guesswork.",
+        "Whether color, lighting, and material or texture are concretely stated, giving enough visual cues about palette, illumination, surfaces, and texture to make the image renderable.",
+        "Whether the description builds atmosphere through visible cues and remains internally consistent, with mood supported by concrete visual details and no conflicts among the described elements."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:42",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

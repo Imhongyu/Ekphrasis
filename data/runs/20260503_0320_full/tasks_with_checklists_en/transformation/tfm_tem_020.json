@@ -1,0 +1,30 @@
+{
+  "task_id": "tfm_tem_020",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "peeling-lacquered",
+    "Sample2": "bee"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the subject still reads clearly as a bee after the transformation, rather than becoming an unrelated insect or abstract object.",
+        "Whether \"peeling-lacquered\" is shown as a true temporal or material transformation of the bee’s body or exoskeleton, not just a lacquer-like coating applied on top of an otherwise normal bee.",
+        "Whether the image conveys the specific state of peeling lacquer itself—layered, flaking, separating surfaces—rather than a generic aged, dirty, cracked, or rusted look.",
+        "Whether the transformation changes the bee’s form or structure in a meaningful way, instead of leaving its shape essentially unchanged with only surface-level aging effects.",
+        "Whether the image presents the bee as already in the peeling-lacquered state, rather than as a before/after sequence, process, or story about the bee changing over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the bee’s “peeling-lacquered” transformation is shown through concrete visible cues on the body itself, such as flaking coating, chipped surfaces, exposed underlayers, uneven sheen, or broken shell-like segments, rather than only naming the state.",
+        "Whether the bee’s form is specified clearly enough to draw, including its size, silhouette, body parts, pose, and any distinctive structural changes caused by the temporal state.",
+        "Whether the description gives a clear visual composition, such as viewpoint, framing, placement of the bee in the scene, and how surrounding elements are arranged relative to it.",
+        "Whether the image supplies concrete rendering cues for color, lighting, and surface texture so the peeled lacquer, underlying material, reflectivity, and overall finish can be visualized without guessing.",
+        "Whether any stated mood or atmosphere is supported by visible details rather than just asserted, for example through lighting, surface damage, color contrast, or spatial setting that actually produces the intended feeling."
+      ]
+    }
+  }
+}

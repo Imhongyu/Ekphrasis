@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0550",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Create a set of highly visually impactful AIGC posters for an international environmental organization, using AI technology to achieve high-precision image fusion, transforming consumer products into images of threatened animals to form a strong metaphor, with the theme of the \"hidden cost\" of industrial production on animal habitats, to enhance communication efficiency.",
+    "constraints": "1. Need to master AIGC technology application\n2. Design must intuitively convey complex ecological issues\n3. Visual language that can be understood without in-depth professional knowledge"
+  },
+  "constraints": "1. Need to master AIGC technology application\n2. Design must intuitively convey complex ecological issues\n3. Visual language that can be understood without in-depth professional knowledge",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea uses the required AI image-fusion metaphor in a direct way, turning consumer products into threatened animals or habitat analogs so the visual itself carries the core message.",
+        "Whether it clearly communicates the brief’s focus on the hidden cost of industrialized production on animal habitats, rather than shifting to a broader and less specific general environmental theme.",
+        "Whether the concept can be understood without specialized ecology knowledge, using intuitive visual logic that an average viewer can decode quickly.",
+        "Whether the idea is suitable for an international public-interest poster context, avoiding local cultural references, niche jargon, or text-heavy explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, necessary supporting elements, and visually dominant features, rather than only explaining the idea, meaning, or theme.",
+        "Whether the central subject is visually specific enough to draw, including its form, pose, proportions, key features, or distinguishing details, without requiring the reader to invent major parts of it.",
+        "Whether the composition is clear, including framing, viewpoint, spatial arrangement, and the relative placement or scale of elements, so the image’s layout can be visualized directly.",
+        "Whether color, lighting, and material or texture are expressed in concrete visual terms, not just mood words, so the image has enough surface-level detail to be rendered convincingly.",
+        "Whether the description is internally consistent and imageable, with no conflicting visual claims and with atmosphere supported by visible cues rather than by abstract or decorative language alone."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:54",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

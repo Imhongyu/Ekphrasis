@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual archive system for science-themed exhibitions, designing a grid structure inspired by scientific cataloging archives and field research, and develop a systematic classification and annotation visual language. Emphasize the integration of science and art.
+
+Core Idea:
+A modular grid of transparent, layered panels, each containing a unique scientific specimen or data visualization, inspired by natural classification systems and artistic expression.
+
+Visual Description:
+A vertical grid of 12 translucent acrylic panels, each displaying a different scientific element: a holographic DNA strand, a 3D-printed fossil, and a data graph. The panels are arranged in a staggered pattern, with gold filigree lines connecting them. The background is a deep indigo gradient, reflecting a starry sky. The top panel features a hand-drawn illustration of a compass, its needle pointing toward a glowing, pulsating orb. Soft white light emanates from the orb, casting a warm glow on the panels. The bottom panel has a handwritten annotation in ink, partially obscured by a translucent overlay.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

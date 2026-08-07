@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0419",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Create a public service advertisement with the theme 'Respect and Love Walk into the Future Together,' focusing on youth growth and social welfare. It should demonstrate care for the elderly, disabled, orphans, and people in need, reflect the practical application of welfare lottery public welfare funds, and convey warmth and hope. The work must be aesthetically pleasing and visually impactful.",
+    "constraints": "1. Avoid negative portrayals"
+  },
+  "constraints": "1. Avoid negative portrayals",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly shows practical application scenarios of welfare lottery public welfare funds rather than staying at an abstract level of 'public welfare' or 'care'.",
+        "Whether the concept clearly covers the specified groups—the elderly, disabled, orphans, and people in need—instead of showing only one group or using a vague label like 'vulnerable groups'.",
+        "Whether the core narrative remains centered on 'Respect and Love Walk into the Future Together' and its connection to youth growth and social welfare, without drifting to a different but related public welfare theme.",
+        "Whether the overall visual expression stays positive, warm, and uplifting, without relying on hardship, sentimentality, or other negative portrayals to communicate the message.",
+        "Whether the theme and the use of public welfare funds can be understood through the visual composition itself, rather than depending mainly on titles, captions, or voiceover to complete the meaning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual subject is described in concrete, drawable terms, including its form, pose or state, proportions, and distinguishing features rather than abstract or symbolic language.",
+        "Whether the entire intended image is concretely presented, including the main subject, surrounding elements, spatial arrangement, framing or viewpoint, and other brief-required components needed for execution.",
+        "Whether the description specifies visual appearance through color, lighting, and material or texture details so the scene can be rendered without the illustrator inventing basic visual information.",
+        "Whether the atmosphere or mood is conveyed through visible cues such as setting, light, weather, color, or objects rather than only named with words like “eerie,” “warm,” or “dramatic.”",
+        "Whether the visual details are internally consistent and do not combine incompatible lighting, scale, style, or spatial claims that would prevent a coherent image from being formed."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:49",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public service advertisement with the theme 'Respect and Love Walk into the Future Together,' focusing on youth growth and social welfare. It should demonstrate care for the elderly, disabled, orphans, and people in need, reflect the practical application of welfare lottery public welfare funds, and convey warmth and hope. The work must be aesthetically pleasing and visually impactful.
+
+Core Idea:
+A giant outstretched human hand forms a bridge of glowing petals on which diverse figures—an elderly couple, a child in a wheelchair, an orphan, and youth volunteers—walk together toward a sunrise horizon.
+
+Visual Description:
+In the foreground, a large translucent hand emerges from the lower-left corner, its open palm extending across the frame as a smooth bridge surfaced with overlapping pink and white cherry-blossom petals. Walking along this petal-paved palm: an elderly couple in soft gray coats holding hands, a smiling child in a silver wheelchair pushed by a teenage volunteer in a red vest, a small orphan girl in a yellow dress clutching a paper crane, and a young man guiding a blind elder with a white cane. Above them, a warm golden sunrise spreads peach and coral light across a pale sky, with a flock of white doves arcing toward the horizon. In the lower-right corner, a small embossed welfare-lottery emblem sits on a clean cream banner. Background features distant pastel city silhouettes blending into soft green hills.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

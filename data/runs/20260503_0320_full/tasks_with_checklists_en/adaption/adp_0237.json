@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0237",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists.",
+    "constraints": "1. The target audience includes young people, out-of-town tourists, and local residents; the design must be original"
+  },
+  "constraints": "1. The target audience includes young people, out-of-town tourists, and local residents; the design must be original",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept keeps 'Xue Nini' as the central IP identity rather than turning it into a generic snow-themed mascot that could belong to any brand.",
+        "Whether the design helps tell the DaoLi District brand story and local cultural connection instead of relying only on surface-level snow, winter, or cute imagery.",
+        "Whether the concept is suitable for young people, out-of-town tourists, and local residents as a cultural-creative commercial communication idea rather than being too narrowly aimed at children, locals only, or a pure souvenir frame.",
+        "Whether the idea is original and self-contained, with its core meaning and brand fit visible in the design itself rather than depending on extra text or obvious imitation of existing IP."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the entire intended image is concretely presented, not just the theme or message, but the actual visible scene with its main subjects and notable elements.",
+        "Whether the main subject(s) are visually specific enough to draw, including form, pose or action, proportions, distinctive features, and other concrete details that remove guesswork.",
+        "Whether the spatial composition is clear, including framing, viewpoint, camera distance, and the relative placement of foreground, middle ground, and background elements.",
+        "Whether color, lighting, and material or texture are explicitly described so the image has enough visual information to render its look and surface qualities.",
+        "Whether any mood or atmosphere is built from visible cues and remains internally consistent, rather than being only named abstractly or containing conflicting visual details."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:41",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

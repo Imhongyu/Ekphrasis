@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_mat_006",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "bronze",
+    "Sample2": "vase"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads unambiguously as a vase rather than as a different bronze sculpture or vessel type.",
+        "Whether bronze is the vase’s actual constitutive material, not merely a bronze-colored coating, patina, or surface texture on another base object.",
+        "Whether bronze’s physical properties meaningfully shape the vase’s form or construction instead of leaving the vase silhouette essentially unchanged.",
+        "Whether the design genuinely uses bronze rather than substituting a lookalike material that only imitates bronze."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the vase’s transformed form is described concretely enough to sketch, including its silhouette, proportions, rim, base, any handles or neck, and how bronze changes those details rather than leaving the object generic.",
+        "Whether the bronze material is rendered through specific visual cues, such as cast-metal thickness, patina, tarnish, polished highlights, seams, dents, or surface pitting, instead of only naming it \"bronze.\"",
+        "Whether the image has clear spatial and compositional information, including viewpoint, framing, scale, and whether the vase is isolated or placed in a setting, so the illustrator knows how to arrange the scene.",
+        "Whether the description is internally consistent and visually grounded, with lighting, surface behavior, and mood cues fitting together without contradictions and with atmosphere supported by visible details rather than just asserted."
+      ]
+    }
+  }
+}

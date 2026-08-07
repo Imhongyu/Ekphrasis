@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_009",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "pressure-pressed",
+    "Sample2": "souffle"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the souffle is genuinely compressed into a denser, lower-volume form rather than merely showing surface dents, cracks, or discoloration.",
+        "Whether the souffle’s underlying structure is reshaped by pressure in a way that changes its form or constitution instead of leaving the same puffed, airy form intact.",
+        "Whether the result still reads as a souffle by preserving enough identifying cues that it is not mistaken for a pancake, bread, or another unrelated compressed food.",
+        "Whether the image depicts the pressure-pressed end state itself rather than a before-and-after sequence or an action scene of something being pressed."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the soufflé’s pressure-pressed transformed state is shown concretely, with visible flattening, sinking, crushed sides, a collapsed dome, cracked crust, or compressed layers rather than only being described as “pressed” or “changed.”",
+        "Whether the soufflé’s core form is specific enough to draw without guessing, including its overall shape, size, thickness, edge condition, and any key structural features that define its transformed state.",
+        "Whether the description gives enough visual detail about composition and viewpoint, such as close-up versus full table shot, top-down versus side view, placement on a plate, and how the soufflé relates spatially to surrounding elements.",
+        "Whether the imageability is supported by concrete material cues, including color, surface texture, lighting, and the look of the crust or interior, so the object feels renderable rather than vaguely described."
+      ]
+    }
+  }
+}

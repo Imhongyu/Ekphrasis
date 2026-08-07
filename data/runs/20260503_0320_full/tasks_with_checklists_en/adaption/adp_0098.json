@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0098",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Conduct a large-scale visual rebranding for Walmart's Great Value private label, requiring a unified, modern, and user-friendly visual identity system for nearly 10,000 products.",
+    "constraints": "1. Need to design a unified, modern, and user-friendly visual identity system for nearly 10,000 products\n2. Conduct a large-scale visual rebranding for Walmart's Great Value private label"
+  },
+  "constraints": "1. Need to design a unified, modern, and user-friendly visual identity system for nearly 10,000 products\n2. Conduct a large-scale visual rebranding for Walmart's Great Value private label",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is a brand-wide packaging and identity system that can be applied consistently across nearly 10,000 products, rather than a one-off hero package or campaign visual.",
+        "Whether the concept still clearly serves Walmart Great Value’s private-label repositioning, rather than drifting into a broader grocery ad idea, lifestyle storytelling, or a different brand objective.",
+        "Whether the idea provides repeatable design rules that can flex across many product categories, sizes, and label variants while keeping the system unified, rather than relying on category-by-category exceptions.",
+        "Whether the concept is built for fast retail recognition and easy use at shelf, so shoppers can quickly identify Great Value products without extra explanation, rather than requiring context outside the package system itself."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject, key surrounding elements, composition, color palette, lighting, and any brief-required details, so the scene can be mentally pictured as a whole.",
+        "Whether the main subject is visually specified rather than left abstract, with shape, pose, proportions, distinctive features, surface or material, or action described clearly enough for an illustrator to draw it without guessing.",
+        "Whether the spatial composition is clear, including framing, viewpoint, relative placement of elements, foreground/background relationships, and the main focal area, rather than leaving the layout ambiguous.",
+        "Whether color, lighting, texture, and atmosphere are expressed through visible cues instead of only mood words, so the rendering guidance comes from concrete visual details rather than labels like “beautiful,” “dramatic,” or “eerie.”",
+        "Whether the visual details are internally consistent, with no conflicts in scale, time of day, light source, style, or material behavior that would make the image hard to visualize or execute."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

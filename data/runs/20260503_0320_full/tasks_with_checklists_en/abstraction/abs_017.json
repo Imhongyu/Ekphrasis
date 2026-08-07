@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_017",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "boohoo"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea depicts the specific boohoo meaning—an exaggerated or mock-crying/whining expression—rather than just generic sadness, grief, or tears.",
+        "Whether the concept is communicated through the visual scene or action itself, without needing the words “boohoo,” captions, or other labels to make the meaning clear.",
+        "Whether the chosen visual carrier is specific enough to signal boohoo instead of a broader emotional category like “unhappy,” “melancholy,” or “crying” in general.",
+        "Whether the connection between the visual and boohoo is direct and easy to read, rather than relying on a multi-step metaphor or explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the physical carrier of \"boohoo\" as a visible, drawable scene or subject, such as a crying person, sobbing face, or tear-streaked situation, rather than only explaining the word's meaning.",
+        "Whether the core subject is visually specified enough to sketch, including its basic form, pose, facial expression, proportions, and distinguishing features, so the illustrator does not need to invent the main subject from scratch.",
+        "Whether the composition is clearly described, including setting, spatial arrangement, viewpoint or framing, and the relationships among the main elements, so the image has a readable visual structure.",
+        "Whether the description gives concrete visual cues for rendering, such as color, lighting, material, and texture, instead of leaving these aspects implicit.",
+        "Whether the mood or atmosphere is conveyed through visible details rather than only named abstractly, and whether the visual details remain internally consistent without contradictions in scene, lighting, or scale."
+      ]
+    }
+  }
+}

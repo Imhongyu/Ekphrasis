@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place hammock in the context of swimming_hole and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A hammock formed by a scooped, horizontal curtain of flowing spring water suspended between two boulders, cradling a cluster of floating water lilies.
+
+Visual Description:
+A thick, horizontal curtain of translucent blue water stretches between two towering, emerald-green mossy boulders, forming the deep, sagging curve of a hammock. The liquid fabric flows continuously from the left boulder, dipping down in a smooth, glassy arc before crashing against the rocky surface of the right boulder. Cradled within the lowest point of this suspended water sling rests a cluster of blooming pink water lilies and flat, dark green lily pads. Below the aquatic hammock lies a still, turquoise plunge pool reflecting the overhanging forest canopy. Shafts of golden, dappled sunlight pierce through a dense ceiling of vibrant green ferns, illuminating a spray of white mist where the hammock’s water stream collides with the stone. The woven texture of the hammock bed is created by overlapping, braided currents of clear, fast-moving water.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

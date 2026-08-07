@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show pelican in the state of erosion-worn, and create a visual idea and image description.
+
+Core Idea:
+A pelican's beak transformed into a weathered stone, with its features worn down by natural forces.
+
+Visual Description:
+The pelican’s beak is a jagged, gray stone, its edges smoothed by time. The bird’s head is partially buried in dry, cracked earth. Its wings are folded, with faded, brittle feathers in muted browns and grays. A faint, rust-colored stain runs down the beak, suggesting mineral deposits. The background is a desolate, sun-scorched plain with distant, eroded rock formations. The sky is a pale, washed-out blue with thin, wispy clouds. A single, weathered feather lies at the base of the beak, half-buried in the soil.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

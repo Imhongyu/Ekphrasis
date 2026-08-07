@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_055",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "cascade"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates cascade as a sequential spill or chain of downward motion, rather than a single isolated fall, drop, or collapse.",
+        "Whether the visual carrier maps specifically to cascade rather than a nearby but different concept such as a waterfall, avalanche, flood, or general flow.",
+        "Whether the concept is understandable from the visual alone, without needing text, labels, captions, or explanation to make the connection.",
+        "Whether the design expresses cascading through its structure or action in a direct way, rather than relying on a loose symbolic association that only works after interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “cascade” as a visible scene, object, or situation rather than only an abstract or metaphorical explanation.",
+        "Whether the main visual subject is specific enough to draw without guessing, including what is cascading, how it moves or falls, and the visible features that define it.",
+        "Whether the spatial composition is clear, including where the cascade starts and ends, how elements are arranged, the viewpoint or framing, and what the viewer should notice first.",
+        "Whether color, light, and material or texture are concretely described so the image has renderable visual substance.",
+        "Whether the details are visually consistent with one another in scale, motion, lighting, and setting without conflicting directions or incompatible elements."
+      ]
+    }
+  }
+}

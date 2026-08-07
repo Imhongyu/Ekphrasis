@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0571",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design a public service advertisement poster themed on caring for vulnerable children, aiming to raise social awareness of vulnerable children and promote the spirit of public welfare. Creative requirements include no restrictions on the form of expression, but must avoid portraying the misery of disadvantaged groups, focusing instead on hope and warmth. The target audience is the general public and public welfare organizations, with a communication tone of respect, protection, equality, and inclusiveness.",
+    "constraints": "1. Prohibit commercial expression\n2. Avoid negative or pessimistic content"
+  },
+  "constraints": "1. Prohibit commercial expression\n2. Avoid negative or pessimistic content",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly serves a public-interest poster about caring for vulnerable children, rather than drifting into a broader but less relevant theme such as general charity, family education, or social welfare in general.",
+        "Whether the idea presents vulnerable children with dignity, equality, and protection, instead of centering them as passive victims or using pity-based suffering framing.",
+        "Whether the poster’s core message clearly encourages social attention and public-interest action, so the concept can work as a standalone advocacy visual for the general public and public welfare organizations without relying on explanatory text.",
+        "Whether the concept avoids any commercialized cues, brand-like promotion, product selling, or fundraising-aesthetics that would conflict with the brief’s anti-commercial direction.",
+        "Whether the overall communication tone stays warm, hopeful, and inclusive, while avoiding negative, depressing, or sensational content that would undermine the brief’s required emotional direction."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject is described in concrete, drawable terms, with its form, pose, proportions, and distinguishing visual features specified rather than left abstract.",
+        "Whether the composition of the scene is clear, including framing, viewpoint, placement of elements, and their spatial relationships being described well enough to sketch.",
+        "Whether the entire intended image is concretely presented, especially the brief’s key visual element, so the most important required subject or scene is fully visualized rather than only explained in concept or meaning.",
+        "Whether color, lighting, material, and texture are specified visually, giving enough cues to render surface qualities, palette, and illumination instead of only naming a mood.",
+        "Whether the visual details are internally consistent, so scale, style, lighting, and other depicted properties do not conflict with one another."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:55",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show pelican in the state of erosion-worn, and create a visual idea and image description.
+
+Core Idea:
+A pelican formed entirely from a coastal limestone sea stack, its beak and folded wings heavily pitted, smoothed, and hollowed by centuries of crashing waves.
+
+Visual Description:
+In the center of a shallow, churning aquamarine sea stands a massive pelican shaped from porous, beige limestone. The bird’s oversized beak features a hollowed-out, arching throat pouch, its inner edges worn completely smooth by relentless tides. Deep, horizontal wind-carved striations run across the folded wings, blurring the individual feathers into continuous, undulating ridges of ochre and salt-white rock. Heavy pitting and crumbling fissures cover the pelican’s rounded crown and breast, exposing a coarse, sandy interior texture. Harsh, low-angle golden sunlight casts elongated, jagged shadows across the heavily eroded chest, emphasizing the desolate, enduring mood of the stone bird. White sea foam crashes against the pedestal-like webbed feet, which are barely recognizable beneath layers of green algae and deep, jagged water channels cut into the crumbling stone base.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

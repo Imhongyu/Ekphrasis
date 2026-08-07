@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_020",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "lichen",
+    "Sample2": "can opener"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still clearly identifiable as a can opener.",
+        "Whether lichen is the actual constitutive material of the can opener, rather than just a surface texture, coating, or attached decoration.",
+        "Whether the can opener’s form is meaningfully reshaped by lichen-like physical properties and growth behavior, instead of keeping a normal can-opener form with a lichen look.",
+        "Whether the concept uses lichen specifically, rather than quietly substituting a different material such as moss, leaves, or generic plant matter."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the can opener’s recognizable silhouette and key parts are described concretely enough that a reader can picture the transformed object without inventing its main form, proportions, or structure.",
+        "Whether the lichen material is shown through specific visible cues such as crusty, leafy, or branching growths, layered lobes, fine filaments, rough damp texture, or mottled gray-green tones rather than just being labeled “lichen-like.”",
+        "Whether the spatial setup is clear, including viewpoint, orientation, framing, scale, and whether the object is isolated or placed in a surrounding environment.",
+        "Whether color, lighting, and atmosphere are built through visual details that are mutually consistent rather than named abstractly or described in ways that conflict with each other.",
+        "Whether the description relies on concrete visual nouns and adjectives instead of abstract, evaluative, or decorative language that sounds evocative but leaves the image under-specified."
+      ]
+    }
+  }
+}

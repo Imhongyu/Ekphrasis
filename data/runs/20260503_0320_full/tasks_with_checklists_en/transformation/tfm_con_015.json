@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_015",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "office_cubicles",
+    "Sample2": "beetle"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the beetle is transformed by office-cubicle rules in a real way, such as scale, partitioning, mobility, or workplace function changing its mode of existence rather than just its appearance.",
+        "Whether the office cubicle context does more than serve as a backdrop, meaning the beetle’s form or behavior is visibly adapted to the cubicle environment instead of simply being placed inside it.",
+        "Whether the idea still clearly reads as a beetle after the transformation, so the source object remains identifiable rather than being replaced by a generic office item or another native cubicle object.",
+        "Whether the concept is specifically about a beetle in the logic of office cubicles, rather than a broader office scene with an insect added or a different office metaphor substituted in."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the beetle is concretely reshaped by the office cubicle context, with specific body parts, shell, legs, or antennae visually altered into cubicle-like forms rather than merely being a beetle placed in an office.",
+        "Whether the beetle’s relationship to the cubicles is visually clear through placement, scale, viewpoint, and its position among partitions, desks, chairs, or other cubicle elements.",
+        "Whether the image includes enough renderable detail to draw the beetle, including pose, proportions, surface texture, color palette, lighting, and material qualities.",
+        "Whether the description builds the scene through visible cues instead of abstract mood words or explanatory language, so the image can be seen rather than only understood conceptually.",
+        "Whether the visual details are internally consistent, with no conflicting scale, lighting, material, or style cues that would make the scene hard to picture."
+      ]
+    }
+  }
+}

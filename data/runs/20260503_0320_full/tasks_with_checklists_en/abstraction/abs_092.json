@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_092",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "grotesque"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea uses a concrete visual form whose appearance itself reads as grotesque—distorted, hybridized, excessive, or repulsive—rather than depending on text, a caption, or a named label to explain the concept.",
+        "Whether the idea points to grotesque specifically, not just a neighboring concept such as generic horror, evil, ugliness, disgust, or comedy, by preserving the unsettling mix that makes grotesque distinct.",
+        "Whether the chosen visual carrier is specific enough to avoid collapsing into a broad parent category like a monster or a scary scene, which would make the concept too generalized.",
+        "Whether the connection between the image and grotesque is immediate and direct, instead of requiring a chain of symbolic explanation or multiple interpretive steps to make sense.",
+        "Whether the idea avoids relying on overused horror shorthand that signals fear or decay more than grotesque, unless those elements are transformed so they clearly serve the target concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core physical carrier of “grotesque” is shown concretely, such as a specific creature, body, object, or scene that visually embodies the concept rather than only explaining its meaning.",
+        "Whether the main subject is sufficiently specified to draw, including its shape, proportions, posture, key deformities, and other distinctive visual features.",
+        "Whether the composition is visually clear, including viewpoint, framing, foreground/background arrangement, and the spatial relationship between elements.",
+        "Whether the image includes concrete color, lighting, and material or texture cues instead of relying on abstract mood words without visual support.",
+        "Whether the described visual details are internally consistent, with no contradictions in scale, style, lighting, or scene logic that would make the image hard to render."
+      ]
+    }
+  }
+}

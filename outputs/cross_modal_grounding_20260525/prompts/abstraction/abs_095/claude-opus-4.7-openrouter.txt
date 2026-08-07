@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "crispiness" into a visual idea and image description.
+
+Core Idea:
+A single autumn leaf shatters mid-air into hundreds of jagged, paper-thin shards that arc outward like a frozen explosion above a polished black stone surface.
+
+Visual Description:
+A curled maple leaf hovers at the frame's center, fractured into roughly two hundred angular shards suspended in a radial burst. The leaf shards are burnt amber and deep ochre, their thin edges catching a hard white sidelight that exposes translucent veining and razor-sharp serrated breaks. Tiny golden flakes and dust particles drift between the larger fragments, each casting a pinpoint shadow. The polished black stone slab below mirrors the suspended debris in a softened, darker reflection, with three intact shards already resting on its surface beside a faint scatter of crumbs. The background is a deep charcoal gradient, unlit and empty, isolating the burst. Every fragment's edge is needle-thin, brittle, and curling slightly at the tips, frozen in mid-flight.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

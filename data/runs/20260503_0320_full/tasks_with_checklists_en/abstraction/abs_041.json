@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_041",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "convergence"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual clearly shows multiple distinct elements or paths starting apart and moving toward a shared point, line, or center rather than merely being near each other.",
+        "Whether the idea communicates coming together into one specifically, rather than a looser sibling concept such as meeting, intersecting, clustering, or overlapping.",
+        "Whether the convergence is readable from the visual structure alone without needing text labels, captions, or symbolic naming to explain the connection.",
+        "Whether the design preserves the two-part logic of convergence: separation first, then directional movement inward, then unification or narrowing at the end rather than only showing a static arrangement."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of convergence, showing an actual scene, object, or situation that can be directly drawn rather than only explaining the concept abstractly.",
+        "Whether the core visual elements are sufficiently specified, including the main subjects, their forms or states, and the key visible details needed to imagine them without major gaps.",
+        "Whether the spatial composition is clear, including where the elements are placed, how they relate to each other, the viewpoint or framing, and how convergence is visually organized in the image.",
+        "Whether the image includes concrete visual rendering cues such as color, lighting, material or texture, and atmosphere being shown through visible details rather than only named as moods or qualities.",
+        "Whether the description is internally consistent as a visual scene, with no conflicting details about scale, setting, lighting, or behavior that would make the image difficult to render coherently."
+      ]
+    }
+  }
+}

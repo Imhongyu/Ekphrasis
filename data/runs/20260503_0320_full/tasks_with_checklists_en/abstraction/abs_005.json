@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_005",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "impoliteness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a specific breach of social etiquette or respect, such as interrupting, ignoring, or invading personal space, rather than drifting toward anger, aggression, arrogance, or general hostility.",
+        "Whether the visual cue is specific enough to signal impoliteness itself, instead of collapsing into a broader idea like bad behavior, negativity, or conflict.",
+        "Whether the concept can be understood from the visual content alone, without relying on text, captions, labels, or other explicit naming inside the image.",
+        "Whether the link to impoliteness is direct and easy to infer, rather than requiring several layers of symbolic interpretation or a long explanatory story."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the physical carrier of \"impoliteness\" concrete by showing a specific scene, object, gesture, interaction, or situation rather than only explaining the concept.",
+        "Whether the core subject is visually specified enough to draw, including the people or objects involved, their pose or action, facial expression or body language, and any distinctive features that define what is actually seen.",
+        "Whether the image composition is described concretely, including where the subject is placed, what the viewer sees first, the framing or viewpoint, and how key elements are arranged in space.",
+        "Whether essential visual cues such as color, lighting, material, and texture are present so the scene can be rendered clearly by an illustrator or text-to-image model.",
+        "Whether the wording builds a visible scene rather than relying on abstract, decorative, or metaphorical language, so the description contains direct visual information."
+      ]
+    }
+  }
+}

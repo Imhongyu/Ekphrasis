@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "predicament" and "safeness" into one unified visual idea and image description.
+
+Core Idea:
+An uncracked, thick glass sphere containing a bird's nest rests securely between the tightly clamped, spiked teeth of a massive iron bear trap.
+
+Visual Description:
+In the center of the frame, a massive, rusted iron bear trap is snapped shut, its jagged, dark-grey metal teeth biting inward. Clamped directly between these sharp steel spikes is a perfectly spherical, thick glass orb that remains completely uncracked. Inside the pristine, transparent glass bubble sits a small, woven twig nest holding three smooth, pale-blue eggs. A warm, golden light radiates from within the nest, illuminating the smooth inner curve of the glass and casting a soft, amber glow onto the surrounding harsh, pitted metal of the trap. The trap itself rests on a bed of dry, brittle black leaves. Deep, shadowy crevices in the iron mechanism contrast heavily with the bright, serene luminescence of the enclosed egg clutch, highlighting the flawless, reflective surface of the protective sphere against the jagged iron.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

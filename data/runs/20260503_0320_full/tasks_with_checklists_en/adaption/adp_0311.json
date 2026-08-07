@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0311",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design a series of fun science knowledge posters with the theme of 'doing some science knowledge to go with meals during summer vacation', requiring a humorous and interesting visual style, content combining scientific questions with daily scenes, target audience is teenagers, communication channel is social media, knowledge covers 40 subject topics.",
+    "constraints": "1. Need to creatively transform complex scientific concepts into easy-to-understand visual expressions."
+  },
+  "constraints": "1. Need to creatively transform complex scientific concepts into easy-to-understand visual expressions.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still serves the core purpose of science communication by helping teens learn science knowledge, rather than becoming a generic summer joke, meme, or purely entertainment poster.",
+        "Whether the concept translates a complex scientific idea into an easy-to-understand visual expression, instead of only naming the science topic or relying on explanatory text.",
+        "Whether the idea fits teen audiences on social media with a poster-series logic that is quick to read and easy to share, rather than feeling like classroom material or long-form infographics.",
+        "Whether the concept can scale into a 40-topic series while keeping a clear summer vacation plus everyday scene framework, instead of working only as a one-off idea for a single subject."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the main intended image concrete enough to see directly, with the core subject or focal scene described in visible terms such as shape, pose, size, key features, and other essential attributes.",
+        "Whether the composition is clearly specified, including framing, viewpoint, spatial arrangement, foreground/background relations, and how the major elements are placed relative to one another.",
+        "Whether the visual surface qualities are rendered concretely, with explicit color palette, lighting conditions, and material or texture details rather than leaving these to assumption.",
+        "Whether the atmosphere is built through visual cues rather than merely named, so the image conveys mood via light, weather, gesture, environment, or color instead of only abstract mood words.",
+        "Whether the described visual details are internally consistent, with no clashes in scale, style, lighting, setting, or other image-level features that would make the scene impossible or unclear to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:49",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

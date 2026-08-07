@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0835",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Design the museum logo for Ningxia Art Museum (color and black-and-white versions), and design standard Chinese and English typography (Chinese: Ningxia Art Museum; English: Art Museum of Ningxia). The design should include the standard color of the logo, combination schemes of the logo and standard typography, and 2-3 derivative applications (e.g., business cards, paper cups, name cards, etc.).",
+    "constraints": "1. Reflect the public cultural attributes of the museum: public welfare, service, and inclusiveness."
+  },
+  "constraints": "1. Reflect the public cultural attributes of the museum: public welfare, service, and inclusiveness.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the design directly serves the Ningxia Museum of Art as a public art museum brand, rather than remaining at the level of a broad theme such as \"art\" or \"Ningxia\".",
+        "Whether the design clearly reflects the museum’s public, service-oriented, and inclusive cultural character, so it feels like a public cultural institution rather than a commercial, elite, or purely decorative expression.",
+        "Whether the Chinese name \"Ningxia Art Museum\" and the English name \"Art Museum of Ningxia\" are handled as a unified standard typography system, rather than only as a graphic mark or a simple bilingual juxtaposition.",
+        "Whether the submission fully covers the required deliverables, including the color logo, black-and-white version, the combination scheme of the symbol and standard type, and 2–3 practical derivative applications such as a business card, paper cup, or desk card."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core image is concretely presented, clearly specifying the main subject and the visual element that most needs concrete presentation rather than leaving key scene details to imagination.",
+        "Whether the composition is visually mapped, with framing, viewpoint, relative placement, and foreground, midground, and background relationships described so the layout is drawable.",
+        "Whether color, lighting, and material or texture are specified with enough palette, light source or quality, and surface detail to make the scene renderable.",
+        "Whether the atmosphere is shown through visible cues instead of just named, using concrete visual signs rather than abstract labels like \"eerie,\" \"warm,\" or \"dramatic.\"",
+        "Whether the visual details are internally consistent, with subject, setting, lighting, style, and scale working together without contradictions."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:06",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

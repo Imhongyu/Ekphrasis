@@ -1,0 +1,14 @@
+{
+  "package_dir": "outputs/text_tig_annotation_package_20260525",
+  "seed": 42,
+  "text_validation_rows": 720,
+  "text_llm_answer_rows": 720,
+  "tig_audit_rows": 300,
+  "text_tasks": 40,
+  "tig_tasks": 60,
+  "shards_for_text_and_tig": [
+    "full400_activebt_v2_singlepass_shard_001",
+    "full400_activebt_v2_singlepass_shard_002",
+    "full400_activebt_v2_singlepass_shard_003"
+  ]
+}

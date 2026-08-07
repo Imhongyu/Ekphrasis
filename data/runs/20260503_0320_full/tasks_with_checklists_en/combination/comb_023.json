@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_023",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "dispersion | lightlessness",
+    "distance": "0.759747"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as one unified entity rather than two separate objects merely placed together or attached.",
+        "Whether dispersion is genuinely built into the entity’s structure, function, or form, instead of appearing only as a surface pattern or surrounding effect.",
+        "Whether lightlessness is genuinely built into the entity’s structure, function, or form, instead of being reduced to simple darkness, coloring, or background context.",
+        "Whether both source concepts remain recognizable and neither one is effectively erased or dominated by the other.",
+        "Whether the connection between dispersion and lightlessness is conceptually meaningful rather than based only on a superficial shared trait."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described as a concrete, drawable form rather than only as “dispersion + lightlessness” in words or as two source objects listed separately.",
+        "Whether the core subject’s shape, structure, and proportions are specific enough to visualize, including its silhouette, how its parts connect, and what makes the fused body distinct.",
+        "Whether the image’s spatial composition is clear, including viewpoint, framing, relative placement, and how the fused entity sits in the scene.",
+        "Whether color, light, and material or texture are presented concretely enough that the reader can see what it looks like visually rather than only infer an atmosphere or mood.",
+        "Whether the visual details are internally consistent, so the fused form, lighting, scale, and surface qualities do not conflict with one another."
+      ]
+    }
+  }
+}

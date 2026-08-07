@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_014",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "mildew-spotted",
+    "Sample2": "nutcracker"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still clearly reads as a nutcracker rather than a generic moldy wooden object or another item.",
+        "Whether the temporal state is specifically mildew-spotted rather than merely old, dirty, decayed, rusty, or weathered.",
+        "Whether the mildew meaningfully alters the nutcracker’s form or material condition instead of appearing only as a surface pattern or cosmetic stain.",
+        "Whether the result presents a single transformed state of the object rather than a before-and-after story about mildew developing over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the nutcracker’s mildew-spotted transformation is shown through concrete visible changes to its surface, coloration, staining, wear, and structural condition, rather than only naming the state.",
+        "Whether the nutcracker itself is visually specified enough to draw—its shape, proportions, key parts, pose, and orientation are clearly described instead of left generic.",
+        "Whether the description gives usable composition details such as framing, viewpoint, placement in the scene, and spatial relationships, so the image’s layout is clear.",
+        "Whether material, texture, color, and lighting are concretely described with visual cues that an illustrator could render, rather than relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent, with the stated materials, lighting, and surface condition aligning with each other and with the mildew-spotted transformed state."
+      ]
+    }
+  }
+}

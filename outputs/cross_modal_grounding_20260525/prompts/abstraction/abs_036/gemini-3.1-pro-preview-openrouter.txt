@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ceasefire" into a visual idea and image description.
+
+Core Idea:
+Two opposing military bayonets are driven point-first into a scarred wooden table, their handles leaning inward to jointly support a fragile porcelain teacup.
+
+Visual Description:
+In the center of the frame, two serrated steel bayonets are embedded deeply into a heavily gouged, splintered oak table. The blades angle toward each other, their matte black, cross-hatched grips meeting at the top to form a makeshift bridge. Resting precisely on the junction of the two grips is a thin, translucent white porcelain teacup adorned with a faded blue floral pattern. Plumes of pale gray steam rise from the amber liquid inside the teacup, curling upward into the dark background. A single drop of amber tea clings to the rim of the cup. Warm, golden sunlight strikes the teacup and the upper halves of the bayonets from the left, casting sharp, elongated black shadows across the rough wooden surface below, contrasting with the cool, deep blue shadows in the room's corners.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

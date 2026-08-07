@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_070",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "goggles | nightie",
+    "distance": "0.774229"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea forms a single integrated object in which the goggles and nightie are structurally merged rather than merely placed together or attached.",
+        "Whether both source objects remain recognizable in the final entity, so neither goggles nor nightie is effectively lost or completely replaced by the other.",
+        "Whether the fusion depends on more than surface decoration or shared styling, meaning the goggles and nightie contribute to the object’s actual form or function.",
+        "Whether the result reads as one coherent hybrid entity rather than a bundle of separate parts that only happen to be combined."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused goggles-nightie entity itself is concretely presented as a single combined design rather than as two separate objects",
+        "Whether the core form, structure, proportions, and physical merging of the fused subject are specified clearly enough to sketch without inventing the main structure",
+        "Whether the composition is visually defined through viewpoint, framing, and spatial arrangement so the fused entity is clearly presented in the scene",
+        "Whether the material, color, texture, and lighting details are concrete and internally consistent enough to make the image renderable"
+      ]
+    }
+  }
+}

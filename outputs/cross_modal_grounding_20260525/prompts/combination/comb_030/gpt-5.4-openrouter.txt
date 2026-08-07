@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "predicament" and "safeness" into one unified visual idea and image description.
+
+Core Idea:
+A child’s safety pin is bent into the shape of a maze, with a tiny figure stranded at its center while the clasped point encloses the entire trap.
+
+Visual Description:
+Centered on a plain cream tabletop lies an oversized silver safety pin, its metal body twisted into a tight labyrinth of looping corridors. At the exact middle of the maze stands a tiny human figure in a red raincoat, frozen upright on a narrow polished path. The pin’s rounded head forms the outer entrance, while the sharp point is locked securely into the clasp at the far edge, completing the maze’s perimeter. The steel surface shows cool highlights and fine scratches along every curve. Small shadows from each metal wall fall crisply onto the tabletop, emphasizing the maze channels. The red coat’s matte fabric contrasts with the pin’s reflective chrome. The overall composition feels tense yet orderly, with every element contained inside the closed form.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_043",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "binomial | hard-boiled egg",
+    "distance": "0.823133"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the binomial remains recognizable as a binomial in the fused entity, rather than being reduced to generic mathematical marks or an unrelated abstract symbol.",
+        "Whether the hard-boiled egg remains recognizable as a hard-boiled egg, not just as a generic oval, shell, or egg-like form.",
+        "Whether the two source objects are truly merged into one single visual entity instead of remaining side by side, stacked, mounted, or otherwise merely attached.",
+        "Whether neither source is reduced to a mere decoration, label, or surface pattern on the other object.",
+        "Whether the fusion is based on a meaningful structural or functional correspondence between the binomial and the hard-boiled egg, rather than only on shallow shared traits like shape, color, or simplicity."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused binomial–hard-boiled-egg entity is described as a single concrete object with visible form, structure, and material qualities, rather than only mentioning the two source objects separately.",
+        "Whether the description specifies enough of the subject’s visual details—shape, proportions, surface texture, and any distinctive features—so an illustrator would not need to invent the core appearance.",
+        "Whether the image’s spatial composition is clear, including framing, viewpoint, placement, and how the fused entity relates to any surrounding elements.",
+        "Whether the description provides concrete visual cues for color, lighting, and texture/material, instead of relying on abstract mood words or evaluative language."
+      ]
+    }
+  }
+}

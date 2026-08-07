@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "empowerment" into a visual idea and image description.
+
+Core Idea:
+A woman standing on a rock at the edge of a vast, serene lake, with a single lotus flower blooming in her hand.
+
+Visual Description:
+The woman stands confidently with her feet shoulder-width apart, her arms relaxed by her sides, and the lotus flower held gently in her right hand. The rock beneath her feet is weathered and rough, with visible cracks and crevices. The woman's hair is tied back in a loose ponytail, with a few strands framing her face. Her eyes are cast downward, gazing at the flower. The lotus flower is a vibrant yellow, with delicate petals and a prominent center. The surrounding lake is a deep, calm blue, with a few ripples disturbing the surface. The atmosphere is peaceful, with a subtle mist rising from the water.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

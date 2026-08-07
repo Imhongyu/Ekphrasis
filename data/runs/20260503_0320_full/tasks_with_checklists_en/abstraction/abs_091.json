@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_091",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "dizziness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to dizziness specifically rather than a neighboring state such as confusion, nausea, fear, intoxication, or faintness.",
+        "Whether the visual connection works without text or verbal explanation, so the concept is readable from the image itself.",
+        "Whether it captures the core bodily experience of dizziness, such as spinning, wobbling, imbalance, or vertigo, rather than only a generic sense of motion or chaos.",
+        "Whether the chosen visual carrier is a direct and concrete fit for dizziness rather than relying on an overused symbol or a metaphor that needs multiple interpretive steps to land."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core physical carrier of dizziness is shown as a concrete scene, object, or situation rather than only explained as a concept or metaphor.",
+        "Whether the main subject’s visible form and motion cues are specific enough to draw, such as posture, tilt, sway, spin, blur, or imbalance, without the illustrator having to invent them.",
+        "Whether the composition is clearly described in terms of viewpoint, framing, and the relative placement or movement of elements in the scene.",
+        "Whether the description provides concrete visual rendering cues such as color, lighting, material, texture, or surface effects instead of only naming a mood.",
+        "Whether the visual details are mutually consistent and do not create contradictory cues about scale, motion, lighting, or scene logic."
+      ]
+    }
+  }
+}

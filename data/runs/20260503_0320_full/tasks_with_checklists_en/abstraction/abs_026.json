@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_026",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "precedence"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a clear relational edge of precedence, with one element coming before, taking priority over, or outranking another rather than just depicting a standalone object or generic activity.",
+        "Whether it stays focused on precedence rather than drifting toward a neighboring idea such as hierarchy, dominance, importance, promotion, or simple sequence.",
+        "Whether the concept can be understood from the visual content alone, without relying on text, labels, numbers, or explanatory captions to make the meaning work.",
+        "Whether the chosen visual carrier is specific to precedence and not just a generic symbol of order or rank that could equally stand for many other abstract ideas.",
+        "Whether the link to precedence is direct and immediately inferable rather than requiring a chain of metaphorical reasoning or multiple interpretive steps."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely shows the physical carrier of “precedence” by depicting an actual scene, object, or situation rather than only explaining the concept in words.",
+        "Whether the main visual subject is specified in enough detail, including its form, state, pose or action, proportions, or distinctive features, so an illustrator would not need to invent the core subject.",
+        "Whether the spatial composition is clear, including arrangement, viewpoint, framing, and the relative positions of the key elements in the image.",
+        "Whether the visual rendering cues are concrete, such as color palette, lighting, material, texture, and surface qualities, instead of being left unspecified.",
+        "Whether the described details are internally consistent and visually grounded, with no incompatible scene elements and with mood conveyed through visible cues rather than abstract labels alone."
+      ]
+    }
+  }
+}

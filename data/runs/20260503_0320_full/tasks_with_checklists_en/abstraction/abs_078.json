@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_078",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "rectangle"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as a rectangle specifically rather than drifting toward a square, parallelogram, trapezoid, or generic polygon.",
+        "Whether the rectangle is communicated by the visual content alone, without relying on text, labels, captions, or explicit naming inside the image.",
+        "Whether the concept is conveyed through a direct visual carrier of “rectangle,” rather than a loosely related object or scene that only implies rectangles after explanation.",
+        "Whether rectangle is the main target concept, rather than just a secondary attribute of a broader subject such as a window, screen, building, or diagram."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely shows the physical carrier of rectangle as an actual object, surface, or scene, rather than only explaining the concept in abstract or metaphorical terms.",
+        "Whether the rectangle’s visible form is specified clearly enough, including proportions, orientation, edges, corners, size, and placement, so an illustrator would not have to invent the main shape details.",
+        "Whether the spatial composition is stated concretely, including viewpoint, framing, and the rectangle’s relationship to surrounding elements, instead of leaving the image layout vague.",
+        "Whether the description provides enough renderable visual cues, especially color, lighting, material, or texture, to make the image easy to picture and draw.",
+        "Whether the visual details are internally consistent, without conflicting cues about scale, style, lighting, or physical properties."
+      ]
+    }
+  }
+}

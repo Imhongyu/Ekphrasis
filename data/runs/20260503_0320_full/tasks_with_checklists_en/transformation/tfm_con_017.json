@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_017",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "sandbox",
+    "Sample2": "hummingbird"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as a hummingbird at a glance, rather than losing the source object’s identity.",
+        "Whether the sandbox context actually reshapes the hummingbird’s form, scale, material, or behavior, instead of leaving it as a normal hummingbird simply sitting in sand.",
+        "Whether the idea reflects the sandbox’s own logic—such as granular sand, digging or building, toy-scale enclosure, or play-area constraints—rather than treating sandbox as a generic backdrop.",
+        "Whether the concept remains a transformed hummingbird rather than a quiet substitution with a different sandbox-native object or toy that only loosely suggests the target."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the hummingbird is described concretely enough to visualize as a transformed object, including its body shape, wings, beak, pose, and any sandbox-induced changes.",
+        "Whether the sandbox context is shown through a clear visual relationship rather than only being named, such as the bird being placed in sand, interacting with sand particles, partially buried, or otherwise spatially integrated into a sandbox setting.",
+        "Whether the description includes enough visible image details for rendering, such as composition, viewpoint or framing, color palette, light, and surface or texture, so an illustrator would not need to invent major visual choices.",
+        "Whether the visual details are internally consistent and drawable as one scene, without conflicting scale, materials, or lighting that would make the image impossible to depict coherently."
+      ]
+    }
+  }
+}

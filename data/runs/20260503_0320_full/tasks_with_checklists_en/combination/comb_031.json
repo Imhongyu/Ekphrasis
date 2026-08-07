@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_031",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "greed | odometer",
+    "distance": "0.793619"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether greed is built into the object’s structure or function rather than only shown through extra symbols, money imagery, labels, or surface ornament.",
+        "Whether the odometer remains clearly recognizable and operational in the fusion rather than being replaced so much that the result is mainly just greed with little odometer left.",
+        "Whether the two source objects are merged into one unified entity rather than presented as separate parts merely attached, stacked, or placed beside each other.",
+        "Whether the connection between greed and odometer is conceptually meaningful, not just based on a shared trait like counting or numbers, and whether the odometer’s measuring role relates directly to greed through accumulation, escalation, or insatiability."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused greed-and-odometer entity is shown as one concrete visual object, creature, or machine with a specific shape, structure, and material qualities, rather than merely describing greed and an odometer as separate ideas.",
+        "Whether the description gives enough spatial and compositional detail, such as viewpoint, framing, pose or orientation, and the arrangement of key parts, for the image to be drawn without guessing.",
+        "Whether color, lighting, and surface texture are specified in concrete visual terms instead of being left to vague mood words or general impressions.",
+        "Whether the description is internally consistent in its visual details, especially in how the fusion works physically, so that the form, scale, style, and properties do not conflict with one another.",
+        "Whether the language stays imageable and concrete, using visible features rather than abstract or symbolic wording that requires the reader to infer what the scene looks like."
+      ]
+    }
+  }
+}

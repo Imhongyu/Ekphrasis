@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_077",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "film | pricelist",
+    "distance": "0.769417"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the film and pricelist are genuinely fused into one single entity rather than merely placed together or stacked side by side.",
+        "Whether both source objects remain recognizable in the merged result instead of one object being absorbed, reduced, or lost.",
+        "Whether the combination is structurally or functionally integrated rather than just a pricelist printed on, patterned after, or attached to a film.",
+        "Whether the fusion relies on a meaningful transformation or correspondence between the two objects rather than a superficial shared trait like shape, color, or layout."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused film–pricelist object itself is concretely visualized, showing what the merged entity looks like in form, structure, surface, and material rather than describing the two source objects separately.",
+        "Whether the image composition is clear enough to draw, including the main subject’s placement, framing, viewpoint, scale, and the arrangement of surrounding elements relative to the fused object.",
+        "Whether color, lighting, and texture are specified in concrete visual terms, such as palette, sheen, paper grain, screen glow, reflections, shadows, or other material cues that make the image renderable.",
+        "Whether the description relies on visible details instead of abstract mood words, so any atmosphere is conveyed through specific visual cues rather than vague terms.",
+        "Whether the visual details are internally consistent, so the fusion, scale, lighting, and material qualities do not contradict one another or produce an impossible image."
+      ]
+    }
+  }
+}

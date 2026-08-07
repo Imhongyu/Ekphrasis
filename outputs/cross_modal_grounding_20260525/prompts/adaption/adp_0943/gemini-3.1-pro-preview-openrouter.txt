@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Design and build the 2026 West Plaza Slow Flash Block for Taiyuan Mixc. The core task is to plan and execute the overall West Plaza Slow Flash Block with the theme 'WEST PARK 7.0'. The scope of services includes theme creative planning, KV design, theme atmosphere area creation, material production, transportation, on-site installation, and recycling. Qualification requirements: at least 2 signed or completed art installation projects in the past 2 years.
+
+Core Idea:
+A giant, modular terrarium hourglass functioning as a pop-up plaza pavilion dispenses oversized botanical structures across an urban grid to represent WEST PARK 7.0.
+
+Visual Description:
+In the center of a paved concrete plaza sits a towering, transparent acrylic hourglass structure. The top bulb of the hourglass contains dense, emerald-green ferns and thick, fibrous moss mats. A thick, metallic silver structural frame supports the acrylic glass. From the narrow central pinch of the hourglass, a cascade of oversized, magenta synthetic flower petals and matte-white geometric vines spills onto the plaza floor. These vines weave through three scattered, cobalt-blue modular seating cubes. Above the installation, a suspended, laser-cut steel sign reads "WEST PARK 7.0" in bold, block letters. Harsh, directional afternoon sunlight casts sharp, elongated black shadows from the steel sign and the acrylic curves onto the pale grey concrete ground. A warm, golden glare reflects off the upper left curve of the transparent acrylic bulb.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

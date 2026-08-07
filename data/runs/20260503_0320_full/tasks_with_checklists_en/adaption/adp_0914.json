@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0914",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Chengdu Symphony Orchestra 2024-2025 Season Poster Visual Creative Design Call, deadline October 30, 2024, requires the poster's visual creativity to fully express the creative intent, with positive and healthy content that conveys positive energy. Submissions should be compressed and sent to the designated email address. Selected works will receive concert tickets and officially authorized souvenirs.",
+    "constraints": "1. Chengdu Symphony Orchestra 2024-2025 Season Poster Visual Creative Design Call\n2. The poster's visual creativity fully expresses the creative intent"
+  },
+  "constraints": "1. Chengdu Symphony Orchestra 2024-2025 Season Poster Visual Creative Design Call\n2. The poster's visual creativity fully expresses the creative intent",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly anchors to the 'Chengdu Symphony Orchestra 2024-2025 Season Poster' specifically, rather than becoming a generic symphony, music, or cultural-poster idea.",
+        "Whether the visual concept communicates a 'season' identity and the continuity of the orchestra's annual programming, instead of only suggesting a single concert, one piece, or a vague musical atmosphere.",
+        "Whether the poster image can directly express the creative intention without relying on explanatory text, so the concept works as a standalone visual proposition.",
+        "Whether the idea stays within a positive, healthy, public-facing cultural communication frame appropriate for an orchestra season poster, rather than drifting into unrelated commercial, decorative, or purely abstract directions."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, its form or pose, the setting, and the key brief-required visual elements, so an illustrator could start rendering without guessing the core scene.",
+        "Whether the composition is visually specified, including how elements are arranged in space, framing, viewpoint, scale relationships, foreground/background, and what dominates the image.",
+        "Whether color, lighting, and material or texture are concretely described, using specific palette choices and visible surface qualities rather than vague mood words or abstract descriptors.",
+        "Whether the visual details are internally consistent and drawable as one scene, with no conflicts among subject, lighting, environment, and style, and with any atmosphere supported by visible cues rather than merely asserted."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:07",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

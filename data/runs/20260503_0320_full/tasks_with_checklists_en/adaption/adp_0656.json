@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0656",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design visual materials around the themes of Lei Feng spirit and ecological protection, including visual materials for theme presentations, visual support for cultural performances, and promotional materials for waste sorting education. Integrate social issues such as green travel and waste sorting. The participating organization is the Beijing Blue Sky Environmental Protection Volunteer Service Team.",
+    "constraints": "1. Around the themes of Lei Feng spirit and ecological protection\n2. Design visual materials"
+  },
+  "constraints": "1. Around the themes of Lei Feng spirit and ecological protection\n2. Design visual materials",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept’s main message directly combines Lei Feng spirit with ecological protection, rather than drifting into a broader volunteer, green, or civic-good theme.",
+        "Whether the idea is actually usable as visual material for the brief’s three contexts—theme presentation, performance support, and garbage-sorting publicity—instead of only working as a single poster or generic campaign image.",
+        "Whether the concept visibly supports the brief’s specified social issues, especially green travel and garbage classification, instead of staying at a purely abstract environmental protection level.",
+        "Whether the visual logic can stand on its own to show the connection between Lei Feng spirit and the campaign’s ecological message, without depending on surrounding copy or explanation to make the link understandable.",
+        "Whether the concept fits the stated participant identity and public-interest context of the Beijing Blue Sky Environmental Protection Volunteer Service Team, rather than feeling like a disconnected local, commercial, or unrelated institutional campaign."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject and all brief-required elements are described in concrete visual terms so the intended image can be pictured rather than only understood conceptually.",
+        "Whether the spatial composition is clear, including framing, viewpoint, scale, and the relative placement of major elements, so the scene can be laid out without guessing.",
+        "Whether color, lighting, and material or texture are specified concretely, including palette, light source, shadows, sheen, roughness, and translucency, rather than only using mood words.",
+        "Whether the description is internally consistent, with no conflicting visual instructions about time of day, illumination, style, scale, or setting that would prevent a single coherent image.",
+        "Whether the wording adds real visual information instead of decorative abstraction, avoiding poetic, evaluative, or metaphorical language that sounds vivid but leaves the picture underspecified."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:57",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

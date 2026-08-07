@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_063",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "inconceivability"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea specifically conveys that the mind cannot form a coherent image or understanding of the thing, rather than drifting toward a nearby concept like mystery, ignorance, impossibility, or confusion.",
+        "Whether the visual meaning is self-contained, so the viewer can grasp the concept from the image alone without needing a title, caption, label, or spoken explanation.",
+        "Whether the proposed carrier is a concrete visual form, scene, or relationship that directly stands in for inconceivability, rather than a generic symbol for emptiness, chaos, or the unknown.",
+        "Whether the connection from the visual to the target concept is immediate and intuitive, rather than requiring multiple symbolic steps or verbal reasoning to decode."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of \"inconceivability\" is shown concretely, with an actual scene, object, or situation described in visible, drawable terms rather than only as a metaphor or concept.",
+        "Whether the central subject is visually specified enough to sketch, including its form, pose or state, proportions, and defining features.",
+        "Whether the image’s composition is clearly laid out, including framing, viewpoint, spatial arrangement, and the relationship between key elements.",
+        "Whether the description supplies concrete renderable cues such as color, lighting, and material or texture, rather than relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent, with no contradictions in scale, setting, lighting, or style that would make the image impossible or unclear to visualize."
+      ]
+    }
+  }
+}

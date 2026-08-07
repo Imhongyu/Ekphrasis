@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign, aiming to inspire young people aged 15-25 to actively participate in anti-racial discrimination actions, emphasizing the importance of individuals actively opposing stereotypes in daily life. The plan needs to have cross-regional applicability.
+
+Core Idea:
+A diverse young hand peels back a flat, printed paper mask of a stereotyped face from its own skin, revealing the unique living features underneath.
+
+Visual Description:
+Centered close-up of a young person's face against a plain warm beige studio backdrop. Their own hand, fingers steady, grips the edge of a thin matte paper mask printed in flat halftone dots with a generic caricatured expression — exaggerated eyes, simplified skin tone, bold black outlines. The paper curls upward from the cheek and brow, casting a soft hard-edged shadow across the jaw. Beneath the peeling paper, real skin emerges in rich natural tones, showing freckles, a small scar, fine eyelashes, and one clear brown eye catching crisp daylight. The torn paper edge is jagged, fibrous, slightly crumpled. In the lower corner, small white sans-serif text reads "UNESCO — Stand Up Against Racism." Composition is symmetrical, quiet, photographic, with shallow depth of field blurring the background.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

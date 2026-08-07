@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_027",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "moss",
+    "Sample2": "syringe"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the syringe remains clearly identifiable as a syringe in its overall structure, including the body, plunger, and needle relationship, rather than becoming a vague moss object.",
+        "Whether moss is the actual constitutive material of the syringe rather than only a surface texture, color, or pattern on a normal syringe shape.",
+        "Whether the syringe’s form is genuinely altered by moss-like physical properties such as softness, fuzziness, clumping, irregular growth, or porous texture, rather than retaining a rigid plastic or metal appearance.",
+        "Whether the concept uses moss specifically rather than a different substitute material such as generic greenery, grass, fabric, or other organic-looking matter."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed syringe is described concretely enough to visualize its moss material conversion, including how moss alters the syringe’s silhouette, surface, needle, plunger, and other structural parts rather than just calling it a moss syringe.",
+        "Whether the description specifies the key visible moss cues that make the material readable, such as dense spongy texture, dampness, tiny filaments, clumps, layered growth, earthy green tones, or patches spreading over the hard surfaces.",
+        "Whether the image’s spatial composition is clear enough to draw, including framing, viewpoint, scale, and the syringe’s position in space so the object is not left floating in an unspecified or generic setup.",
+        "Whether color, lighting, and surface finish are concrete rather than implied, including whether the moss looks wet or dry, matte or glossy, and how light interacts with the transformed object to reveal texture and form.",
+        "Whether the visual details are internally consistent, so the syringe’s material transformation, texture, and structural condition do not contradict each other or leave the reader with incompatible cues."
+      ]
+    }
+  }
+}

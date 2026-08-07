@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_036",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "indivisibleness | bodice",
+    "distance": "0.795220"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result reads as one unified entity rather than a bodice with a separate object, symbol, or label attached to it.",
+        "Whether the bodice remains clearly recognizable in the fused design, rather than being lost or replaced by a generic shape.",
+        "Whether indivisibleness is expressed through the object’s structure or function, such as seamlessness, unbroken continuity, or inherent wholeness, rather than only by decoration or surface motifs.",
+        "Whether the connection between indivisibleness and bodice is conceptually meaningful, rather than based on a shallow visual similarity or arbitrary mashup."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely described as one coherent object, showing how indivisibleness and bodice merge in shape, structure, and visible features rather than only naming the two source objects separately.",
+        "Whether the core silhouette and geometry are specified clearly enough to sketch, including outline, proportions, orientation, opening or seam placement, and any defining contours of the fused form.",
+        "Whether the description gives renderable surface cues such as color, material, texture, lighting, and shadow instead of relying mainly on abstract or evaluative wording.",
+        "Whether the spatial composition is clear, including framing, viewpoint, placement, and what surrounds or supports the fused object, so the image can be laid out without guesswork.",
+        "Whether the visual details remain internally consistent, with no clashes in scale, material, structure, or lighting that would make the fused entity hard to imagine or draw."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_116",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "avatar"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a visual stand-in or representative for a person or identity, rather than the person themselves or an unrelated object.",
+        "Whether the concept reads as a chosen self-representation or persona, not just a generic symbol of a user, face, or character.",
+        "Whether the avatar meaning is conveyed by the visual scene alone, without needing a caption, username, or other text to explain it.",
+        "Whether the idea stays specific to avatar instead of drifting into a neighboring concept like mask, disguise, costume, profile picture, or game character."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the avatar’s physical carrier is concretely shown as a visible figure, object, or scene that can be directly illustrated.",
+        "Whether the avatar’s core subject is visually specific enough, with clear form, pose, proportions, identity cues, or defining features.",
+        "Whether the scene’s composition is clear, including setting, framing, viewpoint, and the spatial relationship between the avatar and other elements.",
+        "Whether key renderable details are given, especially color, lighting, and material or texture, so the image can be visualized without major gaps.",
+        "Whether the description is internally consistent and imageable, with no conflicting visual claims and no vague mood words replacing actual visual cues."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "foulness" into a visual idea and image description.
+
+Core Idea:
+A multi-tiered wedding cake sags as its decorative frosting splits apart, revealing an inner core of writhing larvae and rotting organic matter.
+
+Visual Description:
+In the center of a cracked marble table sits a three-tiered wedding cake leaning asymmetrically to the left. The cake's exterior features smooth white fondant and delicate sugar roses, but deep fissures tear through the icing. From these jagged splits, a thick, olive-green fluid oozes downward, pooling on the silver cake stand. The exposed interior of the cake consists of porous, ash-grey sponge laced with sprawling veins of fuzzy black mold. Hundreds of pale, segmented maggots cluster over the damp grey crumb, some spilling out onto the white fondant ledges. At the apex, a plastic bride-and-groom topper sinks into a sunken crater of bubbling brown sludge. Harsh, top-down fluorescent light casts sharp, unforgiving shadows beneath the sugar roses and illuminates the slick, wet texture of the green fluid and the wriggling larvae.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

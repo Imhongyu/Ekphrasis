@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ridicule" into a visual idea and image description.
+
+Core Idea:
+A shattered mirror reflecting fragmented faces, each one laughing mockingly.
+
+Visual Description:
+A large, cracked mirror lies on the floor, its surface split into jagged pieces. Each shard reflects a different face, all distorted and grinning with exaggerated expressions. The left shard shows a man with a red nose and wide, gleaming eyes, lit by a harsh white light. The right shard displays a woman with a painted mouth and sharp, glittering teeth, backlit by a warm golden glow. The background is a deep blue void with faint silhouettes of people moving in the distance. The mirror’s edges are dark and rough, with a metallic sheen, while the fragments have a glassy, reflective texture.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

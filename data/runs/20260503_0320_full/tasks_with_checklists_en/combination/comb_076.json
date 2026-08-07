@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_076",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "north | thunderstorm",
+    "distance": "0.770030"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both north and thunderstorm remain recognizable as active parts of the final entity, rather than one source disappearing into the other.",
+        "Whether the two sources are genuinely fused into one entity, instead of being merely placed side by side, stacked, or attached as separate components.",
+        "Whether neither source is reduced to a surface treatment, symbol, or backdrop for the other, for example one becoming just a color scheme, pattern, or setting.",
+        "Whether the fusion is based on a meaningful structural or functional integration, rather than a weak shared trait or loose association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused north–thunderstorm result is presented as a single concrete visual entity rather than only naming the two source ideas separately or discussing the concept abstractly.",
+        "Whether the entity’s form is specific enough to draw, including its overall shape, proportions, silhouette, pose, and how the northern and storm elements are physically merged.",
+        "Whether the description provides renderable visual cues such as color, lighting, texture, material, and surface details instead of leaving those qualities to the reader’s imagination.",
+        "Whether the spatial composition is clear, including scale, placement in frame, viewpoint, and the relationship between the fused entity and any surrounding environment or secondary elements.",
+        "Whether the visual details are internally consistent, with atmosphere and effects supported by observable cues rather than by mood words alone."
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0310",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design a science popularization livestream poster with the theme of Douyin science course for kids. It should depict a scene where children are fully engaged with knowledge. Create differentiated posters for different science venues. The color palette should be fresh and dreamy, with elements that combine the unique features of each science museum and child characters. Details should incorporate fluorescent colors, bubbles, and other decorative elements.",
+    "constraints": "1. Assign a unique visual personality to each venue\n2. Avoid a \"cold and aloof\" feel, emphasizing fun and approachability"
+  },
+  "constraints": "1. Assign a unique visual personality to each venue\n2. Avoid a \"cold and aloof\" feel, emphasizing fun and approachability",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly works as a poster for a kids’ science livestream course, rather than drifting into a generic science promotion or a venue introduction.",
+        "Whether the concept directly shows children and knowledge or science mixing together in the visual scene, instead of only placing child figures near science symbols.",
+        "Whether each science venue is given a distinct visual personality based on its own characteristics, instead of using one uniform science style for all versions.",
+        "Whether the concept keeps a fresh, dreamy, playful, and approachable tone with fluorescent accents and bubble-like decorative elements, while avoiding a cold or distant feel."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the intended image concretely enough to visualize immediately, with the main subject and full scene described in specific visual terms rather than abstract or interpretive language.",
+        "Whether the core subject is visually specified with enough detail, including form, pose, proportions, salient features, and distinguishing attributes, so an illustrator would not need to invent its appearance.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial arrangement, scale relationships, and where the major elements sit in the image.",
+        "Whether the description gives concrete visual cues for color, lighting, and material or texture, so the image’s surface qualities and illumination can actually be rendered rather than merely implied by mood words.",
+        "Whether the described visual details are internally consistent and imageable as one scene, with no conflicts in lighting, scale, setting, or style that would prevent a coherent picture from being formed."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:45",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

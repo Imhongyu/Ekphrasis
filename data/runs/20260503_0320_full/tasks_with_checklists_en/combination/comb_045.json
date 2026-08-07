@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_045",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "griefless | starship",
+    "distance": "0.823439"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is a single unified entity rather than a starship with griefless details merely added on, or the two objects placed side by side.",
+        "Whether the griefless aspect is built into the object’s structure or function, instead of being conveyed only by mood, color, or other surface cues.",
+        "Whether both source concepts remain recognizable enough that neither one is effectively lost or swallowed by the other.",
+        "Whether the connection between griefless and starship is conceptually meaningful, not just based on a shallow shared trait or label."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused griefless-starship entity itself is described concretely enough to visualize as a single new object, not just the two source ideas side by side, but as a genuinely merged form with its own structure and distinguishing parts.",
+        "Whether the description specifies the entity’s visible shape and spatial arrangement clearly, including overall silhouette, proportions, orientation, viewpoint, and how the major components are positioned relative to one another.",
+        "Whether the description gives enough concrete surface-level rendering cues, including material and texture, color palette, lighting, and key physical details that an illustrator or image model could directly use.",
+        "Whether the description builds the intended mood through visible cues rather than only naming an emotion or abstract tone, such as environment, lighting, damage, wear, glow, emptiness, or other scene details that make the atmosphere legible.",
+        "Whether the visual details are internally consistent and mutually compatible, with no clashes in scale, style, lighting, or material treatment that would make the fused image hard to render coherently."
+      ]
+    }
+  }
+}

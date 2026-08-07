@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.
+
+Core Idea:
+A suspended rope bridge woven from many people’s joined hands stretches from a cramped shantytown cliff to a thriving village, carrying one family across.
+
+Visual Description:
+In the foreground, a mother, father, and child walk midway across a narrow bridge whose planks are replaced by interlocked human hands and forearms, each hand gripping the next to form a continuous path. The hands vary in skin tone, sleeve fabric, bracelets, and work gloves, making each connection visibly distinct. On the left cliff, a dense settlement of patched tin-roof shacks, cracked buckets, sagging laundry lines, and dusty footpaths clings to dry brown rock. On the right cliff, a compact village of solid brick homes, a school building, market stalls, water tanks, planted trees, and neat stone paths sits on stable green ground. Beneath the bridge, a deep ravine drops away with exposed rock layers. The family carries a satchel, a tool bundle, and a schoolbook.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

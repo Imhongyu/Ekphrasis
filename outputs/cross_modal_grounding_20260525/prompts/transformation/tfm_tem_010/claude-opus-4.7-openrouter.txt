@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show tape recorder in the state of pressure-pressed, and create a visual idea and image description.
+
+Core Idea:
+A vintage tape recorder is crushed under a massive transparent acrylic block, its plastic casing buckling outward, cassette door splintered, and magnetic tape squeezing out from every seam.
+
+Visual Description:
+A boxy beige-and-charcoal 1980s tape recorder sits centered on a smooth concrete-gray surface. A thick, clear acrylic cube presses down from above, its glossy underside flattening the recorder's top panel into a concave dish. The plastic casing of the recorder bulges outward at the sides, with hairline white stress fractures spidering across its beige shell. The cassette door has split open, and glossy brown magnetic tape spills out in tangled, ribbon-like loops, squeezed through every visible seam and button gap. Two chrome reels are warped into ovals, tilting sideways. The number "REC" button is pushed flat into its socket. Soft, even studio lighting catches the acrylic block's edges with crisp highlights, casting a faint compressed shadow beneath the crumpled recorder against a seamless pale-gray backdrop.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

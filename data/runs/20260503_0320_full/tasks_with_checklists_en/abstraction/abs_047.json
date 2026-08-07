@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_047",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "stabilization"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows a visible move from instability to steadiness, so it reads as stabilization rather than just a static balanced or calm state.",
+        "Whether it stays centered on stabilization instead of drifting to a nearby idea like balance, support, protection, control, or safety.",
+        "Whether it avoids collapsing into a broad parent idea like order, steadiness, or calmness that loses the specific meaning of making something stable.",
+        "Whether the concept can be understood from the visual itself without relying on labels, captions, arrows, or other verbal cues.",
+        "Whether the connection to stabilization is direct and intuitive, rather than requiring a multi-step metaphor or explanation to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of stabilization is concretely presented through a physical carrier that can be drawn, rather than only explained in words.",
+        "Whether the core subject is visually specified clearly enough to depict, including its form, pose or state, proportions, and distinguishing features.",
+        "Whether the spatial composition is described, including where the main elements sit in the frame, how they relate in size and position, and the viewpoint or framing.",
+        "Whether the visual rendering cues are concrete enough to guide depiction, including color, lighting, material, texture, and surface qualities.",
+        "Whether the description supports the intended atmosphere with visible cues and remains internally consistent without conflicting visual statements."
+      ]
+    }
+  }
+}

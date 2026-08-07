@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "predicament" and "safeness" into one unified visual idea and image description.
+
+Core Idea:
+A person trapped in a maze of transparent safety nets, desperately holding onto a rope tied to a floating compass.
+
+Visual Description:
+The person is suspended mid-air, surrounded by a translucent, grid-like safety net that appears to be made of meshed fibers. The net is transparent, allowing the geometrical shapes of the maze to be visible behind it. The person's hands are grasping a sturdy rope wrapped tightly around their arms and shoulders, with the other end of the rope tied to a miniature compass that floats beside them. The compass has a yellow dial with black numbers and a red needle, and its glass surface is slightly cracked. The person's face is contorted in a mix of fear and determination. The rope and compass are the only objects with a metallic sheen, while the safety net has a matte finish.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

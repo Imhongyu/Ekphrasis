@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_080",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "waveform"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows an oscillating trace with repeated peaks and troughs rather than a one-off curve, blob, or arbitrary line.",
+        "Whether the visual reads as a signal or measurement over time or amplitude rather than as a literal ocean wave, ripple, or other physical wave phenomenon.",
+        "Whether the concept is understandable from the image alone without relying on the word waveform, captions, labels, or notation.",
+        "Whether the connection to waveform is direct rather than requiring a multi-step metaphor or explanation to make sense.",
+        "Whether the idea stays specific to waveform instead of drifting into a neighboring concept such as vibration, pulse, sound, electricity, or generic motion."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of the waveform concept, such as the actual scene, object, surface, or mechanism that visually embodies it rather than only explaining the metaphor or meaning.",
+        "Whether the core visual subject is sufficiently specified for drawing, including its shape, proportions, state, and distinctive features so the main form does not need to be invented.",
+        "Whether the image composition is clear, including foreground and background, element arrangement, viewpoint or framing, and the spatial relationship between the waveform-bearing element and other parts of the scene.",
+        "Whether the description gives concrete renderable details such as color, lighting, and material or texture so the image is visually definite rather than generic or vague.",
+        "Whether the visual details are mutually consistent, including lighting, setting, scale, and style, without conflicts that would make the image impossible or incoherent."
+      ]
+    }
+  }
+}

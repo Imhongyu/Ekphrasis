@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_037",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "resonance | conveyor",
+    "distance": "0.793464"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain recognizable in the fusion, so the result still clearly reads as involving resonance and conveyor rather than collapsing into only one source.",
+        "Whether the two sources are truly merged into one object, instead of being merely placed side by side, stacked, or attached as separate parts.",
+        "Whether resonance and conveyor each contribute meaningfully to the entity’s structure or function, rather than one source serving only as surface decoration, pattern, or an external effect.",
+        "Whether the connection between resonance and conveyor is based on a real structural or functional correspondence, rather than a shallow similarity such as shared shape, color, or other superficial traits."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely, not just as \"resonance\" and \"conveyor\" as separate ideas, but as the actual merged object or creature with a clear form, structure, and material appearance.",
+        "Whether the core visual details are sufficiently specified for drawing, including the fused entity’s shape, proportions, key parts, surface texture, and any distinctive mechanical or acoustic features.",
+        "Whether the composition and spatial arrangement are clear, including how the fused entity is framed, viewed, oriented, and positioned relative to any other elements in the scene.",
+        "Whether color, lighting, and atmosphere are visually grounded rather than merely stated, with concrete cues for palette, illumination, and mood that do not contradict each other."
+      ]
+    }
+  }
+}

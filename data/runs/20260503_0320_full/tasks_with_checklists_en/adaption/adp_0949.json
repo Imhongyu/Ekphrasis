@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0949",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Select a piece from your personal portfolio and create a new visual work inspired by its theme. Deliverables include the new visual work, a documentation of the creative process, and an explanatory article.",
+    "constraints": "1. Select a piece from your personal portfolio and create a new visual work inspired by its theme\n2. Deliverables include the new visual work, a documentation of the creative process, and an explanatory article"
+  },
+  "constraints": "1. Select a piece from your personal portfolio and create a new visual work inspired by its theme\n2. Deliverables include the new visual work, a documentation of the creative process, and an explanatory article",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether a specific work from the creator's personal portfolio is clearly selected as the source, and the new concept is developed around that work's theme rather than loosely borrowing a personal style or elements from other works.",
+        "Whether the new visual work itself makes the connection to the original work's theme understandable, rather than relying mainly on explanatory text, the title, or later documentation to establish that link.",
+        "Whether the task is treated as a genuinely new visual creation instead of a redraw, replica, minor revision, or a superficial variant of the original work.",
+        "Whether the three required deliverables are all fully covered — the new visual work, the creative process documentation, and the creative explanation article — and each has a clear role in the overall proposal."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject is described concretely enough to visualize, including its form, pose, proportions, distinguishing features, and defining details.",
+        "Whether the image’s composition is made clear through explicit framing, viewpoint, camera distance, spatial layout, and the relative placement of key elements.",
+        "Whether the visual rendering cues are concrete, with imageable color palette, lighting conditions, and material or texture details.",
+        "Whether the atmosphere is built through visible cues, with the mood supported by concrete visual elements rather than only broad emotional labels.",
+        "Whether the entire intended image is presented with enough completeness and consistency, so all visually important elements are shown concretely and the details do not conflict."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:04",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_026",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "molten",
+    "Sample2": "keyboard"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads clearly as a keyboard, with the key grid, typing interface, or overall keyboard silhouette remaining identifiable.",
+        "Whether molten is the actual constitutive material of the keyboard, not merely a surface treatment such as a glossy finish, color shift, or liquid-looking texture on a normal keyboard form.",
+        "Whether the keyboard’s form is genuinely reshaped by molten behavior, such as flowing, sagging, pooling, dripping, or partially losing rigid edges, rather than keeping an unchanged hard-shell structure.",
+        "Whether the concept uses the specified molten material itself rather than substituting a different material or substance that only loosely suggests melting."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the keyboard is described with concrete transformed features of molten matter, such as warped keys, softened edges, pooled drips, glowing seams, or a sagging flowing silhouette, rather than only being labeled molten.",
+        "Whether the keyboard’s form is specific enough to draw, including its shape, proportions, key layout, casing, and any notable deformation, so the main object does not remain visually vague.",
+        "Whether the composition is clearly stated, including viewpoint, framing, placement in space, and the keyboard’s relationship to the background or surface, rather than leaving the scene arrangement implied.",
+        "Whether material, color, and lighting cues are given in visual terms, such as orange-red incandescence, glossy viscous highlights, heat glow, smoke, or cooling crust, so the molten effect is renderable.",
+        "Whether the description stays internally consistent, with compatible scale, texture, and lighting details that do not contradict one another or undermine the visual image."
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "sample_index": 10,
+  "task_id": "adp_0237",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "brief": "Create a visual idea and image description based on the following design request: Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/adaption/adp_0237__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/adaption/adp_0237__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/adaption/adp_0237/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/adaption/adp_0237/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

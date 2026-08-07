@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "empowerment" into a visual idea and image description.
+
+Core Idea:
+A key turning in a lock made of intertwined roots, symbolizing empowerment through connection and growth.
+
+Visual Description:
+A golden key, forged from interwoven tree roots, spins within a circular lock made of dark, gnarled bark. The key's teeth bite into the lock's grooves, creating a dynamic tension. A single shaft of light pierces through a gap in the roots, illuminating the key's surface with warm highlights. The lock's edges are textured with rough, weathered bark, while the key glints with a metallic sheen. A faint mist rises from the base of the lock, adding a subtle sense of mystery. The composition is centered, with the key slightly tilted, as if in motion.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

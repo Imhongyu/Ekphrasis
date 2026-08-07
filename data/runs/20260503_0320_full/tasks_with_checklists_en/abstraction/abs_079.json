@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_079",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "thousandth"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea specifically conveys “one out of a thousand” or “the 1000th in a sequence,” rather than a nearby concept like “many,” “small,” “rare,” or “large number.”",
+        "Whether the visual meaning is carried by the image itself, not by written numerals, captions, or verbal explanation to make it understandable.",
+        "Whether the chosen object or scene can naturally support a thousand-part or thousand-step relationship, so the “thousandth” relation is visually inferable rather than forced.",
+        "Whether the idea preserves the exact quantitative or ordinal specificity of “thousandth,” instead of collapsing into a generic symbol for scale or smallness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the image concretely shows the physical carrier of “thousandth” — the actual scene, object, or situation — rather than only explaining the metaphor or abstract meaning behind it.",
+        "Whether the main visual subject is specified clearly enough to draw, including its form, count or scale, pose or arrangement, and any distinctive visible features.",
+        "Whether the composition is visually actionable, with clear placement in frame, spatial relationships among elements, and an implied viewpoint or framing.",
+        "Whether key renderable details are concrete and internally consistent, especially color, lighting, and material or texture, without relying on vague mood words."
+      ]
+    }
+  }
+}

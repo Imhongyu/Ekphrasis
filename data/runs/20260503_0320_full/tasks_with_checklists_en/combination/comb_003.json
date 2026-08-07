@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_003",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "incalculability | verifiability",
+    "distance": "0.715793"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both incalculability and verifiability remain clearly identifiable in the fused entity, with neither concept disappearing into a token detail.",
+        "Whether the two source objects are genuinely merged into one entity rather than merely placed side by side, attached, or assembled as separate pieces.",
+        "Whether verifiability is integrated in a way that meaningfully engages with or responds to incalculability, rather than relying on a superficial shared trait or decorative link.",
+        "Whether the result reads as a single coherent object or system with one unified logic, rather than an awkward hybrid of unrelated parts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely enough, with its combined form, structure, proportions, and material or texture qualities explicitly visualized rather than only naming or separately describing the two source objects.",
+        "Whether the core subject’s appearance is specific enough to draw, with key details such as shape, pose, scale, distinctive parts, or surface features stated instead of leaving the main visual design to the illustrator’s imagination.",
+        "Whether the composition is visually clear, including framing, viewpoint, relative placement, and how the fused entity relates spatially to any surrounding elements.",
+        "Whether color, lighting, and atmosphere are rendered through visible cues, with a concrete palette, illumination, and material cues that produce the mood rather than merely labeling the mood with abstract terms.",
+        "Whether the visual details are internally consistent, with the described form, materials, scale, and lighting not conflicting with one another or creating incompatible image instructions."
+      ]
+    }
+  }
+}

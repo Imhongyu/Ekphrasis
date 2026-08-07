@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create cover, illustration, and interior visual designs for a children's book series, using images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value. Consider child psychology and visual development stages; the illustration style needs consistency and recognizability, emphasizing the integration of storytelling and educational significance.
+
+Core Idea:
+A child's imagination is the magical compass that navigates through an enchanted forest, where storybooks and educational concepts are the treasure to be discovered.
+
+Visual Description:
+In a warm, golden light, a young child's face is seen in a deep, contemplative expression, with eyes closed and hands clasped together. The child's hands hold a miniature wooden compass with a glowing, shimmering needle, pointing towards a large, open book lying on the forest floor. The book's cover is adorned with colorful, swirling vines and flowers. The compass's needle is surrounded by a halo of soft, swirling shapes and patterns, evoking a sense of wonder and curiosity. The forest background is a warm, muted green, with towering trees and a faint, shimmering mist.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

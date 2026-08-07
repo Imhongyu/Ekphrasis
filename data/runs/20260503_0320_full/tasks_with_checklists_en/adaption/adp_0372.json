@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0372",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create graphic advertisements and posters that combine era themes such as the Party Founding Day, traditional festivals, and revolutionary commemorative days, to illustrate red stories and excellent traditional culture, designed to promote culture and inspire youth responsibility. Must integrate Photoshop image processing techniques, embody the spirit of craftsmanship, and output corresponding graphic design works.",
+    "constraints": "1. Combine era themes such as the Party Founding Day, traditional festivals, and revolutionary commemorative days\n2. Must integrate Photoshop image processing techniques"
+  },
+  "constraints": "1. Combine era themes such as the Party Founding Day, traditional festivals, and revolutionary commemorative days\n2. Must integrate Photoshop image processing techniques",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the brief’s communication goal by using a poster or advertisement to promote red stories and excellent traditional culture, while inspiring youth responsibility, rather than only creating a generic festive or patriotic image.",
+        "Whether the concept is clearly anchored in the specified era themes of the Party Founding Day, traditional festivals, and revolutionary commemorative days, rather than drifting toward a loosely related commemoration or holiday topic.",
+        "Whether the idea preserves the core content of red stories or excellent traditional culture instead of relying only on surface keywords such as red colors, flags, lanterns, or ceremonial symbols.",
+        "Whether the proposal is genuinely suited to a flat graphic poster or advertisement and explicitly depends on Photoshop image-processing techniques as part of the concept, rather than being only a plain illustration or text-only layout.",
+        "Whether the concept can communicate the required spirit of craftsmanship in a way that fits the overall message and audience, rather than leaving that requirement implicit or detached from the main theme."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea makes the entire intended image concrete enough to visualize at a glance, including the main subject, key action or pose, and the brief-required visible details.",
+        "Whether the description covers the full image composition needed for execution, including spatial arrangement, framing or viewpoint, relative placement, and what appears in the foreground, midground, and background.",
+        "Whether the visual appearance is specified with renderable detail, such as color palette, lighting, materials, textures, and other surface qualities.",
+        "Whether the wording creates the mood through visible cues rather than naming the mood alone, using elements like lighting, environment, posture, or objects to convey atmosphere.",
+        "Whether the visual details are internally consistent and non-contradictory, so the scene can be rendered as a single coherent image."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:48",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

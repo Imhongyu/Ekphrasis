@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_029",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "refraction",
+    "Sample2": "bag"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as a bag, with enough of the bag’s core identity preserved to recognize it as such.",
+        "Whether refraction is the governing material logic of the bag’s body, rather than just a surface tint, gloss, or transparent-looking finish on a normal bag.",
+        "Whether the bag’s structure is rebuilt by refractive behavior, so its shape, volume, handles, opening, or edges adapt to the properties of refraction instead of staying mechanically unchanged.",
+        "Whether the concept uses refraction itself rather than a substitute material or decorative add-on, such as turning the bag into a generic glass or plastic object or attaching prism-like pieces onto a conventional bag."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the bag’s transformed form is concretely described, including silhouette, handles, seams, folds, openings, and any shape changes caused by refraction.",
+        "Whether refraction is made visually legible through concrete cues such as bent background lines, warped reflections, split highlights, prismatic edges, or caustics, rather than only naming the material.",
+        "Whether the image is sufficiently composed in space, with clear viewpoint, framing, scale, and placement of the bag relative to other elements.",
+        "Whether color, lighting, and surface or texture are specified in a concrete and compatible way that supports the refraction effect.",
+        "Whether the description avoids abstract or decorative phrasing that replaces visual detail, so the result reads as an image rather than a concept or impression."
+      ]
+    }
+  }
+}

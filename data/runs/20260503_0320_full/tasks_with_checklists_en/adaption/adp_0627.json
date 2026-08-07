@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0627",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Guangdong Provincial Database image sorting service, which needs to save, manage and utilize local images in the provincial database, improve image information according to the 'Digital Local Chronicles' system standard, enhance the accessibility and research value of image materials. It requires digital processing, classification, metadata annotation, and provides an implementation schedule, with a procurement budget of 148,000 yuan.",
+    "constraints": "1. Must have professional capabilities in image digitization and data processing, etc."
+  },
+  "constraints": "1. Must have professional capabilities in image digitization and data processing, etc.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea centers on a real digital image management workflow—digitization, classification, metadata annotation, storage, retrieval, and reuse—rather than merely mentioning local history images as a topic.",
+        "Whether the idea explicitly aligns with the Digital Local Chronicles standard for completing image information, so the proposed fields, rules, or structure genuinely support standardized metadata instead of generic tagging.",
+        "Whether the idea serves the full task goal of preservation, management, and utilization, including improved accessibility and research value, rather than focusing on only one narrow outcome such as display or publicity.",
+        "Whether the idea is compatible with the intended users and service scenario of a provincial database, such as archivists, editors, and researchers needing efficient querying and management, rather than a public-facing promotional or entertainment experience.",
+        "Whether the idea includes an implementable plan that fits the explicit constraints, especially the required professional capabilities in image digitization and data processing and the 148,000 yuan budget, rather than a concept that is operationally unrealistic."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the main visual subject—the part of the image that most needs concrete presentation—is described with specific, drawable details such as form, pose, proportions, salient features, and surface characteristics, rather than as a broad concept or abstract idea.",
+        "Whether the spatial composition of the entire intended image is concrete enough to visualize, including framing, camera or viewpoint, relative placement of elements, and foreground, midground, and background relationships, so the scene can be drawn without major guesswork.",
+        "Whether the description gives explicit visual cues for color, lighting, and material or texture instead of leaving those aspects vague, so the rendering direction is actually present in the language.",
+        "Whether the described visual details are internally consistent and build a coherent image, with no conflicting lighting, scale, style, or scene facts that would prevent a clear mental picture."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:18",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

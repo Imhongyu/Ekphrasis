@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_018",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "consistence | modernization",
+    "distance": "0.759863"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both consistence and modernization remain recognizable and each contributes meaningfully to the fused entity, rather than one source disappearing or becoming dominant.",
+        "Whether the idea reads as one integrated visual entity, rather than two separate objects merely placed together, stacked, or attached.",
+        "Whether the fusion happens through shared structure, function, or form, rather than by using one source only as surface decoration, color treatment, or ornament.",
+        "Whether the connection between the two sources is conceptually grounded and non-arbitrary, rather than relying on a shallow shared trait or loose mash-up logic."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely, including its combined form, structure, proportions, and material or texture qualities, rather than only listing the two source objects separately or explaining the fusion abstractly.",
+        "Whether the image’s composition is visually specified, including how the fused entity is framed, oriented, sized, and placed relative to other elements, so the scene layout is clear.",
+        "Whether color, lighting, and surface treatment are concretely presented, including palette, illumination, sheen, wear, translucency, or other material cues needed to render the image.",
+        "Whether the wording builds visible imagery instead of relying on abstractions or rhetorical mood, with vague evaluative terms avoided unless supported by specific visual cues.",
+        "Whether the visual details remain internally consistent, so the described shape, scale, style, lighting, and materials do not contradict one another in ways that would make the image hard to draw."
+      ]
+    }
+  }
+}

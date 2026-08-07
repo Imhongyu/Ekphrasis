@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_019",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "beautifulness | irresponsibility",
+    "distance": "0.759523"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain recognizable in the final entity, so that beautifulness and irresponsibility each still contribute meaningfully instead of one disappearing.",
+        "Whether the result reads as one fused object rather than two objects combined, avoiding side-by-side placement, stacking, or glued-on parts.",
+        "Whether beautifulness and irresponsibility each participate in the entity’s structure, function, or form, rather than one being only decorative styling or surface ornament.",
+        "Whether the fusion is based on a meaningful conceptual relationship rather than a shallow trait match, so the combination feels earned instead of arbitrary or purely superficial."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely as a single drawable form, rather than only presenting the two source concepts side by side.",
+        "Whether the fused entity’s shape, structure, and key visible features are specific enough to sketch, including proportions, contours, orientation, and how the two qualities physically combine.",
+        "Whether the description gives enough visual rendering details such as color, material, texture, and lighting to make the image immediately paintable or generatable.",
+        "Whether the composition and spatial setup are clear, including framing, viewpoint, relative placement, and the fused entity’s scale within the scene.",
+        "Whether the visual details are internally consistent and the intended mood is supported by observable cues rather than only being named in abstract terms."
+      ]
+    }
+  }
+}

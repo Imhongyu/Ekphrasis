@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_083",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "salt | textbook",
+    "distance": "0.769063"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the salt and textbook are fused into one entity whose structure or function depends on both sources, rather than one object simply added onto the other.",
+        "Whether both source objects remain recognizable in the final concept, so neither the salt nor the textbook is effectively lost or overwritten.",
+        "Whether the connection between the two objects is structural or functional, not just based on a shallow shared trait like color, shape, or texture.",
+        "Whether the result reads as a single coherent object instead of two separate items merely glued, stacked, or overlapped together."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused salt-textbook entity is described as one concrete, visible object, with its merged form, structure, and key parts clearly stated rather than only mentioning salt and textbook as separate items or giving a purely conceptual explanation.",
+        "Whether the core object’s visible features are specific enough to draw, including shape, proportions, surface details, and any distinctive hybrid elements, so the reader does not have to invent the main visual design.",
+        "Whether the composition is visually defined, including placement, viewpoint, framing, and the relationship between the fused object and any surrounding elements, rather than leaving the scene’s layout ambiguous.",
+        "Whether the description provides enough rendering cues for appearance, such as color, material texture, and lighting, and does so in an internally consistent way without conflicting visual statements."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_025",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "slush",
+    "Sample2": "cardinal"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a cardinal bird rather than becoming an unidentifiable blob or a generic red mass.",
+        "Whether slush’s physical behavior helps reconstruct the cardinal’s form, such as melting, slumping, pooling, or semi-frozen cohesion, instead of leaving a normal bird shape unchanged.",
+        "Whether the cardinal is made from slush as the constitutive material rather than merely being covered with a slush-like texture, color, or surface layer.",
+        "Whether the idea keeps the material specifically slush rather than quietly swapping in a different material like snow, ice, or gel."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed cardinal is visually concrete enough to sketch immediately, with recognizable body shape, head/beak, wings, and tail reshaped by slush rather than left abstract.",
+        "Whether the slush transformation is shown through observable surface and structural cues such as wet translucency, grainy melting texture, slumping edges, pooling drips, or uneven opacity.",
+        "Whether the description includes enough scene-level visual information to place the subject in space, including composition, viewpoint, framing, scale, and any surrounding elements.",
+        "Whether color, lighting, and texture are specified in concrete visual terms, including how the cardinal’s red interacts with slushy whites and greys and what light reveals the material qualities.",
+        "Whether the description avoids visual contradictions in the transformed form, especially incompatible cues such as simultaneously implying dry feathers and liquid slush without clear explanation."
+      ]
+    }
+  }
+}

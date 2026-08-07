@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_018",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "valley",
+    "Sample2": "coffee"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether coffee remains recognizable as coffee after the transformation, rather than becoming a different valley-native object or scene element.",
+        "Whether the valley meaningfully changes coffee’s form, scale, material behavior, or function instead of leaving it essentially unchanged as a prop in a valley setting.",
+        "Whether the transformation is driven by valley logic such as terrain, elevation, erosion, water flow, ecology, or valley-based human use rather than an arbitrary makeover.",
+        "Whether the idea still centers on coffee as the thing being transformed rather than shifting the main focus onto the valley itself or a generic landscape scene."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core transformed object—coffee in the valley context—is described concretely enough to visualize, including how the coffee itself appears after being reshaped by the valley setting rather than only being named abstractly.",
+        "Whether the description specifies the visual form of the scene’s main elements, such as the shape, size, pose, or arrangement of the coffee-related object and any surrounding valley features.",
+        "Whether the image’s composition is clear, including viewpoint, framing, and the spatial relationship between the coffee element and the valley environment.",
+        "Whether the description includes concrete visual cues for renderable appearance, such as color, lighting, material, texture, or surface detail, instead of relying on vague mood words alone.",
+        "Whether the visual details are internally consistent, with no conflicting cues about scale, setting, lighting, or style that would make the scene hard to picture."
+      ]
+    }
+  }
+}

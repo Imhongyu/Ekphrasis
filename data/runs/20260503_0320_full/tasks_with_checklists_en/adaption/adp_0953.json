@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0953",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Design a typesetting system containing 36 characters (A-Z, 0-9) through structured iteration, modular thinking, and strategic design methodology. Conduct research and concept development in week 1, design 6 characters each subsequent week, and design 8 characters in the final week. Each character must maintain a recognizable connection to the selected base font and follow a consistent visual system.",
+    "constraints": "1. Design a typesetting system containing 36 characters (A-Z, 0-9)\n2. Each character must maintain a recognizable connection to the selected base font and follow a consistent visual system"
+  },
+  "constraints": "1. Design a typesetting system containing 36 characters (A-Z, 0-9)\n2. Each character must maintain a recognizable connection to the selected base font and follow a consistent visual system",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea truly addresses the full required set of 36 characters (A–Z, 0–9), rather than only a few representative letters or numbers.",
+        "Whether each generated character keeps a recognizable connection to the chosen base font, instead of becoming a fully detached redesign.",
+        "Whether the proposal is governed by one consistent visual system or rule set that can hold all 36 glyphs together, rather than relying on isolated treatments per character.",
+        "Whether the idea functions as a systematic typographic adaptation that can be extended through modular iteration, rather than as a standalone decorative alphabet artwork."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject(s), key action or state, and any brief-required elements as visible scene content rather than abstract meaning or theme.",
+        "Whether the core subject is visually specified enough to draw, with concrete form, proportions, pose, distinguishing features, and any important objects or accessories.",
+        "Whether the composition is clearly stated, including framing, viewpoint, spatial arrangement, and relative placement of major elements.",
+        "Whether color, lighting, and material or texture are expressed visually through concrete palette and surface cues rather than only general mood words.",
+        "Whether the described visual details are internally consistent, with no contradictions in lighting, scale, style, or spatial relationships that would make the image impossible."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:05",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

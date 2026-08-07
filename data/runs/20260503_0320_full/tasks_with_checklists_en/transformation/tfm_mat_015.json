@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_mat_015",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "canvas",
+    "Sample2": "can opener"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a can opener, with its essential can-opener identity preserved enough to recognize it.",
+        "Whether canvas is the actual constitutive material of the can opener’s main structure, rather than only a canvas texture, color, or a few attached fabric elements.",
+        "Whether the design lets canvas’s physical properties shape the can opener’s form, such as folding, stitching, fraying, sagging, or reinforcement affecting its structure.",
+        "Whether the material remains specifically canvas rather than being subtly replaced by another material that merely stands in for it."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed can opener is described concretely enough to visualize, especially its silhouette, handle shape, cutting head, hinge/teeth, and how these parts are reinterpreted in canvas rather than merely named abstractly.",
+        "Whether the description gives enough spatial and compositional information, such as viewpoint, framing, scale, and the object’s arrangement in space, so an illustrator knows how to place and present the can opener.",
+        "Whether material-specific visual cues are clearly stated, including canvas weave, frayed edges, stitched seams, folds, softness or stiffness, surface wear, and any color or lighting choices that make the canvas material visually legible.",
+        "Whether the description is internally consistent in its material transformation, so the can opener’s metal-tool identity and the canvas treatment do not contradict each other or make the final image ambiguous or impossible to render."
+      ]
+    }
+  }
+}

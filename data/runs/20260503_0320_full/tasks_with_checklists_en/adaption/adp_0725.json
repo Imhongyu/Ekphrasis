@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0725",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design a thematic visual for the early autumn 'Slightly Cool' event in early September, expressing the feeling of autumn leaves falling, incorporating vinyl records, cello, and other musical elements. Create 3 main image versions, all conveying the autumn theme, with a style that is elegant, seasonally evocative, and features a new illustration style.",
+    "constraints": "1. Visual elements include a person sitting on a vinyl record, with a cello introducing musical rhythm, in an illustration style.\n2. Application scenarios include web operation design, event pages, and thematic pages."
+  },
+  "constraints": "1. Visual elements include a person sitting on a vinyl record, with a cello introducing musical rhythm, in an illustration style.\n2. Application scenarios include web operation design, event pages, and thematic pages.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept truly serves the communication goal of the September early-autumn cool-toned themed event page, rather than only broadly conveying autumn or music.",
+        "Whether the design clearly preserves and integrates the key visual elements: a person sitting on a vinyl record, a cello introducing musical rhythm, an illustration style, and falling autumn leaves with an early-autumn feel.",
+        "Whether autumn remains the primary visual focus, without shifting the composition toward purely musical imagery, portrait emphasis, or other adjacent themes.",
+        "Whether the visual is suitable for web operation design, event pages, and topic pages, functioning as the core hero image for a digital product scenario.",
+        "Whether it can be naturally extended into three main visual versions while maintaining a consistent event theme and element logic."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject(s), their key visual features, the overall composition, and the surrounding scene elements needed to render the image accurately.",
+        "Whether the description supplies enough concrete visual detail for the subject to be drawable without guesswork, such as explicit form, pose, proportions, arrangement, and distinguishing features rather than broad labels or abstract characterizations.",
+        "Whether the response specifies the major image-making properties that strongly affect appearance, such as color palette, lighting conditions, material or texture, and surface qualities, so the image can be visualized rather than merely understood conceptually.",
+        "Whether the spatial organization of the image is clear, including viewpoint, framing, relative placement, scale, and foreground/background relationships, so the scene’s structure is unambiguous.",
+        "Whether the visual details are internally consistent and imageable together, without conflicts, and form a coherent picture rather than a mood statement or decorative prose with little concrete visual information."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:59",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0254",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Create a complete art direction plan and illustration work for commercial advertising. It requires creative interpretation based on the brand brief, producing a key visual illustration and a supporting art direction plan that includes visual expressions for multiple application scenarios, integrating copywriting, typography, and a color system into a comprehensive visual communication plan.",
+    "constraints": "1. Includes static illustrations, animated GIFs, and multi-version design applications"
+  },
+  "constraints": "1. Includes static illustrations, animated GIFs, and multi-version design applications",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly supports the brand’s commercial communication objective, rather than only echoing the brief’s theme or keywords.",
+        "Whether the concept can be extended into a coherent full visual system, including main illustration, copy treatment, typography, and color system across multiple application scenarios.",
+        "Whether the proposal explicitly covers static illustration, animated GIF, and multiple design versions as integrated parts of the concept, rather than treating any one as an afterthought.",
+        "Whether the visual concept fits the intended audience and ad usage context, instead of drifting toward a different market position or communication purpose."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, key surrounding elements, and the overall visual scene, clearly enough that an illustrator or image model could begin rendering without inventing major missing parts.",
+        "Whether the core subject is visually specific, with its form, pose or action, proportions, distinctive features, and other identifying details stated in concrete visual terms rather than left vague or abstract.",
+        "Whether the composition is clear, including the framing, viewpoint or camera angle, placement of elements, and spatial relationships, so the arrangement of the scene is evident.",
+        "Whether the rendering cues are concrete, with color palette, lighting, material, texture, and surface qualities described in ways that would guide how the image should look visually.",
+        "Whether the description is internally consistent and atmosphere-building, with visual details that do not contradict each other and any mood or atmosphere supported by observable cues rather than only named as an abstract feeling."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:43",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

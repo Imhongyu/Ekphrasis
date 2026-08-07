@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_106",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "timelessness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates timelessness specifically, rather than collapsing into a broader temporal idea like history, age, permanence, or time in general.",
+        "Whether the idea avoids drifting into a neighboring concept such as eternity, immortality, or stasis instead of the intended sense of being undated or enduring across eras.",
+        "Whether the visual meaning works without words, captions, dates, or labels to explain that it is timeless.",
+        "Whether the chosen visual carrier is not just a generic cliché for time or classicness, but still gives a clear route to a timelessness reading.",
+        "Whether the connection between the image and timelessness is direct enough that the viewer does not need several interpretive steps to get it."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the main visual carrier of timelessness as an actual scene, object, or situation, rather than only explaining the idea.",
+        "Whether the core subject is visually specific enough to draw, with its form, pose, scale, key features, or state clearly described.",
+        "Whether the composition is clear enough to picture, including spatial arrangement, framing, viewpoint, and relationships between elements.",
+        "Whether the image includes enough rendering cues, such as color palette, lighting, and material or texture details, to be executed concretely.",
+        "Whether the description stays visually coherent and image-based, with details that do not contradict each other and atmosphere supported by observable cues rather than abstract wording alone."
+      ]
+    }
+  }
+}

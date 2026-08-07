@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0463",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Create visual content for The Chrysalis Initiative's 'Inequality That Cannot Be Ignored' public campaign. It needs to reveal racial bias in healthcare, especially racial disparities in breast cancer care, and produce multimedia visuals such as posters, websites, and apps, emphasizing patient self-advocacy and the right to equitable care.",
+    "constraints": "1. Requires creative breakthroughs in visual language beyond traditional medical marketing, involving AR technology application, emphasizing social responsibility and healthcare equity."
+  },
+  "constraints": "1. Requires creative breakthroughs in visual language beyond traditional medical marketing, involving AR technology application, emphasizing social responsibility and healthcare equity.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly communicates racial bias in healthcare, especially disparities in breast cancer care, rather than only referencing cancer awareness in a general way.",
+        "Whether the concept makes patient self-advocacy and the right to equitable care a central message, instead of treating patients as passive recipients of sympathy.",
+        "Whether the visual direction clearly breaks away from conventional medical advertising language and reads as a public-interest campaign, not a generic healthcare promotion.",
+        "Whether AR technology is integrated as a meaningful communication tool that strengthens the equity message, rather than appearing as a decorative gimmick.",
+        "Whether the idea can work coherently across poster, website, and app formats without losing the core message or becoming dependent on a single medium."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the whole intended image concretely, including the main subject, what is happening, and the key brief-required visual elements, rather than only explaining the concept or meaning.",
+        "Whether the core subject is visually specified enough to draw, such as its shape, pose, proportions, distinctive features, or action, instead of leaving the reader to invent these details.",
+        "Whether the composition is clear, including framing, viewpoint, spatial arrangement, and the relative placement of major elements, so the image’s layout can be visualized.",
+        "Whether the rendering cues are concrete, especially color palette, lighting, material, texture, and surface treatment, rather than relying on vague aesthetic words.",
+        "Whether the described visual details are internally consistent and image-building, with no conflicting lighting, scale, style, or atmosphere, and with any mood expressed through visible cues rather than labels alone."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:51",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

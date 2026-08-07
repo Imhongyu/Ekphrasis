@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport, including the design of the commercial orientation map and visual presentation of the signage system, with an annual budget of 120,000 RMB. The service period is from contract signing to project completion. Joint bids are not accepted, and a commitment letter regarding no copyright disputes must be provided.
+
+Core Idea:
+A traveler's open palm holds a miniature folded paper airport terminal, its corridors unfolding into ribbon-like wayfinding paths that branch toward tiny commercial icons hovering above.
+
+Visual Description:
+A centered overhead shot shows two warm beige hands cupped open against a soft cream backdrop. Resting on the palms sits a folded paper model of Beijing Capital Airport's curved terminal, rendered in crisp white cardstock with subtle grey fold creases. From the terminal's entrances, four flat ribbon-paths in red, mustard yellow, teal, and slate blue unfurl outward across the palms, each ribbon printed with thin pictogram icons: a shopping bag, coffee cup, fork-and-knife, and luggage symbol. Tiny upright paper signage boards, white with black sans-serif Chinese and English labels, stand along the ribbons. A small red Air China-style tail fin rises from the terminal's roof. The background carries a faint dotted grid in pale grey, suggesting a map. Soft, even daylight casts gentle shadows beneath the hands.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

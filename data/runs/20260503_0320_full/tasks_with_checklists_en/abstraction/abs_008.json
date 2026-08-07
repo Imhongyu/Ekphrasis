@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_008",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "cautiousness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea expresses cautiousness specifically, rather than drifting into a neighboring concept such as fear, anxiety, timidity, hesitation, or general caution-adjacent restraint.",
+        "Whether the visual carrier makes caution legible through a concrete scene, object, relationship, or action, rather than only implying a vague mood or internal state.",
+        "Whether the concept can be understood from the image alone without captions, labels, or verbal explanation to complete the meaning.",
+        "Whether the chosen symbol or scene is a direct fit for cautiousness rather than a generic cliché like a warning sign, shield, or care symbol that could stand for many different ideas."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea shows the concrete physical carrier of cautiousness, with the actual person, object, scene, or situation described visually rather than only explaining the concept abstractly.",
+        "Whether the core subject is visually specific enough to draw, with its form, pose, key features, or action clearly stated instead of leaving it to the reader’s imagination.",
+        "Whether the composition is concretely described, including spatial layout, framing, viewpoint, and the relative placement of elements so the image arrangement can be seen.",
+        "Whether the visual rendering cues are present and consistent, with color, lighting, and material or texture specified in a way that supports the image without relying only on mood words or introducing conflicting details."
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "sample_index": 12,
+  "task_id": "adp_0006",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "brief": "Create a visual idea and image description based on the following design request: Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/adaption/adp_0006__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/adaption/adp_0006__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/adaption/adp_0006/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/adaption/adp_0006/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

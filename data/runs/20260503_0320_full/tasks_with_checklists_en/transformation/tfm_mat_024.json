@@ -1,0 +1,27 @@
+{
+  "task_id": "tfm_mat_024",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "refraction",
+    "Sample2": "axe"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads as an axe, with its essential axe identity and basic parts remaining recognizable rather than dissolving into an unrelated light-based form.",
+        "Whether refraction is the constitutive material of the axe rather than a substitute material or surface treatment, so it is not merely a glass/crystal look, transparent coating, or refractive texture over a normal axe.",
+        "Whether the axe’s form is actually reconstructed by refractive behavior, with its edge, handle, thickness, and overall structure meaningfully shaped by light-bending and transparency effects rather than only decorated with rainbow glare or prism accents."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the axe is described with enough concrete form details—blade shape, handle length and material, orientation, proportions, and any altered structural features—so an illustrator could sketch the object without inventing its basic look.",
+        "Whether the refraction material is shown through specific visual cues on the axe itself—such as bent background lines, split highlights, prism-like color dispersion, transparent edges, or light-warping surfaces—rather than only being named as an abstract concept.",
+        "Whether the spatial composition is clearly stated—single object or in-scene, viewpoint, framing, placement, and how the refractive effects appear relative to the axe and its surroundings—so the image layout is drawable.",
+        "Whether color, lighting, and surface texture are concretely specified and consistent with each other—such as glassy translucence, sharp caustics, or rainbow edge highlights—rather than relying on vague mood words or incompatible visual claims."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_038",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "multiphase | aircraft carrier",
+    "distance": "0.793445"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept still clearly reads as an aircraft carrier, with its essential form and function preserved rather than replaced by an unrelated multiphase object.",
+        "Whether multiple phases or states are actually present and identifiable, rather than the idea being reduced to a vague label, a color shift, or a single repeated texture.",
+        "Whether those phases are integrated into one unified entity, rather than appearing as separate parts, stacked scenes, or an attached add-on to the carrier.",
+        "Whether the connection between multiphase and aircraft carrier is structural or functional, rather than relying only on superficial visual similarity or an arbitrary analogy."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused multiphase–aircraft carrier is presented as one concrete merged object, with its new combined form and structure clearly described rather than as two separate source objects simply placed side by side.",
+        "Whether the description gives enough specific shape details of the fused entity—silhouette, proportions, deck and hull arrangement, phase-related attachments, and other distinctive visible features—that an illustrator could sketch its core form without guessing.",
+        "Whether the spatial composition is clear, including viewpoint, framing, and how the main parts of the fused carrier are arranged relative to each other in space.",
+        "Whether the description specifies visible color, lighting, and material or texture cues for the fused entity instead of leaving those qualities vague or purely implied.",
+        "Whether the visual details are internally consistent and build atmosphere from concrete cues rather than only named effects, so the image does not rely on contradictory or unsupported visual claims."
+      ]
+    }
+  }
+}

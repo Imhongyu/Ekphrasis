@@ -1,0 +1,15 @@
+model_id,idea_samples_valid,idea_samples_expected,raw_valid,raw_expected,extracted_valid,extracted_expected,audit_fields,manual_review,format_issue,content_issue
+claude-opus-4.7-openrouter,1200,1200,400,400,400,400,0,0,0,0
+deepseek-r1-openrouter,1200,1200,400,400,400,400,0,0,0,0
+deepseek-v4-pro-openrouter,1200,1200,400,400,400,400,0,0,0,0
+gemini-3.1-pro-preview-openrouter,1200,1200,400,400,400,400,0,0,0,0
+glm-5.1-openrouter,1200,1200,400,400,400,400,0,0,0,0
+gpt-5.4-openrouter,1200,1200,400,400,400,400,0,0,0,0
+grok-4.3-openrouter,1200,1200,400,400,400,400,0,0,0,0
+kimi-k2.6-openrouter,1200,1200,400,400,400,400,0,0,0,0
+llama-3.1-8b-instruct-openrouter,1200,1200,400,400,400,400,400,37,11,124
+llama-4-maverick-openrouter,1200,1200,400,400,400,400,400,19,153,115
+minimax-m2.7-openrouter,1200,1200,400,400,400,400,400,9,8,48
+phi-4-openrouter,1200,1200,400,400,400,400,400,52,21,265
+qwen3-8b-openrouter,1200,1200,400,400,400,400,400,25,19,170
+qwen3.6-max-preview-openrouter,1200,1200,400,400,400,400,0,0,0,0

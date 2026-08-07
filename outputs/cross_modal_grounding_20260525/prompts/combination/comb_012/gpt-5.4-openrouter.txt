@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "common law" and "matrimony" into one unified visual idea and image description.
+
+Core Idea:
+An open common-law tome becomes a marriage altar, with a courtroom balance rising from its spine and two hanging wedding rings joined in a formal knot.
+
+Visual Description:
+A thick black law book lies open on a dark walnut courtroom bench. Its cream pages arch upward like a small altar, and both page surfaces are filled with dense black serif case text. From the book’s center seam rises a polished brass balance beam, topped by a small brass courthouse-column finial. Instead of scale pans, two large gold wedding rings hang from short brass chains, one on each side of the beam. The lower edges of the rings overlap at the center, and a white satin ribbon wraps around the overlap in a crisp double knot. A wax-red legal seal rests on the right page beside the base of the brass post. The brass surfaces look smooth, the ribbon looks soft, and the composition feels solemn.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

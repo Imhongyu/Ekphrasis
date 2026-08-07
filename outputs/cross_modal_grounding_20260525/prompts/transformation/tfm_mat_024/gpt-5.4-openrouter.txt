@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a axe made of refraction, and create a visual idea and image description.
+
+Core Idea:
+An axe appears forged entirely from refractive glass, its transparent head and handle bending and splitting the surrounding scenery as if the tool itself is made of pure distortion.
+
+Visual Description:
+Centered in the frame, an upright axe stands embedded shallowly in a flat stone slab. The axe head is fully transparent, with thick beveled edges and a broad blade shape that warps the background into stretched, inverted fragments. The clear handle extends downward in one continuous piece, slightly faceted, with internal bends that fracture the view behind it into narrow ribbons. Through the blade, a line of dark pine trees appears duplicated and offset; through the handle, the gray horizon kinks sideways. Small bright highlights cling to the sharp edge, the top corner, and several planes along the grip. The stone slab beneath the axe is matte charcoal with fine cracks, while the distant landscape remains soft and natural, visibly distorted only where seen through the axe.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_013",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "recklessness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea specifically conveys reckless disregard for danger or consequences, rather than a nearby concept like courage, thrill-seeking, aggression, or generic chaos.",
+        "Whether the reckless meaning is readable from the visual content alone, without needing captions, labels, arrows, or other text to explain it.",
+        "Whether the concept is carried by an intentional risky action or decision, where someone is choosing to act heedlessly, rather than only by a dangerous setting, accident, or aftermath.",
+        "Whether the scenario makes the risk feel voluntary and indifferent to consequences, rather than forced, mistaken, or merely incidental."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the physical carrier of “recklessness” — i.e., a specific scene, object, or action that can actually be drawn, rather than only explaining the concept in words.",
+        "Whether the core visual subject is sufficiently specified — including its form, posture, action, key features, and any distinctive details needed to visualize it without guessing.",
+        "Whether the composition is described clearly enough — including spatial arrangement, viewpoint, framing, and how the main elements relate to one another in the image.",
+        "Whether the visual rendering cues are concrete — such as color, lighting, material, texture, and environment, so the image can be imagined and illustrated without missing major visual decisions.",
+        "Whether the description is internally consistent and non-contradictory — with no conflicting visual cues that would make the scene hard to render coherently."
+      ]
+    }
+  }
+}

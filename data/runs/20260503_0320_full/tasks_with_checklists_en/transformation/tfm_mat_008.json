@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_008",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "copper",
+    "Sample2": "coffee"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still clearly recognizable as coffee rather than becoming an unrelated copper object or abstract sculpture.",
+        "Whether copper is the constitutive material of the coffee itself, not just a copper-colored surface, texture, or coating on ordinary coffee.",
+        "Whether the coffee’s form is actually rebuilt by copper’s physical properties, such as metallic mass, rigidity, malleability, or brittleness, instead of keeping the usual liquid or foamy coffee form unchanged.",
+        "Whether copper is used consistently throughout the coffee concept rather than being treated as a separate garnish, vessel, or accessory."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed coffee is described concretely as a copper object, including how its silhouette, edges, thickness, surface details, or structural form change when coffee is presented in copper rather than only naming the concept abstractly.",
+        "Whether the description gives enough visual form to draw the subject without guessing, including its exact shape, proportions, pose or orientation, and any distinctive features that define the object.",
+        "Whether the image’s material cues are made explicit through concrete visual details such as copper color, metallic sheen, reflections, patina, tarnish, dents, or surface texture so the material reads visually, not just verbally.",
+        "Whether the composition is visually specified, including framing, viewpoint, spatial placement, and the relationship between the transformed object and any surrounding elements.",
+        "Whether the description is internally consistent at the visual level, with no conflicts in material, scale, lighting, or object form that would make the image hard to render."
+      ]
+    }
+  }
+}

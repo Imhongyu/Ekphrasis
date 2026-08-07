@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_104",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "meaningfulness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points specifically to meaningfulness—personal significance, purpose, resonance, or mattering—rather than drifting toward nearby concepts like importance, happiness, usefulness, or sentimentality.",
+        "Whether the concept is carried by a concrete visual scene, object, relationship, or action instead of a generic symbol that could stand for many positive abstractions.",
+        "Whether the image works without any written words, labels, arrows, or embedded text cues to name or explain what it means.",
+        "Whether the visual-to-meaning connection is direct and easy to infer rather than depending on several interpretive steps or a story explanation to link the image to meaningfulness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical carrier of \"meaningfulness\"—an actual object, scene, or situation that can be pictured—rather than mainly explaining the concept’s meaning.",
+        "Whether the central subject is visually specific enough to draw, with its form, size, pose or state, condition, and identifying features clearly stated.",
+        "Whether the spatial composition is clear, including framing, viewpoint, placement of elements, and their relationships in the scene.",
+        "Whether color, lighting, and material or texture cues are concretely given so the scene can be visualized rather than implied only through vague mood words.",
+        "Whether the visual details remain internally consistent in scale, setting, style, and lighting, without conflicting descriptions."
+      ]
+    }
+  }
+}

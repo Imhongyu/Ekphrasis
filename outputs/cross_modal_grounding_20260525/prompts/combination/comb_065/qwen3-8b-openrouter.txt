@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "pothole" and "spire" into one unified visual idea and image description.
+
+Core Idea:
+A pothole transformed into a spire
+
+Visual Description:
+A jagged, black pothole sits at the center, its edges smoothed by time, with a glossy sheen reflecting a stormy sky. From its center, a slender, metallic spire rises, glowing with a soft blue light. The spire is covered in rusted textures. Around the base of the pothole, cracked asphalt fragments lie scattered, some partially embedded in the ground. A single, narrow beam of light pierces through the clouds, illuminating the spire’s top.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,14 @@
+{
+  "sample_index": 1,
+  "task_id": "abs_032",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "brief": "Turn the abstract concept \"negotiation\" into a visual idea and image description.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/abstraction/abs_032__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/abstraction/abs_032__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/abstraction/abs_032/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/abstraction/abs_032/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

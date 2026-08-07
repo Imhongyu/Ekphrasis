@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_024",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "crumbled-fragmented",
+    "Sample2": "eye"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads as an eye despite the transformation, with enough of the eye's core parts or silhouette preserved to identify the source object.",
+        "Whether “crumbled-fragmented” is expressed as a structural change in the eye itself, rather than only showing surface aging, cracks, dust, or discoloration on an otherwise intact eye.",
+        "Whether the eye's form is broken into discrete fragments or crumbled masses in a way that reflects the temporal state, instead of remaining a continuous, unbroken shape.",
+        "Whether the concept presents the eye in a present temporal state of being crumbled-fragmented, rather than describing a before/after sequence, destruction event, or other narrative about how it got that way."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the eye in its crumbled-fragmented state is described with concrete visible damage, such as cracks, chips, flakes, collapsed pieces, or exposed inner layers, rather than only vague words like \"broken\" or \"ruined.\"",
+        "Whether the eye’s core form remains visually legible enough to picture, such as the outline of the eyeball, eyelids, iris/sclera, or orbit, so the reader can tell what has transformed and what still remains.",
+        "Whether the description gives enough scene structure to draw the image, including viewpoint, framing, scale, and how the fragments are arranged in space, instead of leaving the composition entirely to the illustrator.",
+        "Whether the text provides concrete rendering cues like surface, color, and lighting, such as dusty matte fragments, brittle texture, dull whites, shadowed cracks, or glints on broken edges, rather than merely naming a mood.",
+        "Whether the visual details are internally consistent, so the eye is not described as both intact and fully disintegrated, or as having incompatible surface states, lighting, or material qualities."
+      ]
+    }
+  }
+}

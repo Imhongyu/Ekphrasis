@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_100",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "tinting"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows an existing object or scene being subtly color-shifted or lightened by an added tint, rather than simply being recolored or changed to a new color.",
+        "Whether the concept is clearly specific to tinting and does not drift into shading, staining, dyeing, highlighting, filtering, or generic coloring.",
+        "Whether the meaning of tinting is readable from the visual alone without needing text, captions, arrows, or other explanation.",
+        "Whether the visual carrier expresses tinting through a direct relationship such as overlay, mixing, or a translucent color layer rather than through a multi-step symbolic or metaphorical interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept names and visibly presents a concrete physical carrier for tinting, such as an actual object, surface, liquid, scene, or material being tinted, rather than only explaining the idea abstractly.",
+        "Whether the main subject is specified with enough visual detail to draw, including form, scale, state, key features, and any distinctive surface or edge details.",
+        "Whether the composition is concrete and legible, with clear spatial arrangement, framing, viewpoint, and foreground/background elements that make the image easy to visualize.",
+        "Whether the rendering cues needed to make tinting readable are explicitly supplied, especially color shift, lighting, material or texture, translucency or opacity, and other visible qualities.",
+        "Whether the described visual details are internally consistent and any mood is built through concrete visual cues rather than only named with abstract labels."
+      ]
+    }
+  }
+}

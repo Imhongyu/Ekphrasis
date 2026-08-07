@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0108",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Design a series of posters for Nutrilite's \"Plant Anti-Aging\" brand communication, with the core theme of plant-based nutritional health power, targeting audiences under 28 years old. It needs to break away from conventional approaches that focus on age and anti-aging, clearly positioning the brand role as \"plant\" anti-aging. The work must include strategic insights and creative explanations, encouraging a young person's perspective and attitude.",
+    "constraints": "1. Design a series of posters for Nutrilite's \"Plant Anti-Aging\" brand communication\n2. It needs to break away from conventional approaches that focus on age and anti-aging, clearly positioning the brand role as \"plant\" anti-aging"
+  },
+  "constraints": "1. Design a series of posters for Nutrilite's \"Plant Anti-Aging\" brand communication\n2. It needs to break away from conventional approaches that focus on age and anti-aging, clearly positioning the brand role as \"plant\" anti-aging",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly communicates \"plant-based nutritional health power\" as the core message, rather than drifting into a generic health, youth, or anti-aging theme.",
+        "Whether the idea makes Nutrilite's brand role clear as the \"plant\" source and agent of anti-aging, instead of using plants only as decoration or a vague nature cue.",
+        "Whether the concept is genuinely framed from the perspective and attitude of those under 28 years old, instead of relying on older-age anti-aging language, anxiety, or life-stage assumptions.",
+        "Whether the concept can naturally expand into a coherent series of posters with a shared strategy and idea, rather than working only as a single isolated image or slogan."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual subject is described concretely enough to be pictured, including its form, pose or state, key features, and any brief-required elements that must appear in the image.",
+        "Whether the full image composition is specified, including foreground and background content, element arrangement, framing, scale, and viewpoint, so the entire scene can be visualized rather than just the idea behind it.",
+        "Whether the description provides concrete visual appearance cues, including color palette, lighting, material or texture, and surface details, instead of leaving those choices to the illustrator or model.",
+        "Whether the image’s atmosphere is built through visible details and remains internally consistent, rather than being stated only as a mood word and without contradictory lighting, style, or scene information."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:45",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

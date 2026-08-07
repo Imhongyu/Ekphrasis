@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0400",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Event theme: \"Gathering at the New National Gateway, Creativity in the New Era.\" Exhibition period: June 30, 2019 – September 30, 2019. Location: Main media release resource area of Beijing Daxing International Airport.",
+    "constraints": "1. Event theme: \"Gathering at the New National Gateway, Creativity in the New Era\"\n2. Location: Main media release resource area of Beijing Daxing International Airport"
+  },
+  "constraints": "1. Event theme: \"Gathering at the New National Gateway, Creativity in the New Era\"\n2. Location: Main media release resource area of Beijing Daxing International Airport",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the brief theme \"Gathering at the New National Gateway, Creativity in the New Era\" as the core concept, rather than using the theme words only as decoration on an unrelated concept.",
+        "Whether the idea clearly reflects the \"New National Gateway\" / Beijing Daxing International Airport context instead of drifting toward a generic cultural, urban, or exhibition theme.",
+        "Whether the concept fits the educational communication purpose by conveying clear public-facing meaning or knowledge, rather than functioning only as a celebratory or purely promotional visual.",
+        "Whether the idea is suitable for the main media release resource area of Beijing Daxing International Airport setting and can work effectively in a high-traffic airport media environment for a broad passing audience.",
+        "Whether the proposal makes Beijing Daxing International Airport the actual application scene, rather than mentioning the airport only in accompanying text or explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the main visual subject or scene element that most needs to be shown in the adapted image, rather than only explaining its meaning or idea.",
+        "Whether the description specifies enough visible details of the core subject or subjects — such as form, pose, proportions, key features, or surface characteristics — that an illustrator could begin drawing without inventing major elements.",
+        "Whether the response clearly lays out the image composition and spatial arrangement, including framing, viewpoint, relative placement, scale, or foreground/background relationships.",
+        "Whether the response gives concrete visual cues for color, lighting, and material or texture, instead of leaving these qualities implied or described only with abstract mood words.",
+        "Whether the description is internally consistent in its visual claims, with no conflicting details about setting, lighting, scale, style, or other renderable elements."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:48",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a axe made of refraction, and create a visual idea and image description.
+
+Core Idea:
+A wooden axe transformed into a prism of refracted light.
+
+Visual Description:
+The axe handle is a smooth, dark wooden shaft, its surface etched with faint, glowing veins of light. The blade is a translucent, curved shape, resembling a prism, splitting a beam of white light into a spectrum of colors. The light source is a single, soft glow emanating from the top of the axe, casting prismatic reflections on the surrounding air. The blade's surface is smooth yet textured, with subtle, swirling patterns that mimic water ripples. The handle has a slightly worn texture, contrasting with the blade's sharp clarity. The overall mood is ethereal and mysterious, with a sense of movement and transformation.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

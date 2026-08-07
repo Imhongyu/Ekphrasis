@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_020",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "exhaustion"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates exhaustion specifically, rather than a neighboring state like sleepiness, stress, laziness, burnout, or general fatigue.",
+        "Whether the visual carrier shows depletion or being worn down in a way that preserves the core meaning of exhaustion instead of collapsing into a broader hard-life or overworked theme.",
+        "Whether the concept is readable from the image alone, without needing text, labels, or external explanation to make the exhaustion connection.",
+        "Whether the link between the visual and the concept is direct and natural, rather than relying on a forced or multi-step symbolic interpretation.",
+        "Whether the idea avoids relying on an overly generic tiredness symbol that could stand for many emotions or states, while still keeping the target concept identifiable."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of exhaustion is shown as a concrete, visible scene or object rather than only describing the concept abstractly.",
+        "Whether the core subject’s form and state are clearly specified, including posture, pose, condition, and visible signs of weariness.",
+        "Whether the composition is visually legible, with clear framing, viewpoint, placement, and spatial relationships among key elements.",
+        "Whether concrete rendering cues are provided, such as color palette, lighting, materials, texture, and surface condition.",
+        "Whether the description is internally consistent as a visual scene, with no clashes in scale, lighting, setting, or other details."
+      ]
+    }
+  }
+}

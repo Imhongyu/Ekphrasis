@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_020",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "productivity | psychosis",
+    "distance": "0.759711"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both productivity and psychosis remain recognizable in the result, rather than one source disappearing or being swallowed by the other.",
+        "Whether the two sources are fused into a single entity, instead of merely being placed side by side, stacked, or otherwise joined without true merging.",
+        "Whether each source meaningfully contributes to the entity’s structure, function, or form, rather than one acting only as decoration, color, or surface pattern.",
+        "Whether the connection between productivity and psychosis is conceptually grounded in a real structural or functional correspondence, not just a superficial shared trait like intensity, shape, or mood."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused productivity-psychosis entity itself is described concretely enough to draw, including its merged form, structure, and visible material qualities, rather than only naming the two source concepts separately.",
+        "Whether the description specifies the subject’s visual design in enough detail, such as shape, proportions, pose, attachments, facial or body features, or other defining parts, so the main figure does not have to be invented by the reader.",
+        "Whether the scene’s composition is clearly laid out, including spatial arrangement, framing or viewpoint, and how the fused entity relates to any surrounding objects or environment.",
+        "Whether the description supplies concrete visual cues for color, lighting, and texture or materials, instead of leaving these elements vague or relying only on emotional or abstract language."
+      ]
+    }
+  }
+}

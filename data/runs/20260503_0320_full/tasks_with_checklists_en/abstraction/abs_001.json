@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_001",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "desperateness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea conveys desperation specifically—urgent, near-hopeless need or panic-driven pleading—rather than drifting into a nearby emotion like fear, sadness, anxiety, or stress.",
+        "Whether the concept is readable from the image itself without text, labels, or explanation.",
+        "Whether it uses a concrete visual carrier (object, scene, action, or relationship) that directly embodies desperation, instead of a generic distress symbol or vague “bad mood” imagery.",
+        "Whether the link between the visual carrier and desperation is immediate and intuitive, rather than requiring several interpretive steps or a clever verbal explanation to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the physical carrier of desperateness as a specific scene, object, or situation that can be seen, rather than only explaining the emotion or its meaning.",
+        "Whether the central subject is visually specified enough to draw, including its form, posture or state, condition, and defining features.",
+        "Whether the description includes clear spatial and compositional information, such as setting, framing, viewpoint, and the arrangement of elements in the image.",
+        "Whether the visual rendering cues are concrete, especially color, lighting, material, texture, and other surface details that help produce an actual image.",
+        "Whether the wording stays image-forward rather than decorative or purely abstract, so that enough concrete visual information remains to form a scene."
+      ]
+    }
+  }
+}

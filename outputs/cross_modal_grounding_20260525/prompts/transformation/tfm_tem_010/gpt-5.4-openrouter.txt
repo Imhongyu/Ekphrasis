@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show tape recorder in the state of pressure-pressed, and create a visual idea and image description.
+
+Core Idea:
+A cassette tape recorder is shown as if physically crushed by a giant transparent fingertip pressing its PLAY button, turning “pressure-pressed” into a literal mechanical deformation.
+
+Visual Description:
+Centered on a flat tabletop sits a silver cassette tape recorder with a rectangular body, black speaker grille, clear cassette window, and a row of square control buttons. From above, a huge transparent fingertip descends onto the PLAY button, visibly flattening its soft pad against the small black key. The PLAY button is fully sunk lower than the neighboring STOP, REWIND, and FAST-FORWARD buttons. Around that button, the recorder’s metal top panel buckles inward with sharp dents, and the plastic casing along the front edge bows slightly. Inside the cassette window, the tape reels appear skewed from the force. Fine stress cracks spread through the clear plastic near the controls. The fingertip’s glossy skin surface shows compressed ridges where it meets the button, while the recorder’s brushed metal reflects a hard, clinical light.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

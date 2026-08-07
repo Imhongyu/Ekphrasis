@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0006",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity.",
+    "constraints": "1. Requires cultural sensitivity and localization understanding"
+  },
+  "constraints": "1. Requires cultural sensitivity and localization understanding",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly communicates Kahf's core 2026 objective of redefining modern masculinity, rather than speaking only in general terms about men or the brand.",
+        "Whether the idea challenges traditional masculine stereotypes and uses a visual concept that expresses inclusive, diverse male identities, rather than relying on a single idealized male image.",
+        "Whether the idea remains suitable as a Kahf commercial communication concept and clearly serves brand-to-male-audience communication, rather than drifting into abstract social commentary or independent art expression.",
+        "Whether the idea demonstrates clear cultural sensitivity and local understanding, avoiding male imagery, symbols, or narratives that do not fit the local context when expressing this theme.",
+        "Whether the visual concept itself can convey the message of reshaping modern masculinity even without extensive copy, rather than depending mainly on voiceover or written text."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the whole intended image, especially the main subject and any brief-required visual elements, in concrete visual terms rather than leaving the reader to infer what the picture actually is.",
+        "Whether the subject is specified clearly enough to draw, including form, pose or action, proportions, and distinguishing features, instead of relying on vague or conceptual wording.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial layout, and the relative placement of major elements.",
+        "Whether color, lighting, material, and texture are stated concretely in ways that help render the scene, rather than being replaced by mood labels alone.",
+        "Whether the visual details work together consistently, with no contradictions in scale, lighting, style, or setting, and whether any atmosphere is shown through visible cues rather than merely named."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:39",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

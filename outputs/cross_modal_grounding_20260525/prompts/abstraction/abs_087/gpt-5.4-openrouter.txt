@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "terseness" into a visual idea and image description.
+
+Core Idea:
+A nearly blank sheet of paper bears a single clipped sentence squeezed into one corner, while a large pair of scissors has already removed most of the page.
+
+Visual Description:
+A white sheet of paper sits centered on a plain gray tabletop, but most of its right and lower sections are gone, leaving a sharp L-shaped remnant. In the upper-left corner of the remaining paper, one short black typed line reads, “Need. Now.” with wide empty margins around it. Along the freshly cut edges, the paper fibers look slightly rough and feathery. A heavy steel pair of scissors rests partly open beside the missing portion, its matte silver blades angled toward the cropped paper and its black plastic handles touching the table. The severed paper offcut lies nearby as a large curled piece, blank and clean. The composition feels spare because the tabletop around these few objects remains broad, flat, and uninterrupted.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

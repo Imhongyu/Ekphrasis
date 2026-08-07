@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_mat_017",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "glass",
+    "Sample2": "blackberry"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the blackberry remains clearly identifiable as a blackberry rather than becoming an abstract glass orb or a different fruit or object.",
+        "Whether the blackberry’s form is genuinely reconstructed by glass qualities such as transparency, rigidity, brittleness, or fractured edges instead of merely being given a glass-like surface.",
+        "Whether the blackberry appears to be made of glass throughout rather than being only coated, tinted, or decorated with separate glass-like pieces.",
+        "Whether the material reads as actual glass rather than another transparent or shiny substance such as resin, ice, candy, or plastic."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed blackberry is described concretely as a glass object, with its silhouette, surface, and structural details specified in visual terms rather than only saying “blackberry in glass” or using vague transformation language.",
+        "Whether the description gives enough visual coverage for an illustrator to draw the scene, including the object’s form, scale, viewpoint or framing, and its relation to any surrounding elements or background.",
+        "Whether material-specific cues of glass are made visible, such as translucency, reflection, refraction, highlights, edge thickness, brittleness, or internal clarity or opacity, instead of leaving “glass” as a label.",
+        "Whether the wording relies on concrete visual description rather than abstract or decorative language, so the image can be pictured directly without translating mood words, symbolism, or poetic phrasing into actual shapes and textures."
+      ]
+    }
+  }
+}

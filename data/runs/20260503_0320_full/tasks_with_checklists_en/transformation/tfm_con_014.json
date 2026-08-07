@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_014",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "marsh",
+    "Sample2": "teddy bear"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads as a teddy bear, even after marsh-based changes, rather than becoming an unrecognizable different creature or object.",
+        "Whether the marsh meaningfully reshapes the teddy bear’s form, scale, material, or function, instead of leaving it essentially the same teddy bear placed in a marsh scene.",
+        "Whether the concept integrates the teddy bear into marsh logic, so it behaves or exists according to marsh conditions such as mud, water, reeds, bog growth, or swamp ecology, rather than just sitting there as a foreground prop.",
+        "Whether the idea is a true transformation of a teddy bear rather than a quiet substitution with a native marsh thing that only loosely resembles the target."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the teddy bear’s marsh transformation is shown concretely, with its form, surface, or accessories visibly altered by marsh conditions and its interaction with mud, water, reeds, moss, or wet ground explicitly depicted.",
+        "Whether the teddy bear itself is visually specific enough, including pose, proportions, facial expression, stuffing or fluffiness, wear, seams, or other identifiable features, so an illustrator would not have to invent its appearance.",
+        "Whether the spatial composition is clear, including the bear’s placement in the marsh, camera or viewpoint, scale relative to nearby plants or water, and the arrangement of foreground, middle ground, and background.",
+        "Whether color, light, texture, and atmosphere are rendered through concrete visual cues, such as a specific palette, lighting conditions, wet or soggy textures, reflections, fog, and other drawable details without guesswork."
+      ]
+    }
+  }
+}

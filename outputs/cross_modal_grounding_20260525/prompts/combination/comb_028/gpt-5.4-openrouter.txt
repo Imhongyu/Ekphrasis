@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "oblivion" and "symbolism" into one unified visual idea and image description.
+
+Core Idea:
+A monumental stone eye made from layered cultural symbols erodes into a swirling void, with its fragments transforming into smaller signs that vanish mid-descent.
+
+Visual Description:
+At the center of the frame stands a colossal eye-shaped monument built from stacked symbolic forms: a cracked ivory laurel wreath, a weathered black ankh, a chipped red crown, broken marble hands in prayer, and fragments of engraved zodiac discs. The upper lid is intact, but the lower half collapses inward into a circular abyss cut through the structure. Along the rim of that abyss, pale stone glyphs, tiny gold religious icons, silver astrological marks, and dark carved runes shear off and spiral downward, becoming smaller as they approach the center. Dust trails cling to the falling fragments. The monument rises from a flat ash-gray plain scattered with abandoned emblems half-buried in powdery debris. The background is empty except for a distant horizon and a muted, overcast sky.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

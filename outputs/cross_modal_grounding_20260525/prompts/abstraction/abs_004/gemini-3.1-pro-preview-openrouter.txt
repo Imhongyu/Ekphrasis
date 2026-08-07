@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "hatefulness" into a visual idea and image description.
+
+Core Idea:
+A split pomegranate serves as the visual metaphor, with its natural seeds replaced by jagged, rusted iron shards violently bursting outward from the core.
+
+Visual Description:
+In the center of a scarred wooden table rests a split, decaying pomegranate. The fruit's leathery skin is withered and bruised with dark violet and sickly yellow patches. Inside the split husk, instead of seeds, hundreds of jagged, rusted iron shards protrude outward in a dense, chaotic cluster. The iron shards are textured with coarse, flaky orange oxidation and sharp, splintered edges. A thick, viscous black fluid seeps from the bases of the metal shards, pooling in the lower curve of the pomegranate skin and dripping onto the wood. Harsh, directional overhead lighting casts deep, pitch-black shadows beneath the iron shards and the fruit itself. The background is a flat, featureless concrete wall painted in a cold, desaturated ash-gray, emphasizing the sharp, jagged textures of the central metallic cluster.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

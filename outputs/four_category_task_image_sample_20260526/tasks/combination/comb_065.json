@@ -1,0 +1,14 @@
+{
+  "sample_index": 5,
+  "task_id": "comb_065",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "brief": "Fuse the concepts or objects \"pothole\" and \"spire\" into one unified visual idea and image description.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/combination/comb_065__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/combination/comb_065__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/combination/comb_065/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/combination/comb_065/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

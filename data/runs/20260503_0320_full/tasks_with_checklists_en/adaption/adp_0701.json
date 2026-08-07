@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0701",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design packaging with functional interactivity, integrating packaging structure with user interaction experience, creating visual surprises through box structure, increasing engagement during product use, and combining digital or physical interactive elements.",
+    "constraints": "1. Need to integrate packaging structure with user interaction experience\n2. Design packaging with functional interactivity"
+  },
+  "constraints": "1. Need to integrate packaging structure with user interaction experience\n2. Design packaging with functional interactivity",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the packaging structure itself participates in the interaction flow rather than placing interactive elements as external decorations on the package.",
+        "Whether the “functional interaction” is implemented in the package’s actual use process, such as opening, taking out, storing, or guiding, instead of remaining a purely conceptual interaction gimmick.",
+        "Whether the box form creates a clear surprise during use or opening while still remaining first and foremost packaging rather than an independent device.",
+        "Whether the concept includes a clear and executable digital or physical interaction mechanism rather than relying only on written descriptions to imply interactivity.",
+        "Whether the user experiences ongoing engagement throughout product use rather than only a one-time unboxing experience."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, its visible form and key features, the composition, color palette, lighting, and any brief-required elements, rather than only explaining the idea or meaning behind it.",
+        "Whether the spatial layout is clear enough to visualize, including framing, viewpoint, scale, placement of elements, and what is foregrounded or backgrounded.",
+        "Whether the visual rendering details are specific, especially materials, textures, surface qualities, color relationships, and lighting behavior, instead of leaving these to the illustrator’s imagination.",
+        "Whether the mood is built through visible cues rather than merely named, such as through light, setting, posture, weather, or objects, not just abstract labels like “dramatic,” “eerie,” or “warm.”",
+        "Whether the description is internally consistent as an image, with no conflicting details in lighting, time of day, style, scale, or other visual properties that would make the scene hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:01",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

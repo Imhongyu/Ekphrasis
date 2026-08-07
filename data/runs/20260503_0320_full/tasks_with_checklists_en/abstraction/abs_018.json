@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_018",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "empowerment"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual shows empowerment as a gain in agency, capability, or control rather than just generic strength, success, or authority.",
+        "Whether it points specifically to empowerment rather than a neighboring concept such as freedom, confidence, independence, dominance, or triumph.",
+        "Whether the concept is communicated through the visual itself without needing text, labels, captions, or prior explanation.",
+        "Whether the chosen visual carrier is specific enough to empowerment instead of a generic positive or strong symbol that could stand for many abstract virtues."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual carrier of empowerment is shown as a concrete scene, object, or situation rather than being explained only through abstract meaning or symbolism.",
+        "Whether the main subject(s) are described with enough visual specificity to draw them, including form, pose or action, proportions, and distinguishing features.",
+        "Whether the description gives enough rendering cues for the image to be built visually, such as spatial composition, viewpoint or framing, color palette, lighting, and material or texture details.",
+        "Whether the visual details are internally consistent and not contradicted by other cues, so the scene can be imagined as one coherent image.",
+        "Whether the wording stays imageable instead of relying on decorative or evaluative language that sounds expressive but adds little concrete visual information."
+      ]
+    }
+  }
+}

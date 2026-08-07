@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_086",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "resonance"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual shows a direct resonance mechanism, such as two things matching frequency, vibrating in sympathy, or one object causing another to vibrate.",
+        "Whether it clearly distinguishes resonance from adjacent ideas like echo, repetition, reflection, or simple rippling by implying mutual amplification or sympathetic vibration.",
+        "Whether the concept is readable from the image itself without text or labels, so the viewer can infer resonance from the visual relationship alone.",
+        "Whether it stays specific to resonance rather than collapsing into a broader idea such as harmony, connection, influence, or general interaction."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of \"resonance\"—the actual object, scene, or situation to be drawn—rather than only explaining the metaphorical meaning of resonance.",
+        "Whether the core visual subject is sufficiently specified in form, size, pose or state, and distinctive features, so an illustrator would not need to invent the main subject from scratch.",
+        "Whether the spatial setup is clear, including composition, viewpoint, placement of elements, and their relative distances or relationships, rather than leaving the image layout vague.",
+        "Whether the description provides concrete rendering cues such as color, lighting, material, texture, and atmosphere, instead of relying on abstract mood words or decorative language alone."
+      ]
+    }
+  }
+}

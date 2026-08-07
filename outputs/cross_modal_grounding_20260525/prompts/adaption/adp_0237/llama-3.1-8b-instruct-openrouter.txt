@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists.
+
+Core Idea:
+Xue Nini floating on a giant lotus flower
+
+Visual Description:
+A vibrant, static image features 'Xue Nini,' a stylized, young girl character, floating effortlessly on a majestic, giant lotus flower. The lotus flower's petals are intricately designed with a mix of traditional Chinese motifs and modern, geometric patterns, giving it a trendy and eye-catching appearance. Xue Nini's facial expression is calm and serene, with a subtle smile. She wears a modern, streetwear-inspired outfit with a bold, bright blue hoodie and matching sneakers. The character's long, curly hair flows gently in the breeze, blending with the lotus flower's soft, feathery texture. The overall composition is set against a clean, white background, allowing the colorful lotus flower and Xue Nini to take center stage.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0608",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "To create a better cross-border travel experience for a cross-border travel service platform, attention must be paid to building trust and safety, detailed design for special groups such as visually/hearing impaired individuals, and a complete product and service system design. Deliverables include an English proposal, creative solutions, and system design plans.",
+    "constraints": "1. Need to focus on building trust and safety, detailed design for special groups such as visually/hearing impaired individuals\n2. Create a better cross-border travel experience for a cross-border travel service platform"
+  },
+  "constraints": "1. Need to focus on building trust and safety, detailed design for special groups such as visually/hearing impaired individuals\n2. Create a better cross-border travel experience for a cross-border travel service platform",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly addresses the core goal of improving the cross-border travel service experience, rather than only using travel or international themes.",
+        "Whether the concept clearly builds trust and safety through the service logic itself, such as verification, transparent guidance, reliable support, or emergency handling, rather than relying on generic reassurance.",
+        "Whether the idea includes concrete accessibility design for visually impaired and hearing-impaired users, not just inclusive imagery or a superficial mention of accessibility.",
+        "Whether the proposal works as a full product-and-service system across the travel journey, instead of focusing only on one interface screen or one isolated touchpoint.",
+        "Whether the solution is appropriate for a cross-border context with real service friction points such as language, local rules, handoff, and coordination across regions, rather than assuming a single-market travel scenario."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the main visual concept is rendered as a concrete, drawable image rather than abstract meaning or evaluative language.",
+        "Whether the composition is clearly visualized, including framing, viewpoint, spatial arrangement, and relative placement of major elements.",
+        "Whether the core rendering details are present, including key color palette, lighting conditions, and material or texture qualities.",
+        "Whether the intended atmosphere is conveyed through observable visual cues rather than only being named as a mood.",
+        "Whether the visual details are internally consistent so the subject, setting, lighting, scale, and style do not conflict."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:53",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

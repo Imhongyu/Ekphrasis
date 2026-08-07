@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "inclusion" and "subculture" into one unified visual idea and image description.
+
+Core Idea:
+A massive transparent glass jar holds a vibrant ecosystem of subculture figures—punks, goths, ravers, skaters—mingling shoulder-to-shoulder around a single shared neon heart suspended at the center.
+
+Visual Description:
+A tall, clear glass jar fills the frame, its rim wide and open at the top. Inside, twelve small human figures stand on layered glass platforms: a green-mohawk punk in a studded leather jacket, a pale goth in lace and silver crucifixes, a raver in fuchsia fishnets and chunky white sneakers, a skater in baggy denim and a yellow beanie, a cottagecore girl in a pastel floral dress, a cyber-kid in chrome goggles. Their arms link across tiers. Floating at the jar's center hovers a glowing magenta neon heart, casting warm pink light onto every face and tinting the surrounding glass. The background behind the jar is a flat charcoal gray. Tiny condensation droplets cling to the jar's inner walls, catching the heart's glow.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

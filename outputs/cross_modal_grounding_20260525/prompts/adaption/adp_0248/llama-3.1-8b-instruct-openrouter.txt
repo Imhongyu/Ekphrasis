@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign, aiming to inspire young people aged 15-25 to actively participate in anti-racial discrimination actions, emphasizing the importance of individuals actively opposing stereotypes in daily life. The plan needs to have cross-regional applicability.
+
+Core Idea:
+A young person from different ethnic backgrounds is standing on a puzzle piece that forms a complete map of the world, with each piece being a different color.
+
+Visual Description:
+A static image of a young woman with a bright, warm smile, standing on a puzzle piece that resembles a map of the world. Her outfit is a mix of African and Asian patterns, with a scarf wrapped around her neck in a vibrant, turquoise color. Her hands are placed on her hips, with a confident stance. The puzzle piece behind her is made up of hundreds of small, interlocking pieces, each one a different color. In the background, a blurred cityscape can be seen, with people from different ethnicities walking together. The young woman's eyes are looking directly at the viewer.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

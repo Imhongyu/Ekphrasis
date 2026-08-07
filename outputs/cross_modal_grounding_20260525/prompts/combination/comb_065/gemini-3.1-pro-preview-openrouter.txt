@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "pothole" and "spire" into one unified visual idea and image description.
+
+Core Idea:
+An inverted gothic cathedral spire extends vertically downward into the earth, perfectly framed by the jagged, broken edges of an urban asphalt pothole.
+
+Visual Description:
+The camera looks directly down at a section of cracked, charcoal-grey asphalt. In the center lies a jagged, irregular pothole, its rim fringed with loose gravel and crumbling, tar-stained pebbles. Instead of a shallow dirt cavity, the pothole opens into a dizzying, bottomless void. Thrusting downward into this dark expanse is an inverted, highly detailed gothic spire. The spire’s structure consists of pale, weathered limestone, featuring intricate flying buttresses, pointed arches, and delicate gargoyles. The pinnacle of the spire tapers to a sharp needle point, receding into the deep, inky shadows of the subterranean shaft. A harsh, stark beam of daylight cuts across the rough asphalt surface, illuminating one side of the stone spire and casting long, sharp-edged black shadows across the intricate architectural carvings within the pit.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

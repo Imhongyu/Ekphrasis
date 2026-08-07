@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_067",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "broadcaster | brushfire",
+    "distance": "0.732768"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the broadcaster and brushfire are fused into a single coherent entity rather than simply placed side by side, stacked, or attached as separate parts.",
+        "Whether both source objects remain identifiable in the final concept, instead of one being lost, overwhelmed, or reduced to an unrecognizable detail.",
+        "Whether the brushfire contributes to the entity’s structure or function rather than appearing only as surface decoration such as flames, smoke, or a color treatment.",
+        "Whether the connection between broadcaster and brushfire is conceptually meaningful rather than based only on shallow shared traits like heat, spread, radiating lines, or similar colors."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused broadcaster-brushfire entity is described as one coherent hybrid with a clear shape, structure, and merged parts, rather than as separate broadcaster and brushfire elements.",
+        "Whether the composition is specific enough to draw, including framing, viewpoint, pose, and the relative placement of the fused entity and any surrounding elements.",
+        "Whether the visual rendering cues are concrete, including color palette, lighting, material, and texture, instead of being left generic or implied.",
+        "Whether the wording avoids relying on abstract mood terms or metaphorical language that does not provide enough visible detail to form a mental image.",
+        "Whether the described visual details are internally compatible, with no contradictions in form, scale, style, or lighting."
+      ]
+    }
+  }
+}

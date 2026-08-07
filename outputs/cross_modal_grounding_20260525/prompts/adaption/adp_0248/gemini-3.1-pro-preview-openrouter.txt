@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign, aiming to inspire young people aged 15-25 to actively participate in anti-racial discrimination actions, emphasizing the importance of individuals actively opposing stereotypes in daily life. The plan needs to have cross-regional applicability.
+
+Core Idea:
+A young hand uses a rubber eraser to forcefully rub away a standardized product barcode stamped onto a human cheek, revealing unmarked skin underneath.
+
+Visual Description:
+In the center of the frame, a close-up profile shows a smooth, medium-brown human cheek. Stamped directly onto the cheek's surface is a rigid, thick black barcode with sharp, perfectly straight vertical lines. A youthful hand with short, unpolished fingernails presses a rectangular, bright neon-pink rubber eraser against the barcode. The eraser's bottom edge is worn and rounded. Behind the eraser, the black lines of the barcode are smeared and partially gone, exposing the bare, natural skin texture underneath. Tiny, curled pink rubber shavings and fine black dust rest scattered across the lower edge of the jawline. The background is a solid, flat stark white backdrop, keeping the visual focus entirely on the hand, the neon-pink eraser, and the partially erased black barcode on the brown cheek.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

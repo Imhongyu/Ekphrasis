@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_088",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "abrasiveness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea uses a concrete visual carrier that directly suggests scraping, rubbing, grinding, or rough surface contact, which is the core mechanism behind abrasiveness.",
+        "Whether the idea stays specific to abrasiveness rather than drifting into adjacent concepts like aggression, hostility, irritation, harshness, or conflict.",
+        "Whether the concept can be understood from the image itself without relying on text, labels, captions, or verbal explanation.",
+        "Whether the visual carrier is specific enough to abrasiveness rather than being a generic symbol of discomfort, damage, or negativity that could stand for many other concepts.",
+        "Whether the proposed scene or object makes the mapping to abrasiveness direct and embodied instead of requiring several interpretive steps or a forced metaphor."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “abrasiveness” — the actual object, surface, scene, or interaction — rather than only explaining the metaphorical meaning of the concept.",
+        "Whether the main subject is visually specific enough to picture, including its form, size, shape, pose, and distinguishing features.",
+        "Whether the composition is concretely laid out, including spatial arrangement, framing, viewpoint, and how the main elements relate to one another in the scene.",
+        "Whether the image includes enough rendering detail such as color, lighting, material, and texture to make the scene directly drawable rather than mood-only or adjective-only.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, setting, or style."
+      ]
+    }
+  }
+}

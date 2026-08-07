@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "accomplishment" into a visual idea and image description.
+
+Core Idea:
+A weathered stone pedestal rises from a calm sea, crowned by a single, perfectly formed origami crane whose wings are just beginning to unfurl.
+
+Visual Description:
+A column of rough-hewn, pale gray stone stands in the center of a glassy, dark blue sea. The pedestal’s surface is pitted and veined with deep charcoal cracks. Atop it sits a crisp, white paper origami crane. The crane’s body is sharp and precise, with one wing still folded tightly against its side. Its other wing is lifted mid-motion, the paper’s edge catching a soft, cool light that traces a razor-thin silver line along the crease. The surrounding water is perfectly still, reflecting the crane and pedestal as a muted, mirror image below. The paper’s texture is smooth and unblemished, contrasting the stone’s coarse, eroded grain. A faint, single ripple rings outward from the pedestal’s base, its delicate arc the only disturbance in the water.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

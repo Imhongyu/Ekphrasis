@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_087",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "terseness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to terseness specifically—concise, brief expression—rather than drifting to a neighboring idea like silence, minimalism, restraint, or emptiness.",
+        "Whether it expresses brevity of communication instead of only a more general reduction in size, quantity, or complexity.",
+        "Whether the viewer can grasp the connection from the visual itself, without needing words, captions, labels, or other text inside the image.",
+        "Whether the link to terseness is direct and immediate, rather than requiring several interpretive steps or a verbal explanation to make sense.",
+        "Whether the visual carrier avoids an overly generic symbol that could stand for many abstract ideas and therefore weakly identifies terseness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual carrier for \"terseness\" is concrete and drawable, rather than only describing the concept in abstract terms.",
+        "Whether the central subject is specified clearly enough to sketch, including its form, pose or state, scale, and distinctive physical features.",
+        "Whether the image layout is clear, including framing, viewpoint, spatial relationships, and what appears in the foreground and background.",
+        "Whether key renderable details are present, such as color, lighting, material, texture, or other visible cues that support a concrete image.",
+        "Whether the description is internally consistent and not merely rhetorical, avoiding vague mood words or decorative language that leaves the visual content unspecified."
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Component,N
+Text validation rows,720
+Text LLM answer rows,720
+TIG audit rows,300
+Text validation tasks,40
+TIG audit tasks,60
+Faithfulness rows,240
+Image preference rows,160
+Rendered images,240

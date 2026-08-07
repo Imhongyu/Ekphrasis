@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_075",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "fifteenth"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea expresses ordinal position—being the 15th in a sequence or ranking—rather than just the quantity 15 or a generic number concept.",
+        "Whether it specifically reads as fifteenth instead of drifting to a nearby ordinal or vague range concept such as 14th, 16th, later, or midway.",
+        "Whether the concept is understandable from the visual structure alone, without relying on the written word fifteenth, the numeral 15, or external explanation.",
+        "Whether the chosen carrier naturally supports expressing position in a sequence, such as a lineup, step, rank, or marked slot, rather than an unrelated symbol that only loosely suggests counting."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea presents the physical carrier of “fifteenth” as a concrete, drawable scene or object rather than only explaining the numeral’s meaning or symbolic relation.",
+        "Whether the core visual subject is specified clearly enough to picture it, including its form, size, position, orientation, or state.",
+        "Whether the description provides enough visual composition information, such as spatial arrangement, viewpoint, framing, and relationships among elements, to support a clear image.",
+        "Whether key rendering cues are stated concretely, such as color, lighting, material, or texture, instead of relying on vague mood words or abstract adjectives.",
+        "Whether the visual details are internally consistent and mutually compatible, without contradictions in scale, setting, lighting, or depiction style."
+      ]
+    }
+  }
+}

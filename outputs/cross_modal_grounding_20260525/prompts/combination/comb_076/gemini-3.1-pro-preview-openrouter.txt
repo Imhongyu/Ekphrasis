@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "north" and "thunderstorm" into one unified visual idea and image description.
+
+Core Idea:
+An antique brass pocket compass features a north-pointing magnetic needle formed entirely by a miniature, jagged lightning bolt striking the 'N' marker.
+
+Visual Description:
+A heavily weathered brass pocket compass rests open on a rough, dark oak wooden table. Inside the circular compass housing, a miniature, jagged bolt of bright violet lightning arcs outward from the central brass pivot pin, striking directly against the engraved metal 'N' at the top of the dial. The lightning bolt emits a harsh, cool blue-white glow that reflects off the scratched glass cover and casts long, sharp shadows behind the raised directional letters. Beneath the glass, swirling, charcoal-grey storm clouds fill the shallow basin of the compass dial, replacing the flat, traditional printed paper face. Tiny, silver rain droplets cling to the underside of the glass lens, sharply illuminated by the intense, crackling electrical discharge of the frozen, miniature lightning strike.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

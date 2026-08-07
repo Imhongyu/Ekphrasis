@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_052",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "likeliness | dart",
+    "distance": "0.823402"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts, likeliness and dart, remain identifiable in the fused result, so neither one has effectively disappeared.",
+        "Whether the result reads as one unified object rather than two separate objects merely placed together, stacked, or attached.",
+        "Whether the fusion is based on real integration of structure, role, or function, rather than a superficial shared trait like shape, color, or pointiness.",
+        "Whether each source contributes actively to the whole instead of one source serving only as decoration, surface treatment, or a label-like hint."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely enough to visualize its combined form, structure, and material qualities, rather than only describing likeliness and dart as separate objects.",
+        "Whether the subject’s shape, proportions, orientation, and placement in the frame are specified so the viewer can tell how the image is composed.",
+        "Whether the description gives concrete visual details for color, lighting, and surface texture or material, instead of relying on vague mood words alone.",
+        "Whether the stated visual details are mutually consistent, with no contradictions in scale, style, lighting, or physical behavior."
+      ]
+    }
+  }
+}

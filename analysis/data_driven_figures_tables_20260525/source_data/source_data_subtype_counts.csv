@@ -1,0 +1,24 @@
+family,subtype_clean,subtype_display,Tasks
+Abstraction,emotional_psychological,emotional psychological,20
+Abstraction,mathematical_logical,mathematical logical,20
+Abstraction,metaphysical,metaphysical,20
+Abstraction,perceptual_qualia,perceptual qualia,20
+Abstraction,process_temporal,process temporal,20
+Abstraction,relational_structural,relational structural,20
+Combination,abstract_abstract_far,abstract-abstract far,7
+Combination,abstract_abstract_medium,abstract-abstract medium,15
+Combination,abstract_abstract_near,abstract-abstract near,8
+Combination,abstract_concrete_far,abstract-concrete far,7
+Combination,abstract_concrete_medium,abstract-concrete medium,15
+Combination,abstract_concrete_near,abstract-concrete near,8
+Combination,concrete_concrete_far,concrete-concrete far,7
+Combination,concrete_concrete_medium,concrete-concrete medium,15
+Combination,concrete_concrete_near,concrete-concrete near,8
+Transformation,contextual,contextual,30
+Transformation,material,material,30
+Transformation,temporal,temporal,30
+Adaptation,Commercial Communication,Commercial Communication,20
+Adaptation,Digital Product,Digital Product,20
+Adaptation,Educational Communication,Educational Communication,20
+Adaptation,Exhibition & Public Art,Exhibition & Public Art,20
+Adaptation,Public Interest Campaign,Public Interest Campaign,20

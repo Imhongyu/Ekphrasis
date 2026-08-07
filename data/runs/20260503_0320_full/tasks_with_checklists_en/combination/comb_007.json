@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_007",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "beginning | perpetuity",
+    "distance": "0.719763"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both beginning and perpetuity remain recognizable in the final entity, without either source being erased or reduced to a barely legible hint.",
+        "Whether the two sources are fused into one unified object rather than merely placed side by side, stacked, or attached with an obvious seam.",
+        "Whether each source meaningfully contributes to the entity’s structure, function, or form, instead of one source serving only as decoration, labeling, or surface styling.",
+        "Whether the connection between beginning and perpetuity is conceptually direct and substantive, rather than based on a loose shared trait or a superficial symbolic shortcut."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused beginning–perpetuity entity itself is described concretely as one unified object, with its own form, structure, and material qualities, rather than only listing the two source objects separately.",
+        "Whether the core subject is visually specific enough to draw without guessing, including key shape, proportions, parts, pose or orientation, and distinctive surface details.",
+        "Whether the spatial composition is clear, including framing, viewpoint, placement, and the relationship between the fused entity and any surrounding elements.",
+        "Whether the description gives concrete rendering cues for color, lighting, and texture or material, instead of relying mainly on abstract or evaluative language.",
+        "Whether the visual details are internally consistent, with no clashes in scale, lighting, style, or other depicted conditions."
+      ]
+    }
+  }
+}

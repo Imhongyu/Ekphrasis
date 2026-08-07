@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0726",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Standardize the content creation criteria for Xiaohongshu blogger collaborations, achieving a dynamic balance between content standardization and personalization through effective Briefs. The content layout must be aesthetically pleasing, key information should be highlighted, and a unique visual style should be formed based on the brand philosophy. The design must be in vertical format, with file size controlled under 10MB, and it is recommended to use cloud document format.",
+    "constraints": "1. Differentiated Briefs must be provided based on the capabilities of different bloggers, as 90% of content deviation issues stem from ineffective Briefs."
+  },
+  "constraints": "1. Differentiated Briefs must be provided based on the capabilities of different bloggers, as 90% of content deviation issues stem from ineffective Briefs.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept is centered on a creator brief system that helps brands guide Xiaohongshu bloggers’ content output, rather than a generic collaboration promo or content poster.",
+        "Whether the idea supports differentiated briefs for bloggers with different capability levels through layered detail, modular instructions, or optional and required fields, rather than using the same template for everyone.",
+        "Whether the concept balances standardization and personalization in the brief, controlling key requirements while leaving room for a blogger’s style, rather than leaning entirely toward rigid uniformity or free-form execution.",
+        "Whether the design is suitable for clear brief delivery and presentation, with a vertical layout, highlighted key information, a brand-based visual style, and a cloud-document-friendly format."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject, composition, color palette, lighting, and any brief-required visual elements, rather than only stating the concept or theme.",
+        "Whether the core subject is visually specified enough to draw, with its form, pose, proportions, distinctive features, material, and texture described clearly instead of left for the reader to invent.",
+        "Whether the spatial arrangement is made clear, including framing, viewpoint, scale, foreground/background relationships, and where the main elements sit in the scene.",
+        "Whether the description builds the image through observable visual cues such as specific colors, light sources, shadows, surface qualities, and environmental details rather than relying on abstract mood words or decorative language alone, and whether those details are internally consistent."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:59",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

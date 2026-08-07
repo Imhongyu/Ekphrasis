@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0191",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication (Commercial Communication)",
+  "task_properties": {
+    "task_breif": "Create advertising visuals for digital media such as Shanghai Metro iScreen Smart Cast Screen, need to be optimized through an AI visual behavior analysis system, understand the visual habits of subway passengers at different times, the visuals need to be compatible with programmatic trading placements, support rapid iteration.",
+    "constraints": "1. Need to be optimized through an AI visual behavior analysis system\n2. Create advertising visuals for digital media such as Shanghai Metro iScreen Smart Cast Screen"
+  },
+  "constraints": "1. Need to be optimized through an AI visual behavior analysis system\n2. Create advertising visuals for digital media such as Shanghai Metro iScreen Smart Cast Screen",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is specifically designed for Shanghai Metro iScreen and similar digital media contexts, rather than being a generic outdoor advertising concept that could work anywhere.",
+        "Whether AI visual behavior analysis is truly integrated into the visual strategy, such as adapting to commuter viewing habits by time period, attention patterns, or viewing distance, instead of only mentioning AI in the explanation.",
+        "Whether the idea is built for programmatic delivery and rapid iteration, meaning it can be broken into modular versions or easily updated variants without losing the core concept.",
+        "Whether the idea still communicates the original advertising message or brand objective clearly, instead of drifting into a purely technical demo, platform showcase, or unrelated metro-scenario story."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response presents the entire intended image concretely, including the main subject, the full scene or arrangement, and the brief-required visual elements, rather than only describing the concept in abstract terms.",
+        "Whether the core subject is visually specified enough to draw, with its form, pose, proportions, orientation, and distinguishing features described clearly instead of leaving major visual decisions to the reader.",
+        "Whether the composition and spatial relationships are clearly stated, including framing, viewpoint, placement of elements, scale, and foreground/background organization, so the image’s layout can be directly visualized.",
+        "Whether the description gives concrete visual cues for color, lighting, and material or texture, instead of merely naming a mood or quality, so the intended look can be rendered with minimal guessing.",
+        "Whether the visual details are internally consistent, with no conflicting claims about light, setting, style, scale, or other scene attributes that would prevent a coherent image from being formed."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:53",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

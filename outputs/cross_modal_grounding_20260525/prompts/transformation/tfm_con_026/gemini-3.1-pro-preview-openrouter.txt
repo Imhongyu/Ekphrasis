@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place syringe in the context of extreme_cold_ice_ring and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A colossal syringe forged from hollowed glacial ice and a jagged icicle needle plunges into the epicenter of a massive, concentric arctic ice ring.
+
+Visual Description:
+In the center of a sprawling, concentric ring of jagged white ice ridges, a colossal syringe stands vertically. The syringe’s barrel consists of a thick, translucent cylinder of pale blue glacial ice. Etched into the side of this frozen barrel are measurement markings made of dark, embedded frost. Inside the barrel, a plunger crafted from a dense, opaque white snowball presses downward. The needle is a hyper-sharp, tapering transparent icicle, piercing directly into the dark navy-blue frozen water at the ring's epicenter. From the point of impact, spiderweb-like silver cracks radiate outward across the smooth ice floor. Swirling wisps of dry, misty white vapor cling to the base of the icicle needle and drift over the raised, crystalline edges of the surrounding circular ice formation, catching harsh, icy-blue directional light.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

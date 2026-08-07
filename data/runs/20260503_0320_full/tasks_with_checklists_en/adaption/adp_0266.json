@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0266",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design a long-image format science comic suitable for social media dissemination, presented as an infographic.",
+    "constraints": "1. Suitable for social media dissemination, presented as an infographic\n2. Design a long-image format science comic"
+  },
+  "constraints": "1. Suitable for social media dissemination, presented as an infographic\n2. Design a long-image format science comic",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is genuinely oriented to educational or science communication, aiming to explain a knowledge point, process, or concept rather than only entertaining, advertising, or telling a generic story.",
+        "Whether the concept is inherently designed as a long-form comic or scrollable image, so the information unfolds across a vertical sequence instead of being reducible to a single poster or unrelated format.",
+        "Whether the information is organized in an infographic-like way, using clear sections, labels, comparisons, steps, icons, charts, or other structured cues to make the content easy to scan and understand.",
+        "Whether the idea is suitable for social-media distribution and reading behavior, meaning the main message can be understood quickly on mobile and remains self-contained when shared out of context."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the key visual subject as a concrete, drawable image, including its form, pose, proportions, and distinguishing features, rather than leaving the reader to infer or invent them.",
+        "Whether the overall scene composition is specified clearly enough to visualize, including viewpoint, framing, spatial arrangement, and the relationship between main and supporting elements, so the image can be sketched without major guesswork.",
+        "Whether the description gives enough visual detail about color, lighting, and material or texture to make the image renderable, instead of relying on vague mood words or purely abstract descriptors.",
+        "Whether the task’s most important intended image element is concretely presented as an actual scene or object configuration, rather than being explained mainly as an idea, meaning, or impression.",
+        "Whether the described visual details are internally consistent with one another so that a single image could plausibly show them without contradictions in lighting, scale, style, or other concrete visual properties."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:44",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

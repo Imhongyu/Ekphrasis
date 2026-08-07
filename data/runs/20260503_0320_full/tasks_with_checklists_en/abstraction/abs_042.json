@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_042",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "destabilization"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to loss of stability or balance itself, rather than drifting into a neighboring concept like collapse, destruction, chaos, or danger.",
+        "Whether the destabilization is communicated by the visual content alone, without needing text, labels, arrows, or spoken explanation to make the connection clear.",
+        "Whether the image uses a specific destabilizing cue or mechanism that naturally makes a system less secure, rather than a generic symbol of trouble that could stand for many abstract ideas.",
+        "Whether the concept is shown as an active process of becoming unstable, not just the final result of everything already having fallen apart.",
+        "Whether the visual carrier preserves the particular idea of stability being undermined in a concrete object, structure, relationship, or scene, rather than broadening into a vague sense of disorder or negativity."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete visual carrier for “destabilization” — a specific scene, object, or situation that can actually be seen, rather than only explaining the concept in words.",
+        "Whether the main subject is visually specified enough to draw — including its form, state, pose, or key features, so the reader does not have to invent the core image.",
+        "Whether the composition is clear — showing where the subject is placed, how elements relate spatially, and what viewpoint or framing is implied.",
+        "Whether essential rendering cues are provided — such as color palette, lighting, and material or texture — instead of leaving the image visually underdescribed.",
+        "Whether the visual details are internally consistent — with no contradictions in scale, lighting, setting, or other concrete image features."
+      ]
+    }
+  }
+}

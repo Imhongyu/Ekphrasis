@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_004",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "wool",
+    "Sample2": "beet"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the beet is still clearly recognizable as a beet despite the material change.",
+        "Whether wool is the beet’s constitutive material rather than a surface covering, texture, or paint-like layer.",
+        "Whether wool’s physical behavior meaningfully reshapes the beet’s form through softness, fibers, drape, compression, fraying, or woven structure instead of leaving the beet essentially unchanged.",
+        "Whether the concept uses wool itself rather than a different substitute material or mixed-material workaround that only stands in for wool.",
+        "Whether the wool transformation is integrated into the whole beet rather than added as separate decorative pieces onto an otherwise normal beet."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed beet is described in concrete, drawable terms that show how wool changes its silhouette, surface, fibers, seams, density, or softness rather than only naming it as a beet made of wool.",
+        "Whether the beet’s form and structural details are specific enough to visualize, including its overall shape, proportions, stem and root features, and any folds, twists, or stitch-like details.",
+        "Whether the composition is visually set up clearly, including viewpoint, framing, placement of the beet in space, and its relationship to any surrounding elements.",
+        "Whether the description provides enough material, color, and light information for rendering, including wool texture, palette, lighting, and other cues that make the material transformation immediately apparent."
+      ]
+    }
+  }
+}

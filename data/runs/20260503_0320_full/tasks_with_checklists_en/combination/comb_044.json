@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_044",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "antichurch | cloud",
+    "distance": "0.823431"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea fuses antichurch and cloud into a single entity whose structure, function, or form depends on both sources, rather than merely placing them together.",
+        "Whether both source concepts remain meaningfully recognizable in the result, instead of one becoming effectively unidentifiable.",
+        "Whether the two sources are integrated so they read as one coherent object rather than a cluster of separate parts or a glued-together assembly.",
+        "Whether the connection between antichurch and cloud is based on a real structural or conceptual correspondence, rather than a shallow shared trait or decorative overlay."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused antichurch-cloud is presented as one concrete hybrid object with an identifiable silhouette, structure, and material qualities, rather than as a church and a cloud shown separately.",
+        "Whether the description specifies the image’s spatial setup, including the fused object’s scale, viewpoint, framing, and the arrangement of any surrounding elements, so an illustrator knows what goes where.",
+        "Whether the visual appearance is grounded in concrete surface details such as color, lighting, texture, density, opacity, edges, or translucency, instead of relying mainly on abstract mood words.",
+        "Whether the fused design is internally consistent and visually legible, with form, scale, and lighting that do not conflict and a combination that reads as a coherent image rather than a contradictory collage.",
+        "Whether the writing remains image-rich after removing decorative wording, still communicating specific visible features instead of depending on poetic or rhetorical language that does not help someone draw the scene."
+      ]
+    }
+  }
+}

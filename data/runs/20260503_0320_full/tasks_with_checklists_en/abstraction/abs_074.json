@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_074",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "verification"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points specifically to verification rather than a nearby concept like approval, certification, inspection, or simple confirmation.",
+        "Whether the visual shows a clear check against a standard, source, or evidence so the act of testing truth or authenticity is present, not just a vague sense of certainty.",
+        "Whether the concept is understandable from the image itself without relying on text, captions, labels, or naming symbols to explain what is being verified.",
+        "Whether the design avoids a generic correctness or acceptance symbol that could just mean \"good,\" \"done,\" or \"approved\" instead of the narrower act of verifying."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the image shows a concrete physical carrier for “verification,” such as an actual scene, object, or situation that can be drawn.",
+        "Whether the central subject and its verification-related action are visually specific enough to picture their form, key features, and what is happening without major invention.",
+        "Whether the composition is clear, including spatial arrangement, framing, viewpoint, and the relative placement of important elements.",
+        "Whether the visual rendering details are concrete, such as color, lighting, material, and texture, rather than relying only on abstract mood words.",
+        "Whether the description is internally consistent, with no clashes in setting, scale, time, lighting, or style that would make the image hard to visualize."
+      ]
+    }
+  }
+}

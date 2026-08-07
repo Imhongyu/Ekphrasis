@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0629",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Award-winning call for \"Mid-Autumn Festival themed\" illustration creation, open to design enthusiasts and professional designers, soliciting illustration works related to the Mid-Autumn Festival, which can be used for monetization and commercial applications.",
+    "constraints": "1. This is a regular award-winning call for submissions on the Zcool platform, involving holiday-themed creativity, with works usable for commercial monetization."
+  },
+  "constraints": "1. This is a regular award-winning call for submissions on the Zcool platform, involving holiday-themed creativity, with works usable for commercial monetization.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly anchors on Mid-Autumn Festival as the core theme, rather than drifting into a generic autumn, moon, or Chinese holiday concept.",
+        "Whether the concept genuinely fits a design-collection contest call for submissions on a creative platform, instead of behaving like a standalone brand ad, poster, or editorial illustration.",
+        "Whether the idea is suitable for both design enthusiasts and professional designers, so it feels open, creative, and relevant to a broad illustration community.",
+        "Whether the concept implies commercial reusability and monetization potential, meaning it can be adapted for practical applications rather than remaining purely personal or non-commercial expression."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description turns the core visual idea into a clearly drawable image by specifying the subject’s visible form, pose or action, and distinguishing features rather than only explaining the concept or meaning.",
+        "Whether the whole intended image is concretely presented by covering the main scene elements a renderer would need, including subject, composition or framing, spatial arrangement, color palette, lighting, and any brief-required visual details.",
+        "Whether the scene is specified with imageable visual detail rather than abstract or evaluative language, using concrete nouns, adjectives, and scene cues instead of relying on terms like \"beautiful,\" \"powerful,\" \"mysterious,\" or \"harmonious\" without showing what creates that effect.",
+        "Whether the visual details are internally consistent, with the stated setting, scale, lighting, materials, and style working together without contradictions that would leave the illustrator guessing which elements to follow."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:53",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

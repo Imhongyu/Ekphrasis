@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "terseness" into a visual idea and image description.
+
+Core Idea:
+A single, sharply defined line cutting through a void.
+
+Visual Description:
+A thin, black line extends diagonally across a white canvas, its edge perfectly straight and unbroken. The line is slightly thicker at the midpoint, suggesting a deliberate pause. To the left of the line, a faint, pale blue glow emanates from a small, circular shape, barely visible. To the right, a soft gray shadow lingers, slightly blurred. The canvas has a smooth, matte texture with no visible brushstrokes or digital artifacts. The overall mood is restrained, focused, and deliberate.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

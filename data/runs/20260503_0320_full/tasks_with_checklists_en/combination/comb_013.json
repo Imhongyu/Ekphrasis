@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_013",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "nil | origin",
+    "distance": "0.760145"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts, nil and origin, remain identifiable in the final entity rather than one being lost or completely overridden by the other.",
+        "Whether the two sources are genuinely fused into one unified object rather than merely placed side by side, stacked, or attached together.",
+        "Whether each source contributes meaningfully to the entity’s structure or function instead of one source serving only as decoration, texture, or labeling for the other.",
+        "Whether the link between nil and origin is conceptually direct and well grounded rather than based on a weak shared trait or a forced metaphor."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is presented as a concrete, drawable form rather than only the two source concepts separately.",
+        "Whether the fused entity’s physical design is specific enough to sketch without guessing, including proportions, key parts, surface details, and distinctive structural elements.",
+        "Whether the description gives enough visual scene information to place the fusion in space, such as framing, viewpoint, scale, and its relation to surrounding elements or environment.",
+        "Whether color, lighting, and material or texture are concretely specified so the image can be rendered with clear surface qualities.",
+        "Whether the visual details are internally consistent and the atmosphere is built from visible cues rather than unsupported mood words."
+      ]
+    }
+  }
+}

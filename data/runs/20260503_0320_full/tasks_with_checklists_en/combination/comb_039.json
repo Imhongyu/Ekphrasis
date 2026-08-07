@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_039",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "counterculture | laserdisc",
+    "distance": "0.823611"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain recognizable in the final entity, so it still reads as both counterculture and laserdisc rather than collapsing into only one of them.",
+        "Whether the two sources are fused into one inseparable object or system rather than merely placed side by side or combined as separate parts.",
+        "Whether counterculture is integrated into the laserdisc in a structural, functional, or identity-shaping way rather than appearing only as surface decoration or graphics.",
+        "Whether the connection between counterculture and laserdisc is conceptually meaningful rather than based on a shallow shared trait."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused counterculture + laserdisc entity is shown as one concrete integrated object, with a clear form, structure, and material qualities, rather than only describing the two source objects separately.",
+        "Whether the description gives enough visible shape and arrangement information for the main subject and scene, including silhouette, proportions, viewpoint, framing, and how elements are spatially organized.",
+        "Whether color, lighting, and texture or material details are specified concretely enough that an illustrator could begin rendering the image without inventing major visual choices.",
+        "Whether the wording translates mood or meaning into visible cues instead of abstract labels, and avoids decorative prose that sounds evocative but leaves the actual image underdescribed."
+      ]
+    }
+  }
+}

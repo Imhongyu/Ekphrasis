@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_039",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "pivot"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea includes a clear pivot point, axis, or focal anchor that other elements visibly turn around, rather than just showing generic movement.",
+        "Whether it conveys a decisive change in direction, position, or strategy—the sense of switching course—rather than only physical rotation, bending, or movement.",
+        "Whether the concept is readable from the visual alone, without relying on text labels, arrows, or verbal explanation to make it mean pivot.",
+        "Whether the proposal stays specific to pivot instead of drifting into a neighboring concept like hinge, balance, flexibility, leverage, or generic turning."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description shows a concrete physical carrier for “pivot,” such as a specific scene, object, or situation that an illustrator could draw.",
+        "Whether the main subject is specified clearly enough to sketch, including its form, pose or state, key parts, scale, and distinguishing features.",
+        "Whether the image’s spatial composition is clear, including framing, viewpoint, relative positions, and what is foregrounded or backgrounded.",
+        "Whether visual rendering cues are concrete, including color, lighting, material or texture, and atmosphere described through observable details.",
+        "Whether the visual details are internally consistent, without incompatible lighting, scale, setting, or style cues that would make the image hard to visualize."
+      ]
+    }
+  }
+}

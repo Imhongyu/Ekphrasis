@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0479",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Create visual content that highlights the 'rural chapping' (dry, cracked skin) issue affecting 60 million left-behind children in rural areas. The project requires documentary-style posters capturing children walking to school under the scorching sun, children accompanied by gravel, and children in sandstorms. The visual style should be authentic, warm, and socially responsible. Supporting materials include a mini-program interactive interface, a roadshow poster for a mobile van, and a celebrity endorsement poster.",
+    "constraints": "1. Documentary-style posters are required, capturing children walking to school under the scorching sun.\n2. Create content that highlights the 'rural chapping' (dry, cracked skin) issue affecting 60 million left-behind children in rural areas."
+  },
+  "constraints": "1. Documentary-style posters are required, capturing children walking to school under the scorching sun.\n2. Create content that highlights the 'rural chapping' (dry, cracked skin) issue affecting 60 million left-behind children in rural areas.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual concept directly centers on the 'rural chapping' issue of 60 million left-behind children in rural areas, rather than falling back on a broad or generalized portrayal of rural hardship.",
+        "Whether the work genuinely fulfills the requirements of a documentary-style poster by including the specified scenes of children going to school under harsh sun, accompanied by sand and gravel, and facing wind and sand.",
+        "Whether the communication focus remains on public-interest advocacy, social awareness, and a sense of responsibility rather than shifting toward praise of rural life, purely lyrical expression, or another narrative type.",
+        "Whether the same core message and expression logic can be consistently extended to the mini-program interactive interface, caravan roadshow poster, and celebrity endorsement poster without requiring a completely different concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, its form or appearance, surrounding elements, and the overall scene, rather than only explaining the concept or message.",
+        "Whether the core subject is specified with enough visual detail to draw it, with pose, proportions, facial or body features, distinctive objects, and other identifying traits stated clearly instead of left to the reader’s invention.",
+        "Whether the composition is visually defined, including viewpoint, framing, spatial arrangement, scale relationships, foreground and background layout, and where the main visual focus sits in the image.",
+        "Whether color, lighting, and material or texture are explicitly described in concrete terms, such as palette, light source or direction, shadows, sheen, roughness, translucency, or other surface qualities that shape the rendered look.",
+        "Whether the visual details are internally consistent and imageable, meaning the described elements do not contradict each other and together form a coherent scene that an illustrator or text-to-image model could realistically render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:52",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

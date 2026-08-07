@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_101",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "authenticity"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual concept points to authenticity specifically—a sense of being genuine, unforced, or true to self or origin—rather than drifting to a neighboring idea like honesty, sincerity, originality, or transparency.",
+        "Whether the idea preserves authenticity’s specificity instead of collapsing into a broader parent concept such as truth, realness, goodness, or naturalness.",
+        "Whether the image can communicate authenticity on its own, without needing text, captions, labels, or symbolic naming to explain what is authentic about it.",
+        "Whether the visual carrier is not just a generic cliché for something positive or real, such as a stock handmade, natural, or heartfelt symbol, but is tied to authenticity in a more precise way.",
+        "Whether the connection from the visual to authenticity is immediate and direct, rather than depending on a multi-step or forced interpretation chain to make the meaning work."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description names a concrete physical carrier for authenticity — a specific scene, object, person, or situation that can be seen — rather than only explaining the concept in abstract terms.",
+        "Whether the main subject is visually specified enough that an illustrator would know its form, pose, scale, and key distinguishing features without having to invent them.",
+        "Whether the composition is clear, including framing, viewpoint, and the spatial relationship between the main subject and other elements, so the image can be laid out directly.",
+        "Whether the visual rendering cues are concrete, such as color, lighting, material, texture, and surface condition, rather than relying on vague mood words alone.",
+        "Whether the description is internally consistent in its visual details, without conflicting claims about time, light, scale, style, or setting."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "steeliness" and "ironing board" into one unified visual idea and image description.
+
+Core Idea:
+A person folding a steely exosuit on a worn, metallic ironing board, suggesting a fusion of protective armor and domestic chore.
+
+Visual Description:
+The image depicts a worn, metallic ironing board in a dimly lit room, with a single, soft spotlight on the scene. The ironing board's surface is scratched and rusted, with a series of faint, curved lines suggesting the impression of steely armor plating. A person, dressed in a sleek black jumpsuit, stands at the ironing board, folding a gleaming, silver exosuit, its intricate, mechanical details visible in the soft light. The exosuit's surface reflects the faint glow of the spotlight, casting a subtle, metallic sheen on the surrounding environment.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

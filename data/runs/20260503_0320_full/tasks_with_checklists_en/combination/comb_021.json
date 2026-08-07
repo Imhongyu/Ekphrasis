@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_021",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "otherworld | perspective",
+    "distance": "0.759409"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both \"otherworld\" and \"perspective\" remain recognizable in the fused entity, rather than one source effectively disappearing.",
+        "Whether the two sources are merged into one entity, instead of being merely placed side by side, stacked, or attached as separate pieces.",
+        "Whether each source contributes to the entity’s actual structure, function, or form, rather than one source serving only as a surface motif or decoration.",
+        "Whether the fusion is based on a meaningful relationship between the two sources, not just a superficial visual similarity or borrowed theme.",
+        "Whether the result reads as a single coherent whole, rather than a collage of parts that still feel independent."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely described as a single coherent visual form, rather than as two separate source objects, with clear details of its shape, structure, proportions, and physical appearance.",
+        "Whether the description provides enough visual specificity to draw the image without guessing, including the subject’s key features, surface details, spatial arrangement, and distinctive parts.",
+        "Whether the composition and viewpoint are clearly specified, including framing, camera angle, relative placement, scale, and what is foregrounded versus backgrounded.",
+        "Whether color, lighting, and material or texture qualities are concretely presented, showing what the fused form looks like in light and what it seems made of.",
+        "Whether the atmosphere of otherworldliness or perspective is conveyed through visible, imageable cues rather than only through abstract mood labels."
+      ]
+    }
+  }
+}

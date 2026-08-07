@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_006",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "affability | wistfulness",
+    "distance": "0.715868"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether affability and wistfulness both participate in the entity’s core structure or function, rather than one serving only as an accessory, label, or surface treatment.",
+        "Whether the result reads as a single unified entity instead of two separate objects or halves merely placed together.",
+        "Whether both source concepts remain recognizably present after fusion, so neither affability nor wistfulness is lost or completely dominates the other.",
+        "Whether the connection between affability and wistfulness is meaningful and structural, rather than based only on a shallow shared trait like color, shape, or mood."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the affability-wistfulness fusion is shown as one concrete fused entity with its own visible shape, structure, and material qualities, rather than only describing the two source ideas separately or naming the blend abstractly.",
+        "Whether the subject’s key visual features are specific enough to sketch, including proportions, pose, facial or body details, or defining parts, instead of leaving the main form for the reader to invent.",
+        "Whether the image’s composition is visually legible by stating framing, viewpoint, spatial arrangement, and how the fused entity relates to surrounding elements.",
+        "Whether color, lighting, and texture or material are concretely specified in a way that helps render the scene, rather than relying on vague mood words alone.",
+        "Whether the intended atmosphere is built from visible cues and remains internally consistent, without contradictions in lighting, style, scale, or other visual details."
+      ]
+    }
+  }
+}

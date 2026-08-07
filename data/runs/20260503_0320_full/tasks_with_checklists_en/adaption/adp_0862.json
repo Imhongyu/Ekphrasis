@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0862",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Exhibition poster design, including key visual design, color scheme, and layout. Exhibition brochure/catalog design, covering exhibition introduction, exhibited works, and artist information. Exhibition signage system design, including directional signs, artwork labels, and exhibition area signs. Printing and production, including paper selection, printing techniques, and binding methods. Exhibition backdrop design and production, including exhibition hall backgrounds and theme walls. Digital exhibition design, including multimedia content design and interactive interface design. The budget range is typically 6,000-200,000 RMB, requiring design drafts, production process descriptions, and quality standards.",
+    "constraints": "1. Exhibition backdrop design and production, including exhibition hall backgrounds and theme wall design and production\n2. Design drafts, production process descriptions, and quality standards must be provided."
+  },
+  "constraints": "1. Exhibition backdrop design and production, including exhibition hall backgrounds and theme wall design and production\n2. Design drafts, production process descriptions, and quality standards must be provided.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly supports the exhibition’s communication goals rather than becoming a generic decorative or purely artistic idea.",
+        "Whether the concept can be concretely applied to the required exhibition backdrop, hall background, and theme wall elements.",
+        "Whether the concept maintains a coherent information hierarchy across the poster, handbook, artwork labels, wayfinding signs, and digital display content.",
+        "Whether the concept is suitable for the exhibition venue and visitor use, especially in terms of readability at viewing distance and support for on-site navigation.",
+        "Whether the proposal includes workable production deliverables, such as design drafts, fabrication process notes, and quality standards aligned with real printing and installation needs."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject and other key visual elements, rather than explaining the idea in abstract or thematic terms.",
+        "Whether the core subject is visually specific enough to draw, including its form, pose, proportions, distinctive features, or actions, without requiring the reader to invent major details.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial arrangement, scale relationships, and where the main elements sit in the image.",
+        "Whether color, lighting, and material or texture are specified with concrete visual cues instead of only naming moods or qualities.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, setting, scale, or style."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:01",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

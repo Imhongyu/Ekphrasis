@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_081",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "carpet | whorehouse",
+    "distance": "0.769145"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects—carpet and whorehouse—remain clearly recognizable in the final idea, rather than one disappearing into the other.",
+        "Whether the concept forms one integrated entity, instead of showing the carpet and whorehouse merely side by side, stacked, or otherwise attached without true merging.",
+        "Whether the fusion is structural or functional, meaning the carpet meaningfully contributes to the whorehouse’s form or operation, and/or the whorehouse meaningfully shapes the carpet’s identity, rather than serving as surface decoration.",
+        "Whether the connection between the two relies on more than a shared surface trait, such as color, texture, or pattern, and instead reflects a deeper conceptual or structural correspondence.",
+        "Whether the result reads as a coherent single object or scene, rather than a patchwork assembly of separate parts that still feel independent."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused carpet–whorehouse entity itself is concretely visualized, rather than only describing the carpet and the whorehouse as separate objects.",
+        "Whether the core shape and structure of the fused entity are specified clearly enough to sketch its overall silhouette, proportions, surface arrangement, and distinctive features.",
+        "Whether the image composition is clearly laid out, including spatial arrangement, viewpoint, framing, scale, and the fused entity’s relation to surrounding elements.",
+        "Whether material, color, and lighting are concretely expressed through visible textures, finishes, a usable palette, and a specific light source or lighting condition.",
+        "Whether the visual details are internally consistent and the atmosphere is conveyed through observable cues that fit together without contradiction."
+      ]
+    }
+  }
+}

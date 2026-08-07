@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public service advertisement with the theme 'Respect and Love Walk into the Future Together,' focusing on youth growth and social welfare. It should demonstrate care for the elderly, disabled, orphans, and people in need, reflect the practical application of welfare lottery public welfare funds, and convey warmth and hope. The work must be aesthetically pleasing and visually impactful.
+
+Core Idea:
+A bridge made of hands connects generations, symbolizing unity, support, and the shared journey toward a hopeful future.
+
+Visual Description:
+A long, arched bridge is constructed from interlocked hands, each hand painted in a distinct hue: warm orange for youth, soft blue for the elderly, vibrant red for orphans, and muted green for the disabled. The bridge spans a river of light, with ripples reflecting the glow of a distant sunset. At the center, a child’s hand reaches toward an elderly hand, their fingers entwined. Beneath the bridge, a mosaic of lottery ticket stubs forms a pathway, glowing faintly. The sky is painted in soft gradients of gold and pink, with a few stars twinkling above. The texture of the hands is realistic, with subtle shadows and highlights, conveying strength and connection.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists.
+
+Core Idea:
+A snowflake melting into a map of Daoli District
+
+Visual Description:
+A translucent snowflake, composed of glowing blue and silver pixels, slowly melts into a vibrant, hand-drawn map of Daoli District. The map features bright pastel hues with neon accents, contrasting against a gradient background of soft lavender and mint. The snowflake’s edges are textured with digital glitch effects, while the map is detailed with bold, modern typography and whimsical icons. A faint light source illuminates the scene from the top left, casting a soft glow on the map’s surface. The overall mood is playful and inviting, with a sense of movement and digital energy.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a axe made of refraction, and create a visual idea and image description.
+
+Core Idea:
+A heavy lumberjack's axe embedded in a tree stump is formed entirely of a clear, solid prism that violently bends and inverts the surrounding forest.
+
+Visual Description:
+An embedded lumberjack's axe rests inside a splintered, dark brown oak stump. The axe itself has no solid surface; its handle and curved blade are defined entirely by intense optical distortion. Inside the transparent silhouette of the axe head, the background of emerald green pine trees and pale blue sky is flipped upside down and magnified into warped, curved streaks. The clear, cylindrical handle bends the rough textures of the oak bark behind it into tight, swirling optical ripples. Sharp edges of the axe blade act as prismatic boundaries, splitting the ambient white daylight into tiny, razor-thin rainbows along the bevel. Surrounding the weapon, floating yellow dust motes bend abruptly as they pass behind the axe's spatial footprint, highlighting the solid void of warped light.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

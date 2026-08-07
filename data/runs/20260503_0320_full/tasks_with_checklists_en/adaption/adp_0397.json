@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0397",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Project Name: Beijing Capital Airport Advertising Co., Ltd. Creative Design Requirements Service Project. Service Period: Three-year framework agreement. The scope of tender includes a quotation list for visual identity design services and graphic design proposals. Quality requirements must meet the qualified standard, and bidders must have over 5 years of design work experience.",
+    "constraints": "1. Include on-site survey requirements"
+  },
+  "constraints": "1. Include on-site survey requirements",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept is clearly aimed at a formal design-service procurement or tender communication for a company, rather than drifting into a generic airport promotion or unrelated visual campaign.",
+        "Whether the idea covers the full requested service scope, especially both visual identity design service quotation and graphic design proposal, instead of addressing only one part or a different design category.",
+        "Whether the concept reflects the long-term, professional nature of the commission, including the three-year framework agreement and the expectation of qualified, experienced bidders rather than a one-off short-term creative piece.",
+        "Whether the idea explicitly accommodates the required on-site survey or field inspection requirement, instead of assuming the work can be completed purely from desk research or remote references."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, all brief-required elements, composition, color, lighting, and setting details, so the full scene can be visualized without major gaps.",
+        "Whether the core subject is visually specific, with clear form, pose or action, proportions, notable features, and distinguishing details rather than abstract or generic terms.",
+        "Whether the spatial arrangement is clearly described, including framing, viewpoint, relative placement, scale relationships, foreground/background structure, and how elements are positioned in the image.",
+        "Whether the description supplies renderable visual qualities, such as palette, materials, textures, and the source and quality of light, instead of relying mainly on mood words or evaluative language.",
+        "Whether the visual details are internally consistent and imageable, meaning the lighting, scale, setting, and style cues do not contradict each other and the atmosphere is supported by concrete visual cues."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:48",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

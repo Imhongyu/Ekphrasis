@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_041",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "exactitude | dawn",
+    "distance": "0.823110"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both exactitude and dawn remain identifiable contributors to the same entity, rather than one source being lost or overwhelmed by the other.",
+        "Whether the two sources are fused into one integrated structure or function, instead of merely being placed side by side or attached together.",
+        "Whether the relationship between exactitude and dawn is conceptually meaningful, not based only on a superficial shared trait like color, shape, or brightness.",
+        "Whether the result reads as a single coherent visual entity, rather than a collage or assembly of separate parts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused exactitude-dawn entity is described as a concrete, drawable object with a clear form, structure, and material qualities rather than only naming the two source ideas separately or explaining their meaning.",
+        "Whether the description specifies the entity’s visual design details, such as shape, proportions, key parts, surface texture, edges, and distinctive markings or mechanisms, so the illustrator would not need to invent the core subject.",
+        "Whether the spatial presentation is clear, including framing, viewpoint, scale, pose or orientation, and how the fused entity is positioned relative to other elements in the scene.",
+        "Whether the image’s appearance is grounded in visible cues, covering color palette, lighting, and texture or material effects instead of relying only on abstract mood words.",
+        "Whether the visual details remain internally consistent, with no conflicts in lighting, scale, material behavior, or style that would make the fused entity hard to visualize as one coherent image."
+      ]
+    }
+  }
+}

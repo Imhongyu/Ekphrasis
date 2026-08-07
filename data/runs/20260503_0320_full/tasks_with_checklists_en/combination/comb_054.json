@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_054",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "melodiousness | crevasse",
+    "distance": "0.846690"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source ideas remain identifiable in the fused entity, so it still reads as involving melodiousness and crevasse rather than losing one source.",
+        "Whether the two sources are truly merged into one object instead of being shown as separate items, attached parts, or one object simply placed on or in front of the other.",
+        "Whether the fusion is grounded in a meaningful structural or functional correspondence between melody-like qualities and fissure-like form, rather than a shallow shared trait such as shape, color, or texture.",
+        "Whether the result reads as a single coherent entity rather than a collage of mismatched parts that still feel like two things glued together."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely enough to visualize its actual shape and structure, rather than only describing melodiousness and crevasse as separate ideas.",
+        "Whether the core form is sufficiently specified, including size, proportions, contours, openings, layering, edges, and distinctive parts needed to draw the fused result without invention.",
+        "Whether the spatial presentation is clear, including viewpoint, framing, placement, orientation, and the relationship between major elements so the image can be composed unambiguously.",
+        "Whether material, color, and lighting are concretely given and mutually consistent, with surface texture, reflectivity or roughness, palette, and illumination that support a drawable image."
+      ]
+    }
+  }
+}

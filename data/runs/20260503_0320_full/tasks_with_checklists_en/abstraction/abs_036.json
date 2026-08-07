@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_036",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "ceasefire"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly shows a temporary halt in fighting or hostilities, rather than a broader idea like peace, reconciliation, or the end of war.",
+        "Whether the visual implies opposing sides or a mutual pause between them, not just a general state of calm or safety.",
+        "Whether the concept is readable from the image alone, without relying on captions, labels, spoken explanation, or text inside the design.",
+        "Whether the main symbol is specific enough to suggest ceasefire, rather than falling back on a generic peace or anti-war cliché that could stand for many different concepts.",
+        "Whether the connection to ceasefire feels immediate and direct, instead of requiring several interpretive steps to understand."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents a physical carrier of “ceasefire” as an actual scene, object, or situation, rather than only explaining the concept in abstract or symbolic terms.",
+        "Whether the main subject(s) are specific enough to draw immediately, including their form, pose, action, and any key visual features or props.",
+        "Whether the spatial composition is clearly described, including setting, viewpoint, framing, and the relative positions of foreground and background elements.",
+        "Whether the image includes enough visual rendering cues, especially color, lighting, and material or texture, to make the scene visually concrete.",
+        "Whether the described details are internally consistent and can belong to one coherent image without visual contradictions."
+      ]
+    }
+  }
+}

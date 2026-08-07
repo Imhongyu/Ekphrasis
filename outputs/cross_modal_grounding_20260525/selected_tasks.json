@@ -1,0 +1,242 @@
+[
+  {
+    "task_id": "abs_004",
+    "task_type": "abstraction",
+    "task_subtype": "emotional_psychological",
+    "brief": "Turn the abstract concept \"hatefulness\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_014",
+    "task_type": "abstraction",
+    "task_subtype": "emotional_psychological",
+    "brief": "Turn the abstract concept \"ridicule\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_015",
+    "task_type": "abstraction",
+    "task_subtype": "emotional_psychological",
+    "brief": "Turn the abstract concept \"accomplishment\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_018",
+    "task_type": "abstraction",
+    "task_subtype": "emotional_psychological",
+    "brief": "Turn the abstract concept \"empowerment\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_029",
+    "task_type": "abstraction",
+    "task_subtype": "relational_structural",
+    "brief": "Turn the abstract concept \"conglomeration\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_032",
+    "task_type": "abstraction",
+    "task_subtype": "relational_structural",
+    "brief": "Turn the abstract concept \"negotiation\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_036",
+    "task_type": "abstraction",
+    "task_subtype": "relational_structural",
+    "brief": "Turn the abstract concept \"ceasefire\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_082",
+    "task_type": "abstraction",
+    "task_subtype": "perceptual_qualia",
+    "brief": "Turn the abstract concept \"foulness\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_087",
+    "task_type": "abstraction",
+    "task_subtype": "perceptual_qualia",
+    "brief": "Turn the abstract concept \"terseness\" into a visual idea and image description."
+  },
+  {
+    "task_id": "abs_095",
+    "task_type": "abstraction",
+    "task_subtype": "perceptual_qualia",
+    "brief": "Turn the abstract concept \"crispiness\" into a visual idea and image description."
+  },
+  {
+    "task_id": "comb_004",
+    "task_type": "combination",
+    "task_subtype": "abstract_abstract_near",
+    "brief": "Fuse the concepts or objects \"inclusion\" and \"subculture\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_005",
+    "task_type": "combination",
+    "task_subtype": "abstract_abstract_near",
+    "brief": "Fuse the concepts or objects \"ambiance\" and \"seediness\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_012",
+    "task_type": "combination",
+    "task_subtype": "abstract_abstract_medium",
+    "brief": "Fuse the concepts or objects \"common law\" and \"matrimony\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_028",
+    "task_type": "combination",
+    "task_subtype": "abstract_abstract_far",
+    "brief": "Fuse the concepts or objects \"oblivion\" and \"symbolism\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_030",
+    "task_type": "combination",
+    "task_subtype": "abstract_abstract_far",
+    "brief": "Fuse the concepts or objects \"predicament\" and \"safeness\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_055",
+    "task_type": "combination",
+    "task_subtype": "abstract_concrete_far",
+    "brief": "Fuse the concepts or objects \"steeliness\" and \"ironing board\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_065",
+    "task_type": "combination",
+    "task_subtype": "concrete_concrete_near",
+    "brief": "Fuse the concepts or objects \"pothole\" and \"spire\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_070",
+    "task_type": "combination",
+    "task_subtype": "concrete_concrete_medium",
+    "brief": "Fuse the concepts or objects \"goggles\" and \"nightie\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_076",
+    "task_type": "combination",
+    "task_subtype": "concrete_concrete_medium",
+    "brief": "Fuse the concepts or objects \"north\" and \"thunderstorm\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "comb_078",
+    "task_type": "combination",
+    "task_subtype": "concrete_concrete_medium",
+    "brief": "Fuse the concepts or objects \"cement mixer\" and \"superjet\" into one unified visual idea and image description."
+  },
+  {
+    "task_id": "tfm_con_004",
+    "task_type": "transformation",
+    "task_subtype": "contextual",
+    "brief": "Complete the contextual transformation task: place hammock in the context of swimming_hole and let that context reshape it, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_con_026",
+    "task_type": "transformation",
+    "task_subtype": "contextual",
+    "brief": "Complete the contextual transformation task: place syringe in the context of extreme_cold_ice_ring and let that context reshape it, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_con_029",
+    "task_type": "transformation",
+    "task_subtype": "contextual",
+    "brief": "Complete the contextual transformation task: place scarf in the context of pressure_bomb_cathedral and let that context reshape it, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_mat_024",
+    "task_type": "transformation",
+    "task_subtype": "material",
+    "brief": "Complete the material transformation task: show a axe made of refraction, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_mat_028",
+    "task_type": "transformation",
+    "task_subtype": "material",
+    "brief": "Complete the material transformation task: show a syringe made of carbon_fiber, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_tem_010",
+    "task_type": "transformation",
+    "task_subtype": "temporal",
+    "brief": "Complete the state transformation task: show tape recorder in the state of pressure-pressed, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_tem_012",
+    "task_type": "transformation",
+    "task_subtype": "temporal",
+    "brief": "Complete the state transformation task: show nightstand in the state of chipped-and-cracked, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_tem_016",
+    "task_type": "transformation",
+    "task_subtype": "temporal",
+    "brief": "Complete the state transformation task: show pelican in the state of erosion-worn, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_tem_024",
+    "task_type": "transformation",
+    "task_subtype": "temporal",
+    "brief": "Complete the state transformation task: show eye in the state of crumbled-fragmented, and create a visual idea and image description."
+  },
+  {
+    "task_id": "tfm_tem_030",
+    "task_type": "transformation",
+    "task_subtype": "temporal",
+    "brief": "Complete the state transformation task: show trombone in the state of weathered, and create a visual idea and image description."
+  },
+  {
+    "task_id": "adp_0006",
+    "task_type": "adaption",
+    "task_subtype": "Commercial Communication",
+    "brief": "Create a visual idea and image description based on the following design request: Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity."
+  },
+  {
+    "task_id": "adp_0186",
+    "task_type": "adaption",
+    "task_subtype": "Commercial Communication",
+    "brief": "Create a visual idea and image description based on the following design request: Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport, including the design of the commercial orientation map and visual presentation of the signage system, with an annual budget of 120,000 RMB. The service period is from contract signing to project completion. Joint bids are not accepted, and a commitment letter regarding no copyright disputes must be provided."
+  },
+  {
+    "task_id": "adp_0237",
+    "task_type": "adaption",
+    "task_subtype": "Commercial Communication",
+    "brief": "Create a visual idea and image description based on the following design request: Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists."
+  },
+  {
+    "task_id": "adp_0248",
+    "task_type": "adaption",
+    "task_subtype": "Educational Communication",
+    "brief": "Create a visual idea and image description based on the following design request: Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign, aiming to inspire young people aged 15-25 to actively participate in anti-racial discrimination actions, emphasizing the importance of individuals actively opposing stereotypes in daily life. The plan needs to have cross-regional applicability."
+  },
+  {
+    "task_id": "adp_0293",
+    "task_type": "adaption",
+    "task_subtype": "Educational Communication",
+    "brief": "Create a visual idea and image description based on the following design request: Create cover, illustration, and interior visual designs for a children's book series, using images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value. Consider child psychology and visual development stages; the illustration style needs consistency and recognizability, emphasizing the integration of storytelling and educational significance."
+  },
+  {
+    "task_id": "adp_0384",
+    "task_type": "adaption",
+    "task_subtype": "Public Interest Campaign",
+    "brief": "Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty."
+  },
+  {
+    "task_id": "adp_0419",
+    "task_type": "adaption",
+    "task_subtype": "Public Interest Campaign",
+    "brief": "Create a visual idea and image description based on the following design request: Create a public service advertisement with the theme 'Respect and Love Walk into the Future Together,' focusing on youth growth and social welfare. It should demonstrate care for the elderly, disabled, orphans, and people in need, reflect the practical application of welfare lottery public welfare funds, and convey warmth and hope. The work must be aesthetically pleasing and visually impactful."
+  },
+  {
+    "task_id": "adp_0550",
+    "task_type": "adaption",
+    "task_subtype": "Public Interest Campaign",
+    "brief": "Create a visual idea and image description based on the following design request: Create a set of highly visually impactful AIGC posters for an international environmental organization, using AI technology to achieve high-precision image fusion, transforming consumer products into images of threatened animals to form a strong metaphor, with the theme of the \"hidden cost\" of industrial production on animal habitats, to enhance communication efficiency."
+  },
+  {
+    "task_id": "adp_0879",
+    "task_type": "adaption",
+    "task_subtype": "Exhibition & Public Art",
+    "brief": "Create a visual idea and image description based on the following design request: Create a visual archive system for science-themed exhibitions, designing a grid structure inspired by scientific cataloging archives and field research, and develop a systematic classification and annotation visual language. Emphasize the integration of science and art."
+  },
+  {
+    "task_id": "adp_0943",
+    "task_type": "adaption",
+    "task_subtype": "Exhibition & Public Art",
+    "brief": "Create a visual idea and image description based on the following design request: Design and build the 2026 West Plaza Slow Flash Block for Taiyuan Mixc. The core task is to plan and execute the overall West Plaza Slow Flash Block with the theme 'WEST PARK 7.0'. The scope of services includes theme creative planning, KV design, theme atmosphere area creation, material production, transportation, on-site installation, and recycling. Qualification requirements: at least 2 signed or completed art installation projects in the past 2 years."
+  }
+]

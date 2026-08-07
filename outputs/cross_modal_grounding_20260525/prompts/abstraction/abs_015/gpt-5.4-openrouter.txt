@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "accomplishment" into a visual idea and image description.
+
+Core Idea:
+A staircase built from sharpened pencils rises from a crowded desk to a tiny flag planted in the last blank page of a thick notebook.
+
+Visual Description:
+A worn wooden desk fills the frame, scattered with crumpled white paper balls, graphite smudges, and a few broken pencil tips. From the lower left corner, a narrow staircase made of stacked yellow pencils climbs diagonally upward, each step formed by two parallel pencils with a small wooden plank bridging them. The pencils show bitten paint, dulled erasers, and sharpened graphite points. At the top right, a thick cream-colored notebook stands open on its final page, the page clean except for a small square hole where the staircase meets it. A tiny red fabric flag on a thin metal pin stands upright near the notebook’s upper edge. Soft daylight from the left catches the notebook paper, the glossy lacquer on the pencils, and the dusty texture of the desk.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

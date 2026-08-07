@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_032",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "negotiation"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea centers on a back-and-forth exchange between at least two parties with differing interests, rather than a one-sided act like persuasion, command, or simple agreement.",
+        "Whether it captures the process of negotiation—offer, counteroffer, concession, and adjustment—rather than only an end state like compromise, peace, or a handshake.",
+        "Whether the viewer can infer negotiation from the visual content alone, without relying on text, labels, speech bubbles, or captioned explanation.",
+        "Whether the visual carrier is specific enough to negotiation instead of collapsing into a broader category such as generic communication, teamwork, conflict, or transaction."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely shows a visible negotiation scene or situation, including who is present, the physical setting, and what the viewer would actually see, rather than only explaining the abstract meaning of negotiation.",
+        "Whether the main participants are visually specified enough to draw, including their number, roles, posture, gestures, facial expressions, and any key objects they handle.",
+        "Whether the composition is clearly laid out, with an understandable spatial arrangement, viewpoint, framing, and relative positions of people and objects.",
+        "Whether the image is grounded in concrete visual details of environment and appearance, such as setting, color palette, lighting, materials, and texture, rather than relying on abstract mood words alone.",
+        "Whether the visual description is internally consistent and not obscured by decorative language, so that the stated details fit together without contradiction and still leave a clear mental image."
+      ]
+    }
+  }
+}

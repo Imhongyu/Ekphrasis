@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_011",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "weathered",
+    "Sample2": "whipped cream"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as whipped cream as the source object, rather than drifting into an unrelated aged material, dessert, or abstract substance.",
+        "Whether the weathered condition is built into the cream’s structure or constitution, such as dried, collapsed, crusted, clumped, or otherwise time-altered, rather than appearing only as surface stains, specks, or color change.",
+        "Whether the transformation specifically conveys weathered instead of a different temporal state such as frozen, fossilized, decayed, or simply generic old.",
+        "Whether the image presents a single weathered state of whipped cream rather than a before-and-after sequence, aging story, or other narrative about time passing."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the weathered whipped cream itself is shown with concrete visible signs of aging, such as collapsed peaks, deflation, crusting, yellowing, separation, or a dried or melted surface, rather than only being labeled as weathered.",
+        "Whether the subject’s form and arrangement are clearly specified, including its shape, size, placement, and viewpoint or framing, so it is clear exactly what part of the cream is being depicted and how it sits in the scene.",
+        "Whether the description gives enough color, material, and texture detail to render the surface convincingly, including airy versus dense, glossy versus matte, sticky versus crusty, and any palette shifts caused by weathering.",
+        "Whether the image is grounded in concrete visual cues instead of abstract mood words, so the worn, aged condition is communicated through observable features rather than non-visual language."
+      ]
+    }
+  }
+}

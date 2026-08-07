@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\textbf{Dimension} & \textbf{Comparisons} & \textbf{JSON repair (\%)} & \textbf{Tie rate (\%)} & \textbf{A-win minus B-win (pp)} & \textbf{Winner longer} & \textbf{Swap decisive consistency} \\
+\midrule
+U & 20,000 & 0.4 & 13.3 & 16.8 & 0.591 & 0.820 \\
+E & 20,000 & 1.0 & 9.9 & 21.8 & 0.668 & 0.801 \\
+N & 20,000 & 1.4 & 10.3 & 7.3 & 0.564 & 0.888 \\
+\bottomrule
+\end{tabular}
+\caption{Primary pairwise reliability diagnostics by dimension.}
+\label{tab:data-reliability-diagnostics}
+\end{table}

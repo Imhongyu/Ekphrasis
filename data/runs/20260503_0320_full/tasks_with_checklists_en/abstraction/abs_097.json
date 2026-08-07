@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_097",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "fuzz"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea directly conveys fuzz itself, such as a fine fuzzy texture, soft filaments, or visible grain, rather than drifting toward fluffiness, softness, blur, or haze.",
+        "Whether the concept is readable from the image alone, without relying on text labels, captions, or verbal explanation to tell the viewer it means fuzz.",
+        "Whether the idea preserves the specific character of fuzz instead of collapsing into a broad, generic symbol for vagueness, messiness, or softness.",
+        "Whether the connection to fuzz is immediate and direct, rather than requiring a multi-step interpretation or an explanation of why the chosen object, scene, or action represents fuzz."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea shows fuzz through a clearly concrete physical carrier or scene, such as a specific object, surface, creature, or situation that can be directly illustrated rather than only explained.",
+        "Whether the central visual subject is sufficiently specified to draw, including its form, scale, placement, and key fuzzy details, so the illustrator does not have to invent the main appearance.",
+        "Whether the composition is visually legible, with framing, viewpoint, and spatial relationships among the fuzzy element and any surrounding objects or setting described clearly enough to stage the image.",
+        "Whether the description includes renderable visual cues for color, lighting, texture, and material, and builds atmosphere through those cues rather than only naming a mood or using decorative language."
+      ]
+    }
+  }
+}

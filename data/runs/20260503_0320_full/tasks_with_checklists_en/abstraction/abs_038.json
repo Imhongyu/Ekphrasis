@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_038",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "layer"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows one thing arranged in distinct strata or levels that can be read as “layer,” rather than drifting into a neighboring idea like stacking, piling, covering, or hierarchy.",
+        "Whether the visual meaning of “layer” is understandable without any text, labels, captions, or symbols inside the image.",
+        "Whether the concept is expressed through a specific layered relationship rather than a generic or overused stand-in that could represent many other ideas.",
+        "Whether the connection to “layer” is direct and immediate, or instead requires several interpretive steps or metaphorical explanation to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea presents a concrete physical carrier for \"layer\" rather than only explaining the metaphor of layering.",
+        "Whether the core subject is visually specified enough to draw, including its form, shape, parts, arrangement, pose, or structure.",
+        "Whether the spatial composition is clear, including foreground/background order, relative placement, viewpoint, framing, and how the layers are arranged in space.",
+        "Whether the rendering cues are concrete rather than generic, including color palette, lighting, material or texture, and surface qualities.",
+        "Whether the description is internally consistent as an image, with no conflicting visual claims about scale, lighting, style, or arrangement."
+      ]
+    }
+  }
+}

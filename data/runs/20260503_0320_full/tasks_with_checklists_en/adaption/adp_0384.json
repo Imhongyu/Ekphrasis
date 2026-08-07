@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0384",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.",
+    "constraints": "1. Leverage the power of connection to create pathways out of poverty for impoverished communities\n2. Use visual communication to demonstrate how social connections help break the cycle of poverty"
+  },
+  "constraints": "1. Leverage the power of connection to create pathways out of poverty for impoverished communities\n2. Use visual communication to demonstrate how social connections help break the cycle of poverty",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly centers on poverty alleviation through connection, rather than merely depicting poverty, charity, or general social care.",
+        "Whether the visual logic itself makes clear how social connection creates an exit path from poverty and breaks the poverty cycle, without relying on captions or explanatory text.",
+        "Whether the concept includes both required elements—the connection mechanism and the anti-poverty pathway—so that neither is missing, weakened, or only implied.",
+        "Whether the idea uses connection in the intended sense of linking people, resources, and opportunities, rather than only showing roads, Internet, or abstract network motifs that do not clearly support the brief's message."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject is described concretely enough to picture its form, pose, proportions, and key visible features, rather than only naming an abstract concept.",
+        "Whether the overall composition is specified clearly enough to see the image layout, including framing, viewpoint, relative placement of elements, and what dominates the scene.",
+        "Whether the task-critical element that most needs concrete presentation is rendered in visual terms, with the required parts, arrangement, and appearance made explicit.",
+        "Whether color, lighting, and material or texture cues are included in a way that helps someone render the image, rather than relying on mood words alone.",
+        "Whether the described visual details work together coherently, without contradictions in scale, style, lighting, or spatial relationships."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:46",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

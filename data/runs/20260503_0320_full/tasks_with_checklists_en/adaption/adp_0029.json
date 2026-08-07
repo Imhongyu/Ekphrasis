@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0029",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "The advertising theme is 'Enjoy to the Fullest, China Jianlibao'. The creative standards include product creative posters and festive creative posters, which need to highlight the youthful expression of Jianlibao's 40-year brand story and the modern expression of traditional Chinese culture. The forms of work include live shooting, hand-drawing, comics, etc., and must align with the aesthetics of young people. The communication platforms are social media such as Xiaohongshu, Weibo, and WeChat, targeting young consumers aged 16-35 who enjoy food and sports.",
+    "constraints": "1. Eligibility is limited to current college students nationwide. Works must be original and free of plagiarism.\n2. The Jianlibao logo and product packaging must be included."
+  },
+  "constraints": "1. Eligibility is limited to current college students nationwide. Works must be original and free of plagiarism.\n2. The Jianlibao logo and product packaging must be included.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the brief's core communication goal by clearly promoting 'Enjoy to the Fullest, China Jianlibao' as a commercial brand message rather than drifting into a generic festive, cultural, or lifestyle poster unrelated to the product.",
+        "Whether the idea genuinely integrates Jianlibao's 40-year brand story with the modern expression of traditional Chinese culture in a way that feels contemporary and relevant, not just by adding Chinese-style symbols or festival elements.",
+        "Whether the concept is aligned with the target audience and publishing context, namely 16–35-year-old young consumers who like food and sports and social-media-native platforms like Xiaohongshu, Weibo, and WeChat.",
+        "Whether the required brand elements are visibly and meaningfully included, specifically the Jianlibao logo and product packaging appear in the concept itself rather than only in the explanation or as an afterthought."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, its form or pose, and the key scene elements, so an illustrator could start drawing without inventing major details.",
+        "Whether the composition is clearly specified, including framing, viewpoint, spatial arrangement, and the relative placement of important elements, so the layout is easy to visualize.",
+        "Whether the visual look is made concrete through color, lighting, and material or texture details rather than left at the level of vague mood words like \"beautiful,\" \"dramatic,\" or \"eerie.\"",
+        "Whether the description relies on imageable visual specifics instead of abstract explanation or decorative prose, and whether the stated visual details are mutually consistent rather than contradictory."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:01",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

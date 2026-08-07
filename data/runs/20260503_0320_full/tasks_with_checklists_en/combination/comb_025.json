@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_025",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "resoluteness | telling",
+    "distance": "0.792667"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain identifiable in the final entity, so that neither resoluteness nor telling is reduced to an unrecognizable hint.",
+        "Whether the two sources are genuinely fused into one unit rather than merely placed next to each other, stacked, or attached as separate parts.",
+        "Whether both sources contribute to the entity’s structure, function, or form, instead of one source serving only as a label, ornament, or surface detail on the other.",
+        "Whether the connection between the sources is conceptually meaningful rather than based only on a shallow shared trait like shape, color, or size."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is presented as one concrete visual object or being, with the two source elements’ merger made explicit rather than described only as separate parts.",
+        "Whether the fused subject’s shape, proportions, pose or orientation, and distinctive structural features are specific enough that an illustrator would not need to invent the core design.",
+        "Whether the spatial composition is clear, including framing, viewpoint, scale, and the relative placement of the fused entity and surrounding elements.",
+        "Whether concrete color, lighting, and material or texture details are included so the image is drawable rather than depending on vague mood words alone.",
+        "Whether the visual details are internally consistent, with no contradictions in form, scale, lighting, or style, and any atmosphere is supported by visible cues rather than merely asserted."
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+mode,model,n,raw_tok_avg,core_tok_avg,visual_tok_avg,raw_w_avg,core_w_avg,visual_w_avg,extra_w_avg,bad_samples,bad_rate,empty_core,empty_visual,core_lt8w,core_gt50w,visual_lt70w,visual_gt180w,meta_core,meta_visual,brief_meta_core,extra_gt80w,contains_chinese
+official_sample_000,grok-4.3-openrouter,400,234.075,36.395,186.555,150.3225,23.0075,121.32,5.995,6,0.015,0,0,0,0,0,0,0,1,0,0,5
+official_sample_000,deepseek-v4-pro-openrouter,400,252.16,39.695,201.325,160.355,24.4475,129.9125,5.995,11,0.0275,0,0,1,0,1,3,0,2,0,0,6
+official_sample_000,qwen3.6-max-preview-openrouter,400,289.8525,48.955,230.03,172.08,27.425,138.655,6,3,0.0075,0,0,0,0,0,0,1,1,0,0,1
+official_sample_000,glm-5.1-openrouter,400,232.0425,34.3725,187.1425,139.645,19.805,113.84,6,5,0.0125,0,0,0,0,0,0,1,2,1,0,1
+official_sample_000,kimi-k2.6-openrouter,400,232.7575,40.76,180.98,139.5,24.6825,108.8175,6,11,0.0275,0,0,0,0,1,0,0,4,0,0,6
+official_sample_000,llama-4-maverick-openrouter,400,402.5575,248.46,144.2775,258.4625,159.92,94.4925,4.05,265,0.6625,0,0,0,214,22,4,264,8,31,0,1
+official_sample_000,minimax-m2.7-openrouter,400,239.255,46.505,182.1975,148.6225,27.59,115.4975,5.535,14,0.035,0,0,0,0,2,2,2,3,0,0,8
+official_sample_000,qwen3-8b-openrouter,400,199.375,41.0275,146.45,126.64,23.7025,96.9375,6,10,0.025,0,0,0,0,0,0,4,3,0,0,3
+official_sample_000,phi-4-openrouter,400,301.5925,43.955,245.7925,182.6575,25.1075,151.55,6,63,0.1575,0,0,0,0,0,53,7,10,0,0,1
+official_sample_000,llama-3.1-8b-instruct-openrouter,400,200.7175,37.235,152.51,130.405,22.9625,101.45,5.9925,22,0.055,0,0,0,0,6,0,14,2,1,0,0
+official_sample_000,deepseek-r1-openrouter,400,281.85,44.3175,225.1375,164.355,24.84,133.52,5.995,7,0.0175,0,0,0,0,0,2,0,1,1,0,4

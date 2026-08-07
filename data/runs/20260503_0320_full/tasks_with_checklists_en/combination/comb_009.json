@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_009",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "paradigm | technicality",
+    "distance": "0.759552"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result reads as one unified visual entity rather than two separate objects placed together or merely attached.",
+        "Whether both source concepts, paradigm and technicality, remain recognizable in the fused result instead of one disappearing.",
+        "Whether neither source is reduced to surface decoration, color, or labeling on the other, but each contributes to the entity’s structure, function, or form.",
+        "Whether the fusion is based on meaningful conceptual or structural integration rather than a shallow shared trait or loose thematic association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description clearly presents the fused entity as one integrated visual object, with its combined form, structure, and material qualities explicitly shown rather than only describing the two source things separately.",
+        "Whether the fused entity’s shape, proportions, key parts, and distinctive surface details are concrete enough that an illustrator could sketch it without making major design decisions.",
+        "Whether the spatial composition is specified, such as framing, viewpoint, scale, and the fused entity’s placement relative to any surrounding elements, so the image can be visually organized.",
+        "Whether color, lighting, and texture or material cues are stated concretely enough to render the image, instead of relying on abstract evaluative words or mood labels.",
+        "Whether the described visual details are internally consistent, with no clashes in scale, lighting, material behavior, or style that would make the fused image hard to visualize."
+      ]
+    }
+  }
+}

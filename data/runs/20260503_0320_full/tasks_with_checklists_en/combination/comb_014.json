@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_014",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "analyzability | desegregation",
+    "distance": "0.759807"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain identifiable in the fused entity rather than one being lost or reduced to a vague hint.",
+        "Whether the two sources are genuinely merged into one object or mechanism instead of merely being placed side by side, stacked, or attached.",
+        "Whether each source concept contributes to the entity’s actual structure or function rather than serving only as surface decoration or labeling.",
+        "Whether the connection between the two sources is conceptually meaningful rather than based only on a superficial shared look such as similar shapes, lines, or segmentation.",
+        "Whether the result reads as a single coherent visual entity rather than an assembly of separate parts that still feel visibly glued together."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity is presented as one concrete visual object, with the merger itself visible, rather than only naming the two source objects or describing fusion abstractly.",
+        "Whether the fused object’s silhouette, proportions, and structural details are specific enough that an illustrator would not need to invent the main shape.",
+        "Whether the spatial composition is clear, including viewpoint, framing, placement, and how the fused object sits relative to any surrounding elements.",
+        "Whether color, lighting, and material or texture are expressed with concrete visual cues instead of being left to mood words or general impressions.",
+        "Whether the description is internally consistent, with no clashes in scale, style, lighting, or material that would prevent a single coherent image."
+      ]
+    }
+  }
+}

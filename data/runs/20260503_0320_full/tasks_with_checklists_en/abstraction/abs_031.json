@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_031",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "crosscurrent"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image presents two distinct flows, forces, or paths crossing or pushing against one another, so the core idea of a crosscurrent is visually present.",
+        "Whether it preserves the sense of ongoing movement or flow, rather than collapsing the idea into a static X, simple intersection, or other generic crossing symbol.",
+        "Whether it stays specific to crosscurrent instead of drifting into a neighboring concept like conflict, turbulence, collision, or chaos.",
+        "Whether the viewer can understand the intended meaning from the visual alone, without text, labels, arrows, or a verbal explanation to connect it to the concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea actually shows a concrete physical carrier for “crosscurrent” — a specific scene, object, or situation that can be pictured directly, rather than only explaining the metaphor or concept in words.",
+        "Whether the main subjects are visually specified enough to draw — including their form, posture or shape, scale, and any key actions or interactions — so the illustrator does not need to invent the core appearance.",
+        "Whether the spatial composition is made clear — such as what is in the foreground and background, how elements are arranged, the viewpoint, and the direction or intersection of movement or forces.",
+        "Whether the description supplies renderable visual details like color, light, and material or texture instead of relying mainly on abstract mood words or decorative phrasing.",
+        "Whether the visual details are internally consistent — for example, the lighting, environment, scale, and motion cues do not contradict one another."
+      ]
+    }
+  }
+}

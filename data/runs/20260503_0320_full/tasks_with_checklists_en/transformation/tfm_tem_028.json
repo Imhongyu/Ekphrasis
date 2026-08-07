@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_028",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "erosion-worn",
+    "Sample2": "stew"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still clearly reads as stew, rather than becoming so abstract or transformed that the source object is no longer recognizable.",
+        "Whether erosion has actually reshaped the stew’s substance or structure, such as by wearing away portions, hollowing it out, fragmenting it, or carving it into a different form, instead of only adding surface aging, stains, or texture.",
+        "Whether the temporal state is specifically erosion-worn, not just a vague sense of age, decay, rot, rust, or freezing.",
+        "Whether the image presents a single erosion-worn state of stew, rather than a before-and-after sequence, backstory, or other narrative about the stew changing over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the stew is described in concrete visual terms—its shape, container, surface, and erosion-worn damage such as thinning, pitting, crusting, cracking, or worn-down edges—rather than only as \"old,\" \"ruined,\" or \"decayed.\"",
+        "Whether the description gives enough spatial and compositional detail for an illustrator to place the subject in the frame, including viewpoint, framing, and the stew’s relation to nearby objects or surfaces.",
+        "Whether the visual language specifies color, light, and material or texture cues that would guide rendering, such as muted tones, dry matte residue, greasy sheen, harsh side light, or dust-scraped surfaces.",
+        "Whether the erosion-worn state is shown through consistent visual evidence without contradictions, avoiding incompatible details like fresh and weathered, glossy and dust-covered, or intact and heavily eroded at the same time.",
+        "Whether any mood or atmosphere is built through observable details rather than merely named, so the feeling comes from visible cues like worn cookware, cracked surfaces, dim lighting, or abandoned surroundings instead of abstract labels like \"sad\" or \"eerie.\""
+      ]
+    }
+  }
+}

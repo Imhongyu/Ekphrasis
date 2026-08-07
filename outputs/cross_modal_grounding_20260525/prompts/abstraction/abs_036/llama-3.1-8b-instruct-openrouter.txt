@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ceasefire" into a visual idea and image description.
+
+Core Idea:
+A fragile, unbroken thread, symbolizing the tenuous hold on peace, is wrapped around a rifle's trigger, restraining its deadly potential.
+
+Visual Description:
+In a dimly lit, worn wooden background, a single, antique rifle lies on a dusty, old military trunk. The rifle's metal is weathered, with a patina of rust and age. A thin, silken thread, almost translucent, is carefully wrapped around the trigger, securing it in place. The thread's delicate texture is visible, with a subtle sheen. In the foreground, a small, leather-bound book lies open, its pages yellowed and dog-eared, as if recently read. The title "Treaty of Peace" is embossed in gold lettering on the cover. The overall mood is one of quiet tension and fragile hope.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

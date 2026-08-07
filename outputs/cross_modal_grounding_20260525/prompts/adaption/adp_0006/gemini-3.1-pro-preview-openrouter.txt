@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity.
+
+Core Idea:
+A diverse group of men collaboratively weaves a massive, intricate tapestry using a contrasting combination of heavy steel cables and delicate, blooming botanical vines.
+
+Visual Description:
+In the center, four men of varying ages and body types gather around a massive tapestry suspended from a rusted iron beam. An elderly man with a silver beard pulls a thick, braided steel cable through the warp. Beside him, a young man in a wheelchair with vitiligo weaves a vibrant green ivy vine dotted with white jasmine flowers. A muscular, dark-skinned man holds a translucent fiberglass thread, while a slender man with a metallic prosthetic arm guides a soft, azure silk ribbon. The central tapestry forms a patchwork of rough steel mesh and lush, living moss. Warm, golden sunlight filters through a frosted glass skylight, casting sharp geometric shadows across the men’s hands and illuminating a sleek, matte-black Kahf bottle resting on a weathered wooden stool.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

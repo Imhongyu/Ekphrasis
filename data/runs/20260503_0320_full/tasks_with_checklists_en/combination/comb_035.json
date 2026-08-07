@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_035",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "quantification | production line",
+    "distance": "0.794913"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as one fused object in which quantification and production line are structurally interdependent, rather than as two separate things merely joined together.",
+        "Whether both source concepts remain recognizable in the merged form, so neither quantification nor production line disappears into the other.",
+        "Whether quantification is built into the object’s core structure or function, such as counting, measuring, tracking, or regulating production, rather than appearing only as surface-level numbers, labels, charts, or other add-ons.",
+        "Whether the connection between quantification and production line is conceptually meaningful, rather than based on a shallow shared trait like repetition, linearity, or technical-looking details."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely shown, with its merged form, structure, proportions, and material qualities described rather than only listing the two source objects separately or describing fusion abstractly.",
+        "Whether the core subject and scene are visually specific enough to draw, with enough information about shape, arrangement, viewpoint, and spatial relationships for an illustrator to place the main elements confidently.",
+        "Whether color, lighting, and surface or texture details are specified concretely, such as palette, highlights, reflections, wear, or material finish rather than vague visual language.",
+        "Whether the description is internally consistent as a picture, with no conflicts in scale, lighting, material behavior, or spatial layout."
+      ]
+    }
+  }
+}

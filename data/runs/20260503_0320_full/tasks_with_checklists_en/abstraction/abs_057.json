@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_057",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "germination"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows the specific start of plant life from a seed, such as cracking or sprouting, rather than just a generic plant, flower, or growth scene.",
+        "Whether the image captures emergence from dormancy or enclosure, such as breaking through a shell or soil, rather than a static end state.",
+        "Whether the concept is understandable from the visuals alone, without needing text, labels, arrows, or explanation to make the germination link clear.",
+        "Whether the chosen visual carrier is directly about germination rather than a broader or related idea like renewal, planting, fertility, harvest, or life in general."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the germination idea is embodied in a concrete, imageable carrier, showing an actual scene, object, or situation rather than only a metaphor or explanation.",
+        "Whether the main subject is specific enough to draw without guessing, with its form, germination stage, and key visible features clearly described.",
+        "Whether the composition is visually defined, including what is placed where, the viewpoint or framing, and the spatial relationships between elements.",
+        "Whether color, lighting, and material or texture are concretely specified, providing renderable visual cues instead of generic wording.",
+        "Whether the description is internally consistent as an image, with no conflicting visual states, impossible lighting, or incompatible scene details."
+      ]
+    }
+  }
+}

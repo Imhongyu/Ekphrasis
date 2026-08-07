@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_088",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "cigar | whey",
+    "distance": "0.800861"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain recognizable in the fused entity, so that neither the cigar nor the whey disappears into the other.",
+        "Whether the result reads as one unified object rather than two separate objects merely placed next to each other, stacked, or glued together.",
+        "Whether each source object contributes an essential structural or functional role in the hybrid, instead of one serving only as surface decoration, pattern, or color.",
+        "Whether the fusion is based on a meaningful structural or functional correspondence between cigar and whey, rather than a shallow shared trait like shape, color, or texture."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused cigar-whey entity is shown as a single concrete object, with its merged form, structure, and physical combination clearly described rather than the two source objects only being mentioned separately.",
+        "Whether the subject’s exact shape and key visible features are specified, including silhouette, proportions, ends or surfaces, openings, drips, ridges, or other defining parts that let a viewer draw the object without guessing.",
+        "Whether the composition is visually grounded, including placement, framing, viewpoint, and the spatial relationship between the fused object and any surrounding elements.",
+        "Whether the description gives concrete color, light, and material or texture cues, such as smoky brown, creamy white, glossy, porous, sticky, soft, or translucent details that make the image renderable.",
+        "Whether the text avoids vague, purely evaluative, or decorative wording and remains internally consistent, so the image is built from visible cues rather than abstract mood words or contradictory visual statements."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a axe made of refraction, and create a visual idea and image description.
+
+Core Idea:
+A axe blade transformed into a prism, refracting light and splitting into multiple colors, symbolizing the material transformation from solid to fluid.
+
+Visual Description:
+In a dimly lit, monochromatic background, a sleek, black axe handle is suspended in mid-air, perpendicular to the ground. The axe blade has transformed into a delicate, crystal-like prism, its edges razor-sharp and faceted. The prism is positioned at a 45-degree angle, allowing light to pass through and refract into a vibrant, iridescent spectrum of colors that radiate outward from the blade. The colors range from deep blues and purples at the top to bright oranges and yellows at the bottom, creating a sense of movement and energy. The prism's surface is smooth and glossy, reflecting the surrounding darkness and adding to the sense of depth and dimensionality.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

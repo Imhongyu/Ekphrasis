@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_030",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "pressure_bomb_cathedral",
+    "Sample2": "minivan"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the minivan remains recognizably a minivan after the transformation, rather than losing its source identity.",
+        "Whether the pressure_bomb_cathedral context actually rewrites the minivan’s form, function, or behavior, instead of leaving it as an ordinary minivan placed in a themed setting.",
+        "Whether the concept reflects the context’s governing logic of pressure, explosive force, and cathedral-like scale or ritual structure, rather than relying on superficial symbols.",
+        "Whether the minivan stays the subject of the transformation, instead of being replaced by a native context object such as a bomb, altar, or church element."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the minivan is described with concrete, drawable visual changes caused by the “pressure_bomb_cathedral” context, including what parts are reshaped, compressed, armored, fused, cracked, or otherwise altered, and how the cathedral-like pressure-bomb environment visibly affects it.",
+        "Whether the spatial composition is specified clearly enough to see the scene, including where the minivan sits, how it is framed, what surrounds it, and the relative placement and scale of the cathedral, pressure-bomb elements, and any foreground or background objects.",
+        "Whether the description gives enough visual detail about surface qualities and rendering cues, such as color palette, lighting direction and intensity, material and texture, and any distinctive marks, debris, smoke, dust, glass, metal, stone, or other tangible surfaces.",
+        "Whether the image is internally consistent and directly imageable without leaving major visual decisions to the reader, meaning the described form, scale, style, and lighting do not conflict and the scene can be sketched without inventing crucial missing details."
+      ]
+    }
+  }
+}

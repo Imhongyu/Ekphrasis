@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_016",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "frigidity | indestructibility",
+    "distance": "0.759361"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether frigidity remains a recognizable part of the entity’s structure or function, rather than being reduced to mere blue coloring, frost decoration, or an icy mood.",
+        "Whether indestructibility remains a recognizable part of the entity’s structure or function, rather than being reduced to armor-like styling or a vague sense of toughness.",
+        "Whether the two source concepts are truly fused into one integrated entity, rather than simply placed together, layered on top of each other, or attached as separate parts.",
+        "Whether both concepts are combined through a meaningful structural or functional relationship, rather than being matched only by a shallow shared trait or arbitrary pairing."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused frigidity–indestructibility entity is described as a single, concrete, drawable form with clear structure, proportions, and surface/material qualities, rather than only naming the two source concepts or describing them separately.",
+        "Whether the description provides enough visual composition information to place the entity in space, including framing, viewpoint, pose or orientation, scale, and how it sits relative to any surrounding elements.",
+        "Whether the image is specified through concrete visual cues for color, light, and texture, such as palette, reflections, frost, metal, stone, sheen, cracks, or other surface details, so the rendering does not depend on guesswork.",
+        "Whether the visual details are internally consistent and can coexist in one image without conflict, with no incompatible lighting, material behavior, scale, or style cues that would make the fused entity hard to picture."
+      ]
+    }
+  }
+}

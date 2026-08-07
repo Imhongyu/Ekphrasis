@@ -1,0 +1,12 @@
+{
+  "run_id": "final_primary_activebt_400",
+  "started_at": "2026-05-24T22:23:46.182357+00:00",
+  "last_update_at": "2026-05-24T22:25:48.412424+00:00",
+  "current_stage": "primary_active_bt",
+  "current_dimension": "analysis",
+  "overall_done": 60000,
+  "overall_total": 60000,
+  "overall_percent": 100.0,
+  "active_workers_target": 500,
+  "output_subdir": "pairwise_primary_activebt50"
+}

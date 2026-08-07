@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0464",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Create purpose-driven public interest creative works for the ACT Programme (Creativity for Good Initiative).",
+    "constraints": "1. Create purpose-driven public interest creative works for the ACT Programme (Creativity for Good Initiative)\n2. Keep information clear and style consistent"
+  },
+  "constraints": "1. Create purpose-driven public interest creative works for the ACT Programme (Creativity for Good Initiative)\n2. Keep information clear and style consistent",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the creative clearly centers on ACT Programme (Creativity for Good Initiative) as a purpose-driven public interest campaign, rather than a broad “public welfare” or “doing good” theme.",
+        "Whether the visual concept itself can directly communicate the intended public interest message or action direction, without relying on copy or voiceover to make it understandable.",
+        "Whether the creative accurately preserves ACT Programme as the source and main subject, without drifting into another brand campaign, a general charity appeal, or a related social issue.",
+        "Whether the overall message structure remains clear and unified, so the audience can grasp the key point at a glance and the elements work together with a consistent style."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the main intended image concretely enough to visualize directly, with the core subject or scene specified in visible forms rather than only abstractly.",
+        "Whether the description gives enough visual coverage of the whole image, including the subject’s appearance, pose or arrangement, spatial composition or framing, and the relative placement of major elements.",
+        "Whether color, lighting, and material or texture are specified with concrete visual detail rather than being left vague or replaced by mood words alone.",
+        "Whether the described visual details are internally consistent and drawable as one image, with no conflicts in lighting, scale, perspective, style, or other visible features."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:54",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

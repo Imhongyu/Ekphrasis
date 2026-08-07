@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0788",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Participate in the 2026 Cannes Young Lions China National Competition, with the core proposition 'In the name of creativity, respond to the call of the times,' requiring submission of a print advertising plan.",
+    "constraints": "1. Emphasize the integration of creative insight with social issues, with the evaluation mechanism including public voting and expert scoring."
+  },
+  "constraints": "1. Emphasize the integration of creative insight with social issues, with the evaluation mechanism including public voting and expert scoring.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the core proposition 'In the name of creativity, respond to the call of the times,' rather than only discussing creativity, youth, or a broad social theme in general.",
+        "Whether the visual concept genuinely connects a specific social issue with a creative insight, instead of merely placing a social topic next to a slogan or using 'the call of the times' as decoration.",
+        "Whether the idea can stand alone as a print ad concept without relying on explanatory copy, so the relationship between creativity and the social issue is visible in the concept itself.",
+        "Whether the concept fits a competition judged by both public voting and expert scoring, meaning it is accessible to a wider audience while still supporting a strong strategic or insight-led reading."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the core visual subject concretely enough to picture it, including its form, key parts, pose or action, and distinctive features rather than leaving the main object or figure generic.",
+        "Whether the entire intended image is specified as a scene rather than just a concept, covering the subject’s placement in the frame, spatial relationships, viewpoint or framing, and what else is visibly present.",
+        "Whether the description includes concrete visual details for color, lighting, and material or texture so the image can be rendered without the illustrator having to invent the palette, illumination, or surface qualities.",
+        "Whether the described visual details are internally consistent and imageable, with no contradictions in scale, lighting, style, or arrangement, and no reliance on abstract mood words in place of visible cues."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:10",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

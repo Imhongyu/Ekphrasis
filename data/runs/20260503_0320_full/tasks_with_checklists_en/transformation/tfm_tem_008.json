@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_008",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "silica-glazed",
+    "Sample2": "shortbread"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly recognizable as shortbread after the temporal transformation.",
+        "Whether “silica-glazed” is expressed as a deep material or state change, such as a silica-like, glassy, or mineralized constitution, rather than only a surface glaze, dusting, or color effect.",
+        "Whether the shortbread’s form or structure has been substantially reshaped by the temporal state instead of remaining essentially the same biscuit with added effects.",
+        "Whether the image presents a single transformed state of shortbread rather than a before-and-after sequence or a narrative of change over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed shortbread itself is rendered in concrete visual terms, including its changed shape, edges, surface, cracks, thickness, gloss, and structural condition in the silica-glazed state rather than only naming the transformation.",
+        "Whether the image’s composition is specified clearly, including framing, viewpoint, scale, and what the shortbread is positioned against or beside so the scene can be drawn without inventing the layout.",
+        "Whether color, light, and material or texture are described concretely, including the kind of sheen, translucency, reflections, shadowing, and palette the silica-glazed surface should have.",
+        "Whether any atmosphere or mood is built through visible cues instead of merely asserted, such as through lighting, surface effects, and surrounding details rather than words like eerie, delicate, or elegant.",
+        "Whether the visual details remain internally consistent, so the description does not combine incompatible surface, form, or lighting cues that would make the transformed shortbread impossible to picture clearly."
+      ]
+    }
+  }
+}

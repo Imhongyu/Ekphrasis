@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "ambiance" and "seediness" into one unified visual idea and image description.
+
+Core Idea:
+A vintage tabletop lamp on a stained motel nightstand casts a warm halo over scattered playing cards, a lipstick-marked glass, and crawling cockroaches.
+
+Visual Description:
+A brass tabletop lamp with a cracked amber glass shade sits on a water-ringed walnut nightstand. The lamp emits a warm honey-gold halo that pools across the surface, fading into deep maroon shadow at the frame's edges. Within the halo lie three bent playing cards—a queen of hearts face-up, two others face-down—beside a smudged lowball glass holding a half-inch of amber whiskey, its rim marked by a red lipstick crescent. A crumpled pack of unfiltered cigarettes leans against a tarnished brass key labeled "Room 7." Two glossy cockroaches crawl near the lamp's base. Behind the nightstand, peeling floral wallpaper shows brown moisture stains. A thin curl of cigarette smoke drifts upward through the warm light, catching dust motes.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

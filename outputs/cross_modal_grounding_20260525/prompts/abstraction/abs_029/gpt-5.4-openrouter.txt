@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "conglomeration" into a visual idea and image description.
+
+Core Idea:
+A giant boulder assembled from many distinct buildings, vehicles, pipes, and machines rolls as one fused mass across a plain, its separate parts locked into a single body.
+
+Visual Description:
+At the center of the frame, a colossal roughly spherical mass is built from tightly fused urban and industrial elements: red-brick apartment blocks, mirrored office towers, concrete parking garages, silver tanker trucks, yellow excavators, rusted shipping containers, white smokestacks, black pipelines, and steel bridges. Each component protrudes at odd angles yet fits into the overall rounded form, with windows, wheels, ladders, vents, and railings still visible on their surfaces. A cracked asphalt plain stretches beneath the object, and several loose stones and bent road signs sit near its base. Dusty gray scrape marks arc across the ground directly under the mass. In the distance, a flat beige horizon line cuts across an empty sky. The boulder’s textures alternate between smooth glass, chipped paint, corroded metal, and rough concrete.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

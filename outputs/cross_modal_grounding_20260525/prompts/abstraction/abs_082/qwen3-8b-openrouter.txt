@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "foulness" into a visual idea and image description.
+
+Core Idea:
+A decaying clockwork heart, its gears rusted and tangled, symbolizing the corruption of time and life through neglect and moral decay.
+
+Visual Description:
+A large, intricate clockwork heart lies on a cracked stone surface. Its outer shell is made of tarnished brass, with deep green patina and rusted gears jammed in mid-motion. The left ventricle is covered in black mold, while the right is cracked and oozing a dark, viscous fluid. A web of black threads, like veins, crawls across the surface, connecting to a cluster of withered, blackened flowers at the base. The light is dim, casting long shadows that stretch across the ground. The texture of the heart is rough and uneven, with visible dents and scratches. A faint, greenish glow emanates from the center of the heart, where a single, broken gear remains spinning slowly.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

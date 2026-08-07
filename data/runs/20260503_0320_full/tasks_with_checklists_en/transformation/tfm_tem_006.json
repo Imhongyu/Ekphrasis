@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_006",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "silica-glazed",
+    "Sample2": "cymbal"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a cymbal despite the temporal change, rather than becoming an unrelated disk, rock, or shard.",
+        "Whether the silica-glazed state alters the cymbal’s actual structure or constitution, such as by mineralizing, vitrifying, or encasing it, rather than only adding surface aging, dust, or color changes.",
+        "Whether the transformation specifically communicates a silica-glazed condition instead of a generic old, frozen, rusted, or otherwise different temporal state.",
+        "Whether the idea presents the cymbal in one transformed temporal state rather than as a before-and-after sequence, process, or story about change over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the cymbal’s transformed temporal state is shown concretely, with its silica-glazed condition described through visible changes in shape, surface coating, edge condition, cracking, sheen, or other material cues.",
+        "Whether the description gives enough visual detail to draw the cymbal without guessing, including its form, thickness, size or proportion, and whether it is hanging, resting, or otherwise positioned.",
+        "Whether the image is spatially legible, with the composition, framing, viewpoint, and the cymbal’s placement relative to surrounding elements described clearly enough to stage the scene.",
+        "Whether color, light, and texture are specified in concrete visual terms, such as glaze color, translucency, reflections, highlights, matte or gloss contrast, and surface roughness.",
+        "Whether the wording builds the visual mood through visible cues instead of abstract labels, so the temporal-state quality is communicated by specific imagery rather than unsupported poetic or evaluative phrasing."
+      ]
+    }
+  }
+}

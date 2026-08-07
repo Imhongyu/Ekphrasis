@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_027",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "iron-oxide stained",
+    "Sample2": "projector"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the projector’s form or material makeup is genuinely altered by iron-oxide staining, rather than only being tinted, rust-speckled, or superficially weathered on the outside.",
+        "Whether the idea specifically reads as iron-oxide stained—a rust or mineral-stained temporal state—rather than a vague \"old,\" dirty, decayed, or corroded projector.",
+        "Whether the object remains clearly identifiable as a projector after the transformation, instead of becoming too abstract or turning into a different object altogether.",
+        "Whether the concept presents the projector in a transformed state rather than as a before-and-after sequence, backstory, or scene showing the staining process happening."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the projector in its iron-oxide stained state is described with concrete changes to form, surface, and structure, such as casing, lens, vents, seams, dents, rust patches, flaking paint, or deformation, so an illustrator can picture the transformed object directly.",
+        "Whether the description specifies the image’s spatial presentation, such as viewpoint, framing, placement, and what the projector is positioned against or beside, rather than only naming the object.",
+        "Whether color, lighting, and texture are rendered with visual cues that make the iron-oxide staining readable, such as reddish-brown corrosion, matte oxidation, pitted metal, or uneven staining, instead of relying on vague labels like old or rusty.",
+        "Whether the visual mood or temporal effect is built through visible details rather than abstract mood words, meaning the description shows how the stained projector looks instead of only saying it feels eerie, decayed, nostalgic, or abandoned.",
+        "Whether the description is internally consistent, with no clashes between the projector’s transformed state and other visual claims such as contradictory material finishes, impossible lighting, or mutually incompatible levels of damage."
+      ]
+    }
+  }
+}

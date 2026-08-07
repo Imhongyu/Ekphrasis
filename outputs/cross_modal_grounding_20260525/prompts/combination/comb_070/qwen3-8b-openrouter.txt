@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "goggles" and "nightie" into one unified visual idea and image description.
+
+Core Idea:
+A nightie transformed into a pair of goggles.
+
+Visual Description:
+A soft, pastel pink nightie is reimagined as a pair of goggles, its fabric forming the frame and cushioned rim. The eye lenses are clear glass, reflecting a faint glow from a nearby desk lamp. The nightie's collar is folded into the goggles' strap, tied with a blue bow. The goggles sit on a wooden table, beside a steaming mug of tea. The fabric has a slightly wrinkled texture, suggesting it was just pulled from a drawer. A faint shadow lingers beneath the goggles, hinting at a hidden face. The overall mood is cozy and contemplative, with warm, diffused light casting gentle highlights on the fabric.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

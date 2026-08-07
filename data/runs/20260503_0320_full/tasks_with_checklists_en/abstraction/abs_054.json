@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_054",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "reduction"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea depicts a clear decrease from more to less on a relevant dimension, rather than just showing something small, empty, or changed.",
+        "Whether the visual carrier expresses reduction specifically instead of drifting into a neighboring concept such as elimination, compression, simplification, subtraction, or destruction.",
+        "Whether the reduction meaning is readable from the visual itself without needing labels, captions, arrows, or other text to explain it.",
+        "Whether the connection to reduction is direct and immediate, rather than depending on a multi-step metaphor or a long chain of interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea presents a concrete physical carrier for “reduction,” meaning a specific scene, object, or situation that can actually be drawn rather than only explained in words.",
+        "Whether the core visual subject is sufficiently specified, including its form, scale, state, or action, so an illustrator does not have to invent the main subject from scratch.",
+        "Whether the composition is visually clear, with enough information about spatial arrangement, framing, viewpoint, and relationships among elements for the image to be staged.",
+        "Whether rendering-critical visual details are provided, such as color, lighting, and material or texture, instead of relying only on abstract mood labels or general descriptors.",
+        "Whether the description is internally consistent and imageable, with no conflicting visual claims and with concrete cues that make the atmosphere visible rather than merely asserted."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ridicule" into a visual idea and image description.
+
+Core Idea:
+A grand marble statue of a proud emperor stands on a pedestal, while a small paper crown made of crumpled tabloid clippings sits crookedly on its head.
+
+Visual Description:
+A life-sized white marble statue of a stern, bearded emperor stands centered on a chipped gray stone pedestal in an empty plaza. His marble chin is lifted high, marble chest puffed, one marble hand resting on a sheathed sword. Perched lopsidedly on his polished marble head is a small, lumpy crown folded from crumpled newspaper clippings, the paper yellowed and printed with smudged black headlines and grinning cartoon faces. A long pink streamer of bubblegum dangles from the statue's marble nose down to its collarbone. At the pedestal's base, three scattered tomatoes have burst into bright red pulp against the white stone. Pale overcast daylight flattens the scene; pigeons stand on the emperor's shoulders, one mid-laugh-like squawk, beaks open.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

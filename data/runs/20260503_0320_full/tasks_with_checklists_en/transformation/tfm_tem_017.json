@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_017",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "frozen-in-time",
+    "Sample2": "can opener"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a can opener, with its key parts still identifiable.",
+        "Whether “frozen-in-time” is conveyed as a true halted temporal state rather than just a generic cold, icy, or aged-looking version of the object.",
+        "Whether the temporal state materially reshapes the can opener’s form or mechanism instead of only adding surface frost, cracks, or color changes.",
+        "Whether the can opener itself is presented in that temporal state rather than mainly being shown through a surrounding story or scene."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the can opener in its frozen-in-time state is described with concrete, drawable visual changes, such as exact shape, frozen posture, surface condition, cracks, ice buildup, suspended motion, or other visible signs of being temporally stopped.",
+        "Whether the description specifies the subject’s visible form and key parts clearly enough to sketch without guessing, rather than leaving the can opener’s structure, orientation, scale, or distinctive mechanisms vague.",
+        "Whether the idea includes enough scene-level visual information to place the object in space, such as framing, viewpoint, relative position, and any surrounding elements that affect how the frozen object is seen.",
+        "Whether material, color, texture, and lighting are concretely stated in ways that would change the rendering, instead of relying on abstract mood words or purely evaluative language."
+      ]
+    }
+  }
+}

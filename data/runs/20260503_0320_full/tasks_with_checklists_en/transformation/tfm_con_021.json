@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_021",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "microbe_world_ruins",
+    "Sample2": "lanyard"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the lanyard remains recognizable as a lanyard after the transformation, rather than becoming an unrelated object or generic strand of debris.",
+        "Whether the microbe_world_ruins context reshapes the lanyard’s scale, material behavior, or structure to reflect microscopic-world conditions, instead of leaving it as an ordinary lanyard in a tiny scene.",
+        "Whether the lanyard takes on a new role within the ruin/ecosystem logic of microbe_world_ruins, such as a scaffold, tether, bridge, or habitat feature shaped by microbial life, rather than serving only as background decoration.",
+        "Whether the transformation preserves and reimagines the original lanyard instead of silently replacing it with a different context-native object."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the lanyard is described in concrete visual terms after being transformed by the microbe-world ruins context, including its shape, attachments, wear, contamination, growths, decay, or other visible changes.",
+        "Whether the relationship between the lanyard and the microbe-world ruins is visually explicit, including how it is situated among ruins, embedded in them, overgrown by microbial forms, suspended in space, or otherwise interacting with the environment.",
+        "Whether the scene provides enough composition information to picture the image, including framing, viewpoint, scale, and the relative placement of the lanyard and surrounding ruin elements.",
+        "Whether color, lighting, and material or texture cues are concretely specified, including what the lanyard is made of now, how the ruins look, and what palette or illumination makes the scene legible."
+      ]
+    }
+  }
+}

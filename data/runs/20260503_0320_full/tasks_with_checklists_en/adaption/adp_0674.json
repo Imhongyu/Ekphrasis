@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0674",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Create 2 exclusive IP characters to enhance the brand recognition and approachability of the community health service center, supporting diverse scenarios such as daily office work, promotional campaigns, and more.",
+    "constraints": "1. Create 2 exclusive IP characters\n2. Enhance the brand recognition and approachability of the community health service center"
+  },
+  "constraints": "1. Create 2 exclusive IP characters\n2. Enhance the brand recognition and approachability of the community health service center",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the design is centered on the community health service center scenario rather than drifting toward a general hospital, pharmacy, or child-cartoon style.",
+        "Whether it creates two distinct, combinable proprietary IP characters rather than one character in different poses or outfits.",
+        "Whether the two IP characters form a stable visual brand system that enhances recognition and friendliness, rather than merely looking cute or medical.",
+        "Whether the IP characters can support practical use across daily office work, promotional materials, notices, and online communication scenarios."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the element that most needs concrete presentation is described in visually specific terms, with the core subject/image clearly seen through concrete form, pose, size, features, and other defining visual details rather than abstract generalities.",
+        "Whether the description specifies the image’s composition and spatial arrangement, including framing, viewpoint, placement of major elements, foreground/background relationships, and how the parts of the scene are organized.",
+        "Whether the rendering-relevant visual qualities are concretely stated, including color palette, lighting conditions, material/texture, and surface qualities, so the image can be drawn or generated without guessing.",
+        "Whether the mood is expressed through visible cues rather than only named as a feeling, using environmental details, light, weather, gesture, or setting to create the atmosphere.",
+        "Whether the visual details are internally consistent and mutually compatible, avoiding contradictions in lighting, scale, style, time of day, or other image-level features that would make the scene hard to visualize or execute."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:55",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

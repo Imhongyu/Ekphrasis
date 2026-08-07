@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "negotiation" into a visual idea and image description.
+
+Core Idea:
+Two intertwined gears suspended in mid-air, one turning clockwise and the other counterclockwise.
+
+Visual Description:
+A pair of interlocking gears, one dark bronze with sharp, polished edges turning clockwise, the other silver with a matte finish rotating counterclockwise. The gears are suspended in a void, their teeth interlocked but not fully engaged. A faint golden light glows from the center where they meet, casting soft shadows on the surrounding black space. The bronze gear has a single red dot at its center, while the silver one bears a blue mark. The texture of the bronze is smooth and reflective, while the silver has a subtle grain. The mood is tense and balanced, with a sense of potential motion.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

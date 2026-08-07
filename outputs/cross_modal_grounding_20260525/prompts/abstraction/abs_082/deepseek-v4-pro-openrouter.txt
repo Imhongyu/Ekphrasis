@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "foulness" into a visual idea and image description.
+
+Core Idea:
+A pristine white feather, unsullied at the tip, dissolves progressively into a thick, black, putrid sludge at the base, a teardrop of filth about to fall.
+
+Visual Description:
+A single feather, centrally framed in sharp focus. The topmost third is pristine white, its barbs fine and silky. Moving downward, the white is invaded by branching streaks of deep gray and then black; the feather’s structure becomes matted and heavy. The lower half dissolves into a thick, semi-liquid mass of ebony-black slime, studded with small, pustule-like bubbles. This slime coats the shaft in a lumpy, viscous layer that glistens under a harsh overhead light, its oily iridescence catching the glare. A pendulous drop of the black ooze, shaped like a teardrop, hangs from the feather’s lowest tip, its surface tight and mirrored, quivering on the verge of falling. The background is a nondescript, dark void, directing all attention to the feather’s descent from unblemished white into a state of advanced decay.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

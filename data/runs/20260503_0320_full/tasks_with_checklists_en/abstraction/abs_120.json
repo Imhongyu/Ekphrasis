@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_120",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "purgatory"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea specifically reads as an in-between postmortem state rather than a generic afterlife scene, hell, heaven, or limbo.",
+        "Whether the idea includes some sense of purification, cleansing, or moral processing instead of only punishment, pain, captivity, or boredom.",
+        "Whether the idea communicates temporary suspension or unfinished transition rather than a permanent condition or an ordinary waiting room or delay.",
+        "Whether the purgatory meaning is legible from the visual itself without needing text, labels, or a spoken explanation to make the connection."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea turns “purgatory” into a concrete visual carrier—a specific scene, object, or situation that can actually be drawn, rather than only explaining the concept in abstract terms.",
+        "Whether the core subject is visually specified enough—its form, condition, posture or state, and key identifying features are described clearly instead of left for the illustrator to invent.",
+        "Whether the spatial composition is concrete—the framing, viewpoint, placement of elements, and their relative arrangement are given so the image has a clear visual structure.",
+        "Whether the description provides enough renderable visual detail about color, light, and material or texture so the scene can be pictured without major missing decisions.",
+        "Whether the mood is shown through visible cues rather than merely named, using concrete environmental details, lighting, and objects to create the atmosphere instead of just calling it “eerie,” “desolate,” or “sorrowful.”"
+      ]
+    }
+  }
+}

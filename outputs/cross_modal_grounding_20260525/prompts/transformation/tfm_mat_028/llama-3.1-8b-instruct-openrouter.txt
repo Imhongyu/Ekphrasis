@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a syringe made of carbon_fiber, and create a visual idea and image description.
+
+Core Idea:
+A carbon fiber syringe is shattered, with shards scattered across a surgical table, symbolizing the transformation of material through destruction.
+
+Visual Description:
+The carbon fiber syringe lies broken, its translucent body cracked and splintered into sharp, angular shards. Surgical gloves, now torn, dangle from the syringe's remnants. A steel surgical table, its surface scratched and worn, provides a stark backdrop. On the table, a few shards of glass and a syringe cap are scattered, along with a few loose fibers from the carbon fiber. In the corner, a medical supply box, partially open, reveals a glimpse of neatly stacked medical supplies. The overall mood is one of abrupt, violent disruption.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

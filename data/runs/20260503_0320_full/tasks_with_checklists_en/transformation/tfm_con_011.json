@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_011",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "forest_path",
+    "Sample2": "pickax"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as a pickax after the transformation, rather than becoming so altered that the source object is no longer recognizable.",
+        "Whether the forest_path context actually reshapes the pickax’s form, scale, or function, instead of leaving it as an ordinary pickax simply placed in a forest scene.",
+        "Whether the idea reflects specific forest-path constraints or logic, such as roots, narrow footing, erosion, overgrowth, or path maintenance, rather than treating forest as generic decoration.",
+        "Whether the concept keeps the pickax as the transformed subject, rather than quietly substituting a different object that already belongs in a forest_path setting."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the pickax is described in concrete visual terms, including shape, head, handle, wear, material, size, or context-driven modifications, rather than only by name or idea.",
+        "Whether the forest_path setting is visually integrated with the pickax, showing how the tool sits in, interacts with, or is transformed by the path environment instead of describing them separately.",
+        "Whether the scene includes enough composition detail to picture the image, such as framing, viewpoint, placement of the pickax on or beside the path, and relation to surrounding forest elements.",
+        "Whether color, lighting, and material or texture cues are concrete enough to render, such as wood grain, rust, damp soil, leaf litter, shadows, or mist, rather than relying on vague mood words.",
+        "Whether the visual details are internally consistent and non-contradictory, so lighting, scale, and material treatment all fit together in a drawable scene."
+      ]
+    }
+  }
+}

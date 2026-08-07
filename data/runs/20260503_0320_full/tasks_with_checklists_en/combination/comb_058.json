@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_058",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "urbanism | deck chair",
+    "distance": "0.846073"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea truly fuses urbanism and deck chair into one single entity, rather than showing a city element and a chair simply placed together or attached.",
+        "Whether both source concepts remain identifiable in the final form, so that urbanism is still conceptually present and deck chair is still recognizably present.",
+        "Whether the deck chair’s structural or functional logic is meaningfully integrated into the urban form, rather than reduced to a decorative motif, color scheme, or surface texture.",
+        "Whether the urbanism aspect contributes more than generic city imagery, by reflecting an actual urban-system or built-environment idea instead of a shallow city-themed surface layer."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused urbanism–deck chair entity itself is concretely presented, with its combined form, structure, proportions, and material qualities clearly described rather than only describing urbanism and deck chair separately.",
+        "Whether the image composition is specified, including spatial layout, viewpoint or framing, and how the fused object sits in relation to surrounding elements well enough for someone to sketch the scene.",
+        "Whether the description includes renderable visual details beyond the basic subject, such as a concrete color palette, lighting, surface texture, and material cues instead of generic or implied details.",
+        "Whether the visual details are internally consistent and imageable, without incompatible scale, style, or lighting claims, and with mood arising from visible cues rather than abstract labels."
+      ]
+    }
+  }
+}

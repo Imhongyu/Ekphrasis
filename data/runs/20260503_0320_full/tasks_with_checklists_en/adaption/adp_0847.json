@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0847",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Plan and produce \"Children's Painting of Guizhou · Bridge in the Heart — The Second Guizhou Children's Art Biennale\", including VI design services, advertising material design, exhibition circulation map, exhibition hall renderings design, exhibition hall design and construction, with a budget of 85,000 yuan. The exhibition content includes original photography works by teachers and students, classroom teaching, campus scenery, etc.",
+    "constraints": "1. Emphasis on creativity and visual appeal; the design plan must provide high-definition renderings and detailed drawings."
+  },
+  "constraints": "1. Emphasis on creativity and visual appeal; the design plan must provide high-definition renderings and detailed drawings.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves a children’s art biennial and public-art exhibition, rather than drifting into a generic regional-culture or tourism-themed concept.",
+        "Whether the idea can naturally organize the exhibition around the brief’s core content—teachers’ and students’ original photography, classroom teaching, and campus scenes—without replacing or sidelining these materials.",
+        "Whether the proposal covers the full required deliverables as a coherent system, including VI design, advertising materials, exhibition flow diagram, hall effect renderings, and exhibition design/build.",
+        "Whether the spatial and communication framing fits the actual audience and use scenario of a children’s exhibition, making the viewing route, display logic, and public-art expression practical for school and family audiences rather than overly formal or abstract.",
+        "Whether the concept can be implemented within the stated budget and output requirements, including clear high-resolution effect drawings and detail drawings, rather than relying on unspecified resources or impractical execution assumptions."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the entire intended image concretely, especially the main subject, its defining visual features, and the key scene elements that most need to be seen rather than merely implied.",
+        "Whether the subject is visually specific enough to draw, including form, pose, proportions, distinctive parts, and other identifying details instead of leaving the core subject for the reader to invent.",
+        "Whether the composition is clear, including spatial arrangement, framing, viewpoint, scale relationships, and what occupies the foreground, middle ground, and background.",
+        "Whether the image is rendered through concrete visual details of color, lighting, material, and texture rather than relying on abstract mood words or evaluative language to do the work.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, setting, scale, style, or other features that would make the image impossible or unclear to illustrate."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:00",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

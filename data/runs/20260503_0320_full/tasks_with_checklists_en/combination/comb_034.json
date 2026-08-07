@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_034",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_near",
+  "task_properties": {
+    "cob_item": "counterrevolution | clubfoot",
+    "distance": "0.793874"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the proposal keeps both source ideas—counterrevolution and clubfoot—recognizable in the final object, rather than letting one collapse into a vague hint or disappear.",
+        "Whether the two sources are actually fused into one entity with shared structure or function, instead of being merely placed together, stacked, or attached side by side.",
+        "Whether the clubfoot aspect is more than a surface label or decoration, meaning the foot deformity is integrated into the object's form or mechanics rather than painted onto it.",
+        "Whether the counterrevolution aspect is conceptually integral to the same entity, rather than reduced to generic political imagery, symbolism, or text that could be added to almost anything.",
+        "Whether the connection between the two sources is meaningful and direct, not just a loose analogy, pun, or shared visual trait that does not support a coherent combined object."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused counterrevolution–clubfoot entity is described as a concrete, drawable form, including its body shape, foot/limb structure, proportions, and visible material qualities, rather than only naming the two source ideas separately or explaining their symbolism.",
+        "Whether the description provides enough spatial and compositional detail to visualize the image, such as viewpoint, framing, pose or orientation, and how the fused entity is arranged in space relative to any surrounding elements.",
+        "Whether the description specifies essential visual attributes such as color, lighting, and texture or material, so the image can be rendered without the illustrator having to invent major details.",
+        "Whether the description avoids internal visual contradictions and uses concrete cues to establish the intended mood, with compatible scale, lighting, and style details rather than relying only on abstract atmosphere words."
+      ]
+    }
+  }
+}

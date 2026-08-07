@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "hatefulness" into a visual idea and image description.
+
+Core Idea:
+A clenched human fist made of tangled, rust-eaten barbed wire grips a small, fragile glass dove, with thorns puncturing its wings as feathers crack into shards.
+
+Visual Description:
+A life-sized fist occupies the center of the frame, constructed entirely from coiled, knotted barbed wire stained in deep ochre rust and flaking iron-black scabs. The wire braids tighten across the knuckles, where corroded barbs jut outward like splintered teeth. Cradled inside the fist's grip, a translucent glass dove, pale blue and milk-white, is mid-fracture: hairline cracks spiderweb across its breast, and three feather-shards have already broken free, suspended mid-fall beside the fist. A single drop of dark crimson liquid clings to one barb piercing the dove's wing. The background is a flat, smoke-gray void, slightly textured like ash. Harsh side lighting from the left rakes across the rusted wire, casting jagged, knife-edged shadows onto the empty backdrop behind the fist.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

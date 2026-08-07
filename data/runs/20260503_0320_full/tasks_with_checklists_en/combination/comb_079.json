@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_079",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "drainer | elastic band",
+    "distance": "0.769391"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both the drainer and the elastic band remain identifiable in the fused entity, so neither source object is lost or reduced to an unrecognizable hint.",
+        "Whether the two objects are genuinely merged into one structure or function, rather than merely placed together, attached, or stacked.",
+        "Whether the result reads as a single coherent entity, instead of as two separate parts that still feel like distinct objects.",
+        "Whether the fusion depends on a meaningful structural or functional correspondence between the drainer and elastic band, rather than only on superficial similarities such as color or shape."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is presented as a concrete hybrid object with a visible combined form, structure, and physical appearance, rather than only describing a drainer and an elastic band separately or using vague fusion language.",
+        "Whether the hybrid’s key visual details are specific enough to sketch, including its shape, proportions, parts, and how the drainer and elastic band are physically merged into one object.",
+        "Whether the description gives enough compositional information to place the object in space, including viewpoint, framing, orientation, and its relation to any surrounding elements or background.",
+        "Whether color, material, texture, and lighting are clearly specified in visual terms so the fused object’s surface and rendering can be imagined without major guesswork."
+      ]
+    }
+  }
+}

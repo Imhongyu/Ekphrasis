@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_013",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "hollowed-out",
+    "Sample2": "mixer"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the mixer is genuinely hollowed into an emptied shell or cavity, rather than merely showing surface aging like rust, dust, cracks, or fading.",
+        "Whether the hollowing changes the mixer’s underlying structure or internal volume, instead of leaving the original form basically intact.",
+        "Whether the object remains clearly identifiable as a mixer after the transformation, rather than becoming too abstract or unrecognizable.",
+        "Whether the mixer is presented in the hollowed-out state itself, rather than as a before-and-after sequence, a hollowing process, or a story about how it got that way."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the mixer in its hollowed-out temporal state is described with concrete visual changes, such as what parts are removed, what cavities or openings remain, how the body is thinned or perforated, and what structural damage or emptiness is visible.",
+        "Whether the description gives enough visual detail to place and frame the mixer in a drawable scene, including viewpoint, scale, orientation, and how it sits relative to any surrounding elements.",
+        "Whether the visual details specify renderable surface cues such as material, texture, color, and lighting rather than relying on vague mood words.",
+        "Whether the visual details are internally consistent and support the intended hollowed-out condition, with no contradictions in structure, material behavior, or lighting that would make the mixer hard to picture."
+      ]
+    }
+  }
+}

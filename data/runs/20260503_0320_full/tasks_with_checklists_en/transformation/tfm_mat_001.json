@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_001",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "linen",
+    "Sample2": "lanyard"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result is still clearly identifiable as a lanyard, including its core strap, loop, and attachment structure.",
+        "Whether linen is the actual constitutive material of the lanyard rather than a printed texture, surface wrap, or decorative overlay on another base.",
+        "Whether the lanyard is genuinely rebuilt through linen’s physical behavior, such as woven texture, softness, drape, thickness, fraying, or stiffness, rather than keeping an unchanged standard lanyard shape.",
+        "Whether the concept uses linen specifically instead of quietly substituting a different fabric or material that is easier to depict."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the lanyard is concretely transformed into linen, with visible cues such as woven texture, matte fibrous surface, soft drape, thickness, folds, seams, frayed edges, or stitching that make the material change immediately readable.",
+        "Whether the object’s form and placement are clearly specified, including its silhouette, loop or hanging shape, orientation, scale, and relationship to any holder, clip, neck, or background so an illustrator would not need to guess the composition.",
+        "Whether color, surface finish, and lighting are described in visual terms, such as natural beige tones, off-white fibers, diffuse daylight, or shadow behavior that help reveal the linen material rather than merely naming a mood.",
+        "Whether the description avoids abstract or poetic phrasing that replaces imagery, meaning the text still contains enough concrete visual details after removing rhetoric for the scene to be drawn accurately.",
+        "Whether the visual details are internally consistent, with no conflicting material, lighting, scale, or structure cues that would make the lanyard difficult to imagine as a coherent image."
+      ]
+    }
+  }
+}

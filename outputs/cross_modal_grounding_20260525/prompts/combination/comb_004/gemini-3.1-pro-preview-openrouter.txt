@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "inclusion" and "subculture" into one unified visual idea and image description.
+
+Core Idea:
+A sprawling, circular woven rug where distinct strips of studded punk leather, neon rave mesh, and frayed skater denim are seamlessly braided together into a unified spiral.
+
+Visual Description:
+Viewed from directly above, a sprawling, circular braided rug rests flat against a cracked, gray concrete floor. The rug is composed of thick, tightly intertwined strips of contrasting materials. A glossy black leather strip features rows of sharp, silver metal spikes. It weaves directly over a translucent, bright lime-green rave mesh, which in turn loops under a pale blue, threadbare strip of distressed denim. A fourth strip of deep plum-red crushed velvet completes the braid. At the exact center of the spiral, these four distinct fabrics merge into a tightly coiled, seamless knot. A crisp, cool-white overhead spotlight illuminates the rug, making the metal spikes gleam and casting distinct, jagged black shadows across the soft plum velvet and the glowing neon mesh.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

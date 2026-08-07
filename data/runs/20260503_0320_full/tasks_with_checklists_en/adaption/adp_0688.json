@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0688",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design a cherry blossom seasonal limited edition packaging for Tsingtao Beer. It needs to combine seasonal characteristics with brand tone through creative visual language. The design should become a sales hit, considering consumers' purchase desire and social sharing value.",
+    "constraints": "1. Must consider sales conversion, integrating brand story with fashion elements"
+  },
+  "constraints": "1. Must consider sales conversion, integrating brand story with fashion elements",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly communicates Qingdao Beer × Sakura season limited edition packaging, rather than staying at a generic spring or floral packaging idea.",
+        "Whether the packaging clearly preserves the Qingdao Beer brand story and brand tone, instead of becoming a stylish but brand-weak generic beverage package.",
+        "Whether the idea includes clear sales conversion drivers, such as shelf differentiation, limited-edition appeal, collectible or giftable value, or purchase impulse triggers, rather than only being visually attractive.",
+        "Whether fashion elements and social sharing value are naturally integrated into the visual narrative so the packaging invites photography and sharing, rather than adding decorative elements as an afterthought."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea turns the core visual concept into concrete, visible details rather than relying on abstract, evaluative, or symbolic wording.",
+        "Whether the entire intended image is concretely presented, including the main subject, its form or pose, the setting, framing or composition, and any brief-required visual elements, so an illustrator could start drawing without inventing major details.",
+        "Whether key rendering cues are specified for color, lighting, and material or texture instead of being left vague or implied.",
+        "Whether the mood or atmosphere is built through observable visual cues rather than merely named, such as showing how light, environment, and objects create that feeling.",
+        "Whether the described visual elements are internally consistent in scale, viewpoint, lighting, and style, without conflicting details that would make the image hard to visualize."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:58",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

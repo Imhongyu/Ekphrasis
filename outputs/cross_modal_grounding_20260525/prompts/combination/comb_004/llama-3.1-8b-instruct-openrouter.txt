@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "inclusion" and "subculture" into one unified visual idea and image description.
+
+Core Idea:
+A person from a marginalized subculture is embracing a symbol of inclusion, a colorful umbrella, amidst a vibrant, eclectic street art mural.
+
+Visual Description:
+The person, a young woman with short, spiky hair and a bright pink lip ring, is standing in front of a large, graffiti-covered wall. She's grasping a vibrant, hand-painted umbrella with a bold, rainbow-colored pattern. The umbrella's wooden handle is wrapped in a woven, colorful textile. In her other hand, she's holding a small, intricately designed, silver pendant with a symbol from her subculture. The wall behind her features a mix of abstract shapes, bold typography, and stylized patterns, creating a visually dynamic and eclectic atmosphere. The woman's outfit is a fusion of streetwear and subcultural style, with a sleek black jacket, distressed denim jeans, and chunky, colorful sneakers.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

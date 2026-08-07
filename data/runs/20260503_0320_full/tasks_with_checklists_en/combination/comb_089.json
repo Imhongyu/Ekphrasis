@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_089",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "front yard | ski lodge",
+    "distance": "0.796527"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both a front yard and a ski lodge remain recognizable and each contributes meaningfully to the final entity.",
+        "Whether the result forms one integrated object or space rather than two separate objects simply placed together, stacked, or attached.",
+        "Whether neither source is reduced to mere decoration, texture, or color applied to the other.",
+        "Whether the fusion is based on a real structural or functional blending rather than a superficial shared trait or forced similarity."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused front-yard-ski-lodge entity is described as a concrete, drawable object with clear form, structure, and material qualities, rather than only mentioning the two source objects separately or leaving the fusion implicit.",
+        "Whether the image’s composition is specified, including viewpoint or framing, the main subject’s placement, and how the fused structure sits in relation to the surrounding yard elements.",
+        "Whether key visual rendering details are concretely given, such as palette, lighting, and surface texture or materials, so the scene can be visualized without the reader inventing them.",
+        "Whether the description is internally consistent and imageable, meaning its visual details do not contradict each other in scale, structure, season, or lighting, and can be turned into a coherent picture."
+      ]
+    }
+  }
+}

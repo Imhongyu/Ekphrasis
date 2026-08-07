@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_064",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "aquarium | babycarriage",
+    "distance": "0.733056"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the aquarium and babycarriage are fused into one single entity rather than simply placed beside, on top of, or inside each other.",
+        "Whether both source objects contribute substantially to the final form or function instead of one being merely decorative or a minor accessory.",
+        "Whether the result preserves clear, recognizable cues from both an aquarium and a babycarriage so neither source is effectively lost.",
+        "Whether the merger reflects meaningful structural or functional integration between the two objects rather than a shallow similarity in shape, color, or surface treatment."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused aquarium-babycarriage is described as one coherent hybrid object with concrete structural details, rather than just naming the two source objects separately.",
+        "Whether the core shape and proportions of the hybrid are visually specified so an illustrator could sketch its silhouette, size relationship, and key parts without inventing major details.",
+        "Whether the description gives enough spatial and compositional information, such as viewpoint, framing, orientation, and arrangement, to make the image stageable.",
+        "Whether color, material, and texture are concretely presented for the hybrid form, instead of relying on vague aesthetic wording.",
+        "Whether the visual details are internally consistent in scale, structure, and lighting, so the hybrid reads as a single believable image rather than a set of incompatible descriptions."
+      ]
+    }
+  }
+}

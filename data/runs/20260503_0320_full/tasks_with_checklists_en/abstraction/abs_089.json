@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_089",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "cadence"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows a perceivable paced sequence, alternation, or recurrence that a viewer can visually follow as cadence rather than as a single static form or isolated event.",
+        "Whether it captures cadence specifically rather than drifting into a neighboring idea such as rhythm, tempo, pulse, or repetition alone.",
+        "Whether it avoids becoming a generic pattern, symmetry, or orderly arrangement that could stand for many abstract ideas besides cadence.",
+        "Whether the visual carrier itself communicates the concept without relying on captions, titles, notation, or other text.",
+        "Whether the link between the carrier and cadence is direct and immediate rather than requiring several metaphorical or interpretive steps to understand."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of \"cadence\" is shown as a concrete scene, object, or situation rather than only implied through metaphor or abstract meaning.",
+        "Whether the main subject is visually specific enough to draw, including its form, scale, pose or state, and any distinctive features that make it clearly renderable.",
+        "Whether the composition is concretely described, including viewpoint, framing, placement of elements, and their spatial relationships.",
+        "Whether the description supplies enough visual cues for rendering through color, lighting, material, texture, and other surface details instead of relying only on mood words.",
+        "Whether the visual details are internally consistent, with no clashes in scene logic, lighting, scale, or style that would prevent a clear image from forming."
+      ]
+    }
+  }
+}

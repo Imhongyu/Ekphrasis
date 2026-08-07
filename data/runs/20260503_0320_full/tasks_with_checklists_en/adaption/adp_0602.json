@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0602",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design a public service poster in A3 or A4 size with a self-selected theme (such as environmental protection, animal protection, bullying prevention in schools, cultural heritage protection, etc.), using the 'graphic-text-color' trinity composition method. Deliverables include the completed poster, a creative explanation card, and process records.",
+    "constraints": "1. Design a public service poster in A3 or A4 size\n2. Use the 'graphic-text-color' trinity composition method"
+  },
+  "constraints": "1. Design a public service poster in A3 or A4 size\n2. Use the 'graphic-text-color' trinity composition method",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly functions as a public-interest appeal, pointing to a social issue and encouraging awareness, prevention, protection, or action rather than only depicting a related scene or theme.",
+        "Whether the idea stays aligned with the intended communication goal of the chosen theme, such as truly conveying protection and responsibility if the theme is environmental protection, instead of drifting into general appreciation or unrelated moral messaging.",
+        "Whether the poster communicates its core message through graphics, text, and color working together, so the idea can be understood from the visual design alone and no single element does all the work.",
+        "Whether the concept is suitable for communication in a single A3 or A4 poster format, with clear and effective one-page expression rather than relying on long explanations, multiple panels, or overly complex content."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the intended image is described concretely enough that the main subject and the full scene can be visualized without the reader having to invent key visual details, especially the element that most needs concrete presentation in the brief.",
+        "Whether the description specifies the subject’s observable appearance and state, such as form, pose, scale, count, position, or distinctive features, rather than leaving the core visual object or figure vague.",
+        "Whether the composition is clearly laid out, including framing, viewpoint, spatial relationships, and where the main elements sit in the image, so the scene can be drawn rather than merely understood in concept.",
+        "Whether the visual rendering cues are concrete and complete, including color palette, lighting, material or texture, and any atmosphere-producing details, instead of relying on abstract mood words alone.",
+        "Whether all stated visual details are internally compatible, with no contradictions in lighting, scale, setting, style, or other observable features that would make the image impossible or unclear to execute."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:54",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

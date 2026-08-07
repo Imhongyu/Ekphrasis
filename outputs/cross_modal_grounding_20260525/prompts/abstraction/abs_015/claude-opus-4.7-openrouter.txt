@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "accomplishment" into a visual idea and image description.
+
+Core Idea:
+A weathered mountaineer's hand plants a small handmade flag into cracked summit rock, while a long bootprint trail spirals down the peak behind into clouds.
+
+Visual Description:
+A close-up, slightly low angle shows a sunburned, calloused hand gripping a worn wooden dowel; the hand's knuckles are scraped, fingernails edged with dirt. The dowel pierces a crack in pale granite flecked with quartz, the rock surface dusted with fine snow. A small triangular flag of faded crimson canvas, frayed at the edge and hand-stitched with uneven white thread, leans slightly in the wind, mid-flutter. Beyond the summit stone, a narrow ridge descends, marked by a single curving line of deep bootprints pressed into snow, winding into a sea of soft white clouds below. The distant horizon glows warm amber, casting long blue shadows across the snow. A frayed climbing rope coils near the wrist, dusted with frost crystals.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

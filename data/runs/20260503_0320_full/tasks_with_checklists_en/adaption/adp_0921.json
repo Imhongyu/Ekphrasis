@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0921",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Create print advertisements, including product key visuals and themed posters, that incorporate usage scenarios and support formats such as real-life photography and hand-drawn illustrations. The works must highlight the features of Jingwanhong Ointment: 'no pain, no infection, no scarring,' targeting family health decision-makers and outdoor workers, while inheriting intangible cultural heritage and maintaining a positive and uplifting tone. The works need to be published on Xiaohongshu and submitted to the Creative Planet platform to participate in the 'Xiaohongshu Popularity Award' selection.",
+    "constraints": "1. This competition aims to combine traditional Chinese medicine culture with modern life, encouraging students to participate in creation."
+  },
+  "constraints": "1. This competition aims to combine traditional Chinese medicine culture with modern life, encouraging students to participate in creation.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly centers on Jingwanhong Ointment as the solution, rather than drifting into a generic traditional Chinese medicine or broad health-promotion theme.",
+        "Whether the idea visibly communicates the core benefits 'no pain, no infection, no scarring,' instead of implying only one or two of them.",
+        "Whether the visual scenario is a believable use context for family health decision-makers or outdoor workers, rather than a setting or audience that feels unrelated.",
+        "Whether the concept meaningfully integrates intangible cultural heritage as part of the communication logic, instead of using traditional elements only as decorative background.",
+        "Whether the idea can function effectively as both product key visual and themed poster for Xiaohongshu / Creative Planet submission, with a clear, positive public-facing tone."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the entire intended image is concretely presented, including the main subject, surrounding scene, and any brief-required elements, so the reader can picture the whole image rather than just its meaning.",
+        "Whether the core subject is visually specific enough to draw, with clear details about form, pose, proportions, key features, or state instead of leaving it generic or to the imagination.",
+        "Whether the composition and spatial arrangement are defined, such as framing, viewpoint, placement of elements, depth, and relationships between objects, so the image has a clear visual structure.",
+        "Whether the visual rendering cues are sufficiently specified and consistent, including color palette, lighting, material or texture, and atmosphere cues, without contradictions that would make the scene hard to visualize or paint."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:27",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

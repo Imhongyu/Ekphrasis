@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_081",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "dainty"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual carrier naturally suggests dainty through delicate, light, small-scale, or refined qualities rather than through a different nearby idea.",
+        "Whether the idea stays specific to dainty instead of drifting into a broader or sibling concept such as small, fragile, cute, or elegant.",
+        "Whether the viewer can understand the intended concept from the image alone without needing text, labels, or explanation.",
+        "Whether the connection between the visual and dainty is direct rather than depending on a multi-step metaphor or a forced association.",
+        "Whether the image avoids a generic cliché symbol that could stand for many positive or delicate ideas and therefore would not uniquely support dainty."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “dainty” by clearly showing the actual person, object, or scene rather than only explaining delicacy or refinement.",
+        "Whether the main visual subject is described specifically enough to draw, including its shape, proportions, posture, scale, or distinctive features.",
+        "Whether the image’s spatial composition is made clear, including framing, viewpoint, placement, and relationships between elements.",
+        "Whether the description supplies visible cues for rendering the scene, such as color, lighting, material, texture, or surface quality, rather than relying on vague mood words alone."
+      ]
+    }
+  }
+}

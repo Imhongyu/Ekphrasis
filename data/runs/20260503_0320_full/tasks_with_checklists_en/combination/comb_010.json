@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_010",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_medium",
+  "task_properties": {
+    "cob_item": "audibility | starriness",
+    "distance": "0.761172"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether audibility is built into the object’s own form or function, rather than being conveyed only through external sound effects, labels, or surrounding context.",
+        "Whether starriness is an inherent part of the same object’s structure, rather than just a star pattern, surface decoration, or attached ornament.",
+        "Whether the result reads as one unified fused entity instead of two separate objects merely touching, stacked, or mounted together.",
+        "Whether both source concepts remain recognizable in the final entity, with neither audibility nor starriness disappearing or becoming only a minor trace.",
+        "Whether the combination relies on a meaningful structural or functional correspondence between audibility and starriness, rather than a shallow shared trait like brightness, points, or roundness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the audibility-starriness fusion is shown as a single integrated entity with visible hybrid features, rather than as two separate objects described side by side.",
+        "Whether the fused entity’s shape, proportions, and key structural details are specific enough to sketch without guessing.",
+        "Whether the composition is clear enough to visualize, including viewpoint, framing, placement, and scale relationships.",
+        "Whether the description concretely states color, lighting, and material or texture cues that work together without visual conflict.",
+        "Whether the wording relies on abstract or evaluative language instead of concrete visual nouns and adjectives."
+      ]
+    }
+  }
+}

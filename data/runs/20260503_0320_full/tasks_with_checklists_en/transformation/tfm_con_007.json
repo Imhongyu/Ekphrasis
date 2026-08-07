@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_007",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "canyon",
+    "Sample2": "rack"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as a rack, with its core identity preserved even after the canyon-based transformation.",
+        "Whether the canyon actively reshapes the rack’s form, scale, material, or function rather than the rack simply being placed unchanged inside a canyon scene.",
+        "Whether the transformation is driven by canyon-specific conditions such as cliffs, erosion, layered rock, depth, aridity, or gravity instead of generic outdoor styling.",
+        "Whether the idea remains a transformed rack rather than being replaced by a canyon-native object that no longer depends on the original rack concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the rack is described as a concrete visual object reshaped by the canyon context, with its form, structure, proportions, or surface appearance explicitly stated.",
+        "Whether the rack’s relationship to the canyon is visually specified, including where it sits, what it touches, how it is framed by cliffs or ravine, and its scale relative to the canyon.",
+        "Whether enough renderable physical details are provided, such as material, texture, color, wear, lighting, and surface conditions, so the scene can be illustrated without inventing major details.",
+        "Whether any mood or atmosphere is supported by visible cues rather than abstract labels, and whether the visual details are internally consistent."
+      ]
+    }
+  }
+}

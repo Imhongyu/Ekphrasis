@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_026",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "axiom | incomparableness",
+    "distance": "0.796449"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts—axiom and incomparableness—remain identifiable in the final entity, rather than one being effectively replaced or erased.",
+        "Whether the two concepts are genuinely fused into a single entity through shared structure, function, or form, instead of being merely placed side by side or attached.",
+        "Whether the fusion goes beyond a superficial shared trait or label, and instead reflects a meaningful conceptual correspondence between the two sources.",
+        "Whether the result reads as one coherent object with a unified identity, rather than as separate parts visibly glued together.",
+        "Whether neither source is reduced to mere decoration or surface styling on the other, but both contribute to the core design of the entity."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely visualized, rather than only describing the two source concepts separately",
+        "Whether the fused object or creature’s shape, structure, proportions, contours, and defining features are specific enough to draw",
+        "Whether the composition is visually grounded through clear framing, viewpoint, spatial arrangement, and relation to surrounding elements",
+        "Whether key renderable surface details such as color, material, texture, and lighting are provided concretely enough to indicate the final look"
+      ]
+    }
+  }
+}

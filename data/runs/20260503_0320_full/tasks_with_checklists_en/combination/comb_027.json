@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_027",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "outset | regularization",
+    "distance": "0.792844"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both \"outset\" and \"regularization\" remain identifiable in the final entity, with neither source concept effectively disappearing.",
+        "Whether the two source objects are genuinely fused into one unified visual entity rather than merely placed side by side, stacked, or attached.",
+        "Whether the regularization aspect contributes to the object’s actual structure or function instead of appearing only as surface decoration or a symbolic label.",
+        "Whether the outset aspect is integrated as a meaningful part of the same entity, such as its origin, initiating feature, or leading form, rather than as a separate add-on.",
+        "Whether the connection between outset and regularization is conceptually or structurally grounded, rather than relying on a shallow shared trait or forced association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely enough to visualize its actual form, structure, and materials, rather than only naming the two source objects or explaining the fusion concept abstractly.",
+        "Whether the description specifies the subject’s visible shape and key features clearly enough to sketch, including proportions, parts, surface details, and distinctive modifications created by the fusion.",
+        "Whether the description provides enough spatial and compositional information to place the fused entity in an image, such as viewpoint, framing, orientation, and the relationship between major elements.",
+        "Whether the description includes concrete visual cues for color, lighting, and texture or material quality, instead of relying on vague mood words or purely rhetorical wording.",
+        "Whether the visual details are internally consistent and mutually compatible, with no contradictions in scale, style, lighting, or material appearance that would prevent a clear mental image."
+      ]
+    }
+  }
+}

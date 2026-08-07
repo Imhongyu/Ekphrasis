@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_019",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "eroticism"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to eroticism specifically rather than a nearby concept such as romance, affection, beauty, or general intimacy.",
+        "Whether the visual meaning can be understood from the image itself without needing text, captions, or verbal labeling to make the erotic reading clear.",
+        "Whether the chosen visual carrier conveys sensual or sexual charge directly instead of relying on a generic symbol that could stand for many positive or emotional ideas.",
+        "Whether the link between the visual elements and eroticism is immediate and direct rather than depending on a chain of metaphorical explanation or multiple interpretive steps."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of eroticism — the actual scene, object, or situation is visibly described, not just the concept’s meaning.",
+        "Whether the main subject is visually specific enough to draw — its form, pose, gesture, clothing or bare-skin level, and orientation are clear rather than left for the illustrator to invent.",
+        "Whether the image includes enough renderable scene details — composition, viewpoint, lighting, color palette, and material or texture are specified in concrete visual terms.",
+        "Whether the sensual mood is built through visible cues rather than merely named — the text shows how the atmosphere appears on screen instead of only calling it seductive, intimate, or similar.",
+        "Whether the visual details are internally consistent — the described setting, lighting, scale, and style do not conflict with one another."
+      ]
+    }
+  }
+}

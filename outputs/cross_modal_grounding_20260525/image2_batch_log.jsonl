@@ -1,0 +1,1 @@
+{"case_id": "abs_004__gpt-5.4-openrouter", "status": "error", "returncode": 1, "output": "OpenRouter request failed: HTTP 403\n{\"error\":{\"message\":\"The request is prohibited due to a violation of provider Terms Of Service.\",\"code\":403,\"metadata\":{\"provider_name\":null}},\"user_id\":\"user_2rhuGmC1eJt2mYxxBh1qq1ZNoqA\"}\n"}

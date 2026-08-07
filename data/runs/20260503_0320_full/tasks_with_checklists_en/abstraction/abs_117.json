@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_117",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "knower"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea depicts a person or agent who possesses or uses knowledge, rather than merely someone who is intelligent, wise, educated, curious, or attentive.",
+        "Whether the concept is conveyed through the visual content alone, without relying on labels, captions, speech bubbles, letters, or other text-based cues to mean “knower.”",
+        "Whether the carrier points specifically to knowing as a state or role, rather than shifting to a neighboring concept such as knowledge itself, teaching, learning, searching, remembering, or information storage.",
+        "Whether the link between the image and “knower” is direct enough to read visually, rather than depending on a long chain of metaphor or symbolic interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description names a concrete visual carrier for “knower” — an actual person, scene, object, or situation that can be drawn rather than only explaining the concept in words.",
+        "Whether the core subject is specified clearly enough to sketch, including its form, pose, distinguishing features, and any immediately visible signs that make the “knower” identifiable.",
+        "Whether the composition is clearly laid out, including the setting, framing, viewpoint, and the spatial relationship between the main subject and surrounding elements.",
+        "Whether key rendering details are present, especially color, lighting, material, texture, and surface qualities, so the image can be visualized without major guesswork.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, or scene elements that would make the image hard to render coherently."
+      ]
+    }
+  }
+}

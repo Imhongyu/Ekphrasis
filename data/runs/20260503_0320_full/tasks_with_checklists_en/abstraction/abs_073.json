@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_073",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "ohm"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly communicates electrical resistance or the unit ohm, rather than a neighboring concept like electricity, current, voltage, or power.",
+        "Whether the meaning comes from the visual situation itself, rather than from adding the Ω symbol, the word ohm, or an explanatory caption inside the image.",
+        "Whether the concept is specific to a measurable resistance unit, instead of only suggesting a generic electrical object or circuit that could stand for many physics ideas.",
+        "Whether the visual analogy for resistance is direct and readable on its own, rather than requiring several steps of verbal explanation to connect it to ohm."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical carrier for \"ohm\"—a specific object, scene, or situation that can actually be drawn rather than only explaining the concept in words.",
+        "Whether the core subject is visually specified enough in form, pose, size, and distinctive features that an illustrator would not need to invent the main appearance.",
+        "Whether the composition is clear, including viewpoint, placement, scale relationships, and foreground/background arrangement, so the image layout can be rendered directly.",
+        "Whether key renderable details are given for color, lighting, material, and texture instead of relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent and do not conflict in scale, lighting, setting, or style."
+      ]
+    }
+  }
+}

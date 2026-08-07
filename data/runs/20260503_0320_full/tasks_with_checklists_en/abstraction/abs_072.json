@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_072",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "mathematics"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a genuinely mathematical structure or operation, such as pattern, proportion, symmetry, counting, transformation, or an equation-like relation, rather than just an object loosely associated with school or numbers.",
+        "Whether the concept stays specifically on mathematics and does not drift into neighboring fields like science, engineering, computing, logic, or general education without a clear mathematical core.",
+        "Whether the mathematical meaning is readable from the visual itself, without relying on text labels, captions, or an accompanying explanation to make the connection work.",
+        "Whether the connection to mathematics is direct rather than requiring several steps of metaphorical interpretation for a viewer to arrive at the intended concept.",
+        "Whether the idea avoids a purely generic math symbol or cliché prop that only signals math at a surface level, unless that symbol is meaningfully transformed to express the concept more specifically."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the abstraction is anchored in a concrete physical carrier that can actually be drawn, rather than only explaining what mathematics means symbolically.",
+        "Whether the main visual subject is clearly specified in terms of form, parts, pose or arrangement, and distinguishing features so the illustrator does not have to invent the core appearance.",
+        "Whether the spatial composition is described, including foreground, background, relative placement, framing, and viewpoint, so the image layout is legible.",
+        "Whether key renderable visual attributes are present, such as color, lighting, material, surface texture, and other concrete sensory details, instead of leaving the scene visually generic.",
+        "Whether the description is internally consistent and visually grounded, with no conflicting details and no mood words standing alone without concrete visual cues that would produce that atmosphere."
+      ]
+    }
+  }
+}

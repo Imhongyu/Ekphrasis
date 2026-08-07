@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show eye in the state of crumbled-fragmented, and create a visual idea and image description.
+
+Core Idea:
+An eye appears as a collapsed stone mosaic, with its iris and surrounding lid breaking into crumbled fragments that spill outward like a shattered architectural relief.
+
+Visual Description:
+Centered in the frame, a human eye is constructed entirely from cracked stone pieces embedded in a shallow wall surface. The upper and lower eyelids are formed from uneven slabs of pale gray limestone, their chipped edges flaking into small rubble. The iris is a circular arrangement of darker slate fragments, partially dislodged so several wedge-shaped pieces have fallen downward. At the center, the pupil is a deep black cavity ringed by dust-coated shards. Fine fissures spread from the inner corner across the surrounding stone skin, while loose debris collects beneath the eye in a rough crescent. Powdery white dust clings to the fragment edges and settles in the gaps. Hard side light strikes the stone planes, casting sharp shadows between the broken pieces and giving the eye a stark, brittle mood.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

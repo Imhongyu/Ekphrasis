@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ridicule" into a visual idea and image description.
+
+Core Idea:
+A small, kneeling human figure is tightly encircled by dozens of giant, floating theatrical masks that have elongated, jagged fingers protruding from their open mouths.
+
+Visual Description:
+In the center of a cracked, barren concrete floor, a small human figure kneels, pressing pale hands tightly over their ears. Surrounding this central figure is a dense, claustrophobic ring of giant, floating porcelain masks. The masks feature glossy, bone-white surfaces with exaggerated, asymmetrical sneers and narrowed, crescent-shaped eye holes. Protruding directly from the dark voids of the masks' open mouths are elongated, skeletal wooden fingers, their jagged, splintered tips pointing downward at the kneeling figure. Harsh, cold blue spotlights shine directly from above, casting long, sharp black shadows of the wooden fingers across the figure's hunched back and the cracked floor. The background beyond the masks fades into a heavy, pitch-black void, isolating the bright, high-contrast cluster of white porcelain, splintered wood, and the pale figure in the center.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0714",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Produce high-quality visual design solutions as required, including brand design, operational design, product-related illustrations, and more. Must be proficient in AI-generated content output, and have an interest or research in design, branding, sociology, psychology, and related fields. A portfolio is required, with 3-5 years of design work experience. Salary is 15-20k RMB per month. Must be proficient in traditional tools such as Figma, Ps, and Ai, and familiar with AIGC tools like Midjourney.",
+    "constraints": "1. Produce high-quality visual design solutions as required, including brand design, operational design, product-related illustrations, and more\n2. A portfolio is required"
+  },
+  "constraints": "1. Produce high-quality visual design solutions as required, including brand design, operational design, product-related illustrations, and more\n2. A portfolio is required",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is clearly framed as a recruitment-oriented digital product design solution for this brief, rather than drifting into a generic brand campaign or unrelated visual theme.",
+        "Whether the idea can naturally cover the full required output scope—brand design, operations design, product-related imagery, and illustrations—in one coherent concept, instead of only addressing one part.",
+        "Whether the idea preserves the hiring information in a way the visual design can support, especially the portfolio requirement, 3–5 years of experience, salary range, and tool stack such as Figma, Ps, Ai, and Midjourney.",
+        "Whether the concept is appropriate for the intended audience and usage scenario of recruiting a qualified designer, rather than communicating to a different audience or implying a mismatched role level."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the main subject, setting, composition, and any brief-required visual elements, rather than only explaining the concept or meaning.",
+        "Whether the core subject is visually specified enough to draw, with its form, pose, proportions, stance, and distinctive features made clear instead of left to the reader to invent.",
+        "Whether the spatial arrangement is clear, including framing, viewpoint, distance, and how the main elements are positioned relative to one another in the scene.",
+        "Whether the visual surface qualities are explicitly described, including color palette, lighting, and material or texture details, not just mood words or abstract adjectives.",
+        "Whether the description is internally coherent as a single image, with no conflicting cues about scale, lighting, style, or other visible properties."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:02",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_085",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_far",
+  "task_properties": {
+    "cob_item": "petri dish | woodbin",
+    "distance": "0.798243"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both the petri dish and the woodbin remain clearly recognizable in the final fused object, rather than one source object disappearing.",
+        "Whether the result reads as one unified hybrid entity, instead of two separate objects merely placed, stacked, or attached together.",
+        "Whether the woodbin contributes more than surface decoration, and instead plays a real structural or functional role in the fused object.",
+        "Whether the petri dish contributes more than a generic shape, lid, or accent, and instead plays a real structural or functional role in the fused object.",
+        "Whether the fusion is based on a meaningful structural integration of the two objects, rather than a shallow match in color, outline, or other superficial traits."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused petri-dish/woodbin object is described as a single concrete visible entity, with a clear combined form, structure, and material appearance, rather than only mentioning the two source objects separately.",
+        "Whether the description specifies the object’s key visual features in enough detail to draw it, including shape, proportions, openings, edges, surface texture, and any distinctive structural parts.",
+        "Whether the image’s spatial composition is concrete, including viewpoint, framing, placement of the fused object, and any surrounding elements or context that establish what the scene looks like.",
+        "Whether the description provides renderable visual attributes such as color, lighting, and material or texture instead of leaving these aspects vague or relying on abstract mood words."
+      ]
+    }
+  }
+}

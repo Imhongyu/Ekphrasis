@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_059",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "swelling"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows a true swelling process or state, with something becoming puffed up, bulging, or enlarged from internal pressure or fluid rather than a generic size increase.",
+        "Whether the visual carrier maps specifically to swelling instead of drifting toward related ideas like growth, inflation, enlargement, bloating, or bursting.",
+        "Whether the concept is understandable from the image alone without needing text, captions, labels, or verbal explanation.",
+        "Whether the chosen object, scene, or action preserves a concrete cause or mechanism of swelling, such as pressure, fluid buildup, irritation, or air, rather than using an unrelated symbol for change or expansion."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical carrier of swelling—a specific object, body part, surface, or scene element—and shows it visibly changing rather than only explaining the metaphor abstractly.",
+        "Whether the swollen subject is concrete enough to sketch, including what part expands, how much it bulges, and what visible deformation or protrusion appears.",
+        "Whether the image’s spatial setup is clearly described, including viewpoint, framing, relative placement, and what surrounds or supports the swollen element.",
+        "Whether enough rendering cues are given for the image to be depicted, including color, lighting, material, texture, and surface condition.",
+        "Whether the visual details remain internally consistent, without contradictions in scale, perspective, style, or lighting that would confuse the final image."
+      ]
+    }
+  }
+}

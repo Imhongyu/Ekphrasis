@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "oblivion" and "symbolism" into one unified visual idea and image description.
+
+Core Idea:
+A massive stone monolith covered in deeply carved esoteric symbols dissolves into featureless dust as it sinks into a bottomless chasm.
+
+Visual Description:
+In the center of the frame, a towering, jagged obsidian monolith leans precariously over a perfectly circular, pitch-black sinkhole. The monolith’s surface is densely covered in glowing, gold-inlaid hieroglyphs, astrological charts, and geometric sigils. At the monolith's crumbling base, the solid obsidian and the gold symbols are actively disintegrating into a plume of fine, matte-gray ash. This ash falls downward, spiraling into the absolute darkness of the sinkhole. A harsh, cold white spotlight shines directly onto the upper half of the monolith, highlighting the sharp edges of the intact carvings against a flat, charcoal-gray background. The lower half of the crumbling stone creates a hazy, blurred gradient of motion where the fragmented gold flakes fade completely into the heavy, light-absorbing gray dust.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

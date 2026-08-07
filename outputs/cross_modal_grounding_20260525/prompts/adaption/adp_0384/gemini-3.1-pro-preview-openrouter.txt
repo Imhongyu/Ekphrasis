@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.
+
+Core Idea:
+A massive climbing net scales a sheer rock cliff to create an upward pathway, with every structural intersection formed by tightly clasping human hands.
+
+Visual Description:
+A sheer, charcoal-gray granite cliff dominates the right side of the frame, towering above a barren, dust-covered canyon floor. Scaling the vertical rock face is a massive, grid-like climbing net. Instead of rope, the net consists of hundreds of bare human arms, with every intersection formed by two tightly clasping hands locking wrists. These hands feature diverse skin tones, ranging from deep mahogany to pale ivory, with rough, calloused textures. A young woman in frayed denim overalls and a faded yellow t-shirt climbs the net, her foot resting securely on one gripping hand-knot. Above her, the top cliff edge is covered in lush green grass under a bright sapphire-blue sky. Warm, golden sunlight spills over the cliff edge, illuminating the woman’s upward-looking face and the interlocking hands.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

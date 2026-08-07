@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_094",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "wisp"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to “wisp” specifically rather than drifting to a neighboring concept such as smoke, mist, fog, breath, or a ghostly presence.",
+        "Whether the visual carrier preserves the core qualities of a wisp—thin, faint, light, and insubstantial—rather than becoming a generic small object, line, or cloud.",
+        "Whether the concept is communicated by the visual content itself instead of relying on labels, captions, wordplay, or other text inside the image.",
+        "Whether the connection to “wisp” is direct and easy to read visually rather than requiring a chain of explanation or symbolic decoding."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept is embodied in a concrete visual carrier rather than explained only as an abstract metaphor or idea.",
+        "Whether the main subject is visually specified enough to draw, including its shape, scale, pose or motion, and any distinctive features.",
+        "Whether the image’s spatial composition is clear, including foreground and background, arrangement, and viewpoint or framing.",
+        "Whether key renderable details are provided, especially color, lighting, and material or texture cues, to make the image concrete.",
+        "Whether the visual details support one another without contradiction, including compatibility among lighting, atmosphere, and physical properties."
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_019",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "coral",
+    "Sample2": "flute"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads clearly as a flute despite the material change, so the target object remains identifiable.",
+        "Whether coral’s physical properties genuinely reshape the flute’s form, such as a porous, branchy, brittle, or reef-like structure affecting the body, holes, and silhouette, rather than leaving a normal flute shape with a coral-colored surface.",
+        "Whether coral is used as the actual constitutive material of the flute rather than a different marine-looking material or generic textured substitute.",
+        "Whether coral is integrated into the flute as the object’s body rather than attached as separate decorative pieces on top of an otherwise unchanged flute."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the flute-as-coral transformation is described concretely, with specific visual details about the flute’s silhouette, mouthpiece, finger holes, joints, and structure as coral rather than just calling it a coral flute.",
+        "Whether the image’s composition is specified, including framing, viewpoint, placement, and the flute’s relation to any background or surrounding elements so the scene can be laid out clearly.",
+        "Whether the material is made visually legible through surface and color cues, such as branching forms, porous texture, reef-like growth, color variation, translucency, or lighting effects that reveal the coral transformation.",
+        "Whether any mood or atmosphere is shown through visible cues rather than just stated, using elements like lighting, setting, and texture instead of abstract mood words alone.",
+        "Whether the visual details are internally consistent, so the chosen material, scale, lighting, and structural features fit together without contradictions that would make the image unclear or impossible to render."
+      ]
+    }
+  }
+}

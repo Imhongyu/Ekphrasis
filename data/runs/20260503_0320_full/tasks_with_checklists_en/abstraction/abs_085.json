@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_085",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "mysteriousness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea conveys mysteriousness itself, rather than a nearby state like fear, secrecy, suspense, or the supernatural.",
+        "Whether the visual carrier is specific enough to suggest mystery instead of collapsing into a broader idea like the unknown, ambiguity, or general intrigue.",
+        "Whether the concept can be understood from the visual alone, without captions, labels, letters, or other text.",
+        "Whether the image avoids relying on a stock symbol so generic that it could stand for many abstract ideas rather than mystery in particular.",
+        "Whether the connection between the visual and mysteriousness is direct enough to read without a long verbal explanation or multi-step metaphor."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of mysteriousness, showing an actual scene, object, or situation with visible features rather than only explaining the abstract concept.",
+        "Whether the core subject and its key visual traits are sufficiently specified, such as form, pose, size, state, or distinctive details, so an illustrator would not need to invent the main subject from scratch.",
+        "Whether the spatial composition is clearly described, including placement, framing, viewpoint, and the relationship between elements, so the image can be staged rather than merely imagined.",
+        "Whether the visual mood is built through concrete cues such as lighting, color, material, shadow, or texture, instead of relying on abstract atmosphere words alone.",
+        "Whether the details remain internally consistent, with no clashes in lighting, scale, setting, or style that would make the image hard to visualize or depict."
+      ]
+    }
+  }
+}

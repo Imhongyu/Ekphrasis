@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_013",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "chrome",
+    "Sample2": "vase"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly recognizable as a vase after the material transformation.",
+        "Whether chrome is the actual constitutive material of the vase rather than just a chrome-colored coating, paint, plating, or surface texture on an unchanged vase.",
+        "Whether chrome’s physical behavior shapes the vase’s form or structure, such as a rigid metallic shell or seamless reflective surfaces, rather than leaving the form materially unchanged.",
+        "Whether the implementation uses chrome itself rather than a generic substitute metal or mere silver-like appearance, so the specified material is faithfully represented."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the vase itself is described concretely enough to visualize its transformed form, including its silhouette, proportions, rim, neck, body, base, and any chrome-specific structural details, rather than only saying it is a chrome vase.",
+        "Whether the chrome material is rendered with specific visual cues such as mirror-like reflections, specular highlights, distorted surroundings, polished seams, dents, or a cold metallic sheen, instead of relying on vague words like shiny or metallic.",
+        "Whether the description provides enough compositional information to place the object in space, such as viewpoint, framing, orientation, scale, and whether the vase is isolated or interacting with nearby objects or a surface.",
+        "Whether lighting, color, and atmosphere are conveyed through visible cues rather than named moods, such as the direction and hardness of light, reflected colors, shadow behavior, and any environment reflected on the chrome surface.",
+        "Whether the visual details are internally consistent, so that the material finish, lighting conditions, and surface reflections do not conflict with each other or leave key parts of the image ambiguous."
+      ]
+    }
+  }
+}

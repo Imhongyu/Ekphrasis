@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0249",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create a communication plan to motivate young people aged 18-30 to take long-term action against stereotypes, requiring reinforcement of core messages at each stage of the campaign, and the plan should be cross-culturally adaptable.",
+    "constraints": "1. Core messages must be reinforced at each stage of the campaign, and the plan should be cross-culturally adaptable\n2. Create a communication plan to motivate young people aged 18-30 to take long-term action against stereotypes"
+  },
+  "constraints": "1. Core messages must be reinforced at each stage of the campaign, and the plan should be cross-culturally adaptable\n2. Create a communication plan to motivate young people aged 18-30 to take long-term action against stereotypes",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the core goal of motivating 18–30-year-olds to take sustained action against stereotypes, rather than only expressing opposition to stereotypes or raising general awareness.",
+        "Whether the idea reinforces the same core message consistently across different campaign stages and touchpoints, instead of relying on a single slogan, poster, or one-time moment to carry the whole communication.",
+        "Whether the idea is clearly built for the 18–30 youth audience in a way that fits their participation habits and action pathways, rather than targeting a broader or mismatched audience frame.",
+        "Whether the idea can work across different cultural contexts without depending on culture-specific symbols, assumptions, or locally bound references that would weaken its cross-cultural adaptability.",
+        "Whether the idea itself communicates the anti-stereotype action call directly, without needing surrounding explanation text to make the task connection clear."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject and any required focal elements are described in concrete visual terms, such as shape, pose, size, features, and other drawable characteristics rather than abstract meaning alone.",
+        "Whether the full intended image is concretely laid out as a scene, including the major elements that must appear, their spatial arrangement, framing or viewpoint, and how they relate to one another so the viewer does not have to guess the composition.",
+        "Whether the description specifies rendering-critical details such as color, lighting, material, and texture, enough for an illustrator or image model to visualize surface quality and illumination rather than just the general idea.",
+        "Whether mood or atmosphere is supported by visible cues instead of only being named, and whether the visual details remain internally consistent without contradictions in lighting, scale, setting, or style."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:44",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

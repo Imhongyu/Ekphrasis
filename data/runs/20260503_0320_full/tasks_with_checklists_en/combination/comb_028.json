@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_028",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "oblivion | symbolism",
+    "distance": "0.794735"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain recognizable in the final entity, with neither oblivion nor symbolism disappearing into the other.",
+        "Whether the result reads as one unified visual entity rather than two separate objects merely placed together, stacked, or attached.",
+        "Whether both source concepts participate in the entity’s actual structure, form, or function, instead of one being only surface decoration or a painted-on motif.",
+        "Whether the fusion is based on a meaningful conceptual or structural correspondence, rather than a shallow shared trait like color, shape, or general mood."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity is shown as one concrete, integrated object or creature rather than as two separately described source concepts or a purely abstract fusion idea.",
+        "Whether the fused entity’s form is visually specified enough to sketch, including its overall silhouette, proportions, structural parts, and any distinctive transformation features.",
+        "Whether the description gives a clear visual setup for the image, including spatial arrangement, framing or viewpoint, and how the fused entity relates to any surrounding elements.",
+        "Whether color, lighting, and material or texture are concretely described in ways that help render the image rather than being left to vague mood words."
+      ]
+    }
+  }
+}

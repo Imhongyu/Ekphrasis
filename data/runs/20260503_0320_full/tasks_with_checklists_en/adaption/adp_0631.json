@@ -1,0 +1,29 @@
+{
+  "task_id": "adp_0631",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "A 60-day business poster challenge covering 8 major themes, spanning multiple industries and design styles. New themes are announced every Monday, and participants need to create corresponding business posters to learn from each other with many designers. Specific themes include: daily necessities, green plants, digital products, drones, real estate, etc.",
+    "constraints": "1. Only graphic design works are allowed, and all materials used must be free of copyright risks.\n2. No plagiarism is allowed. Covered industries include: electronic products, real estate, daily necessities, etc., suitable for designers to quickly advance."
+  },
+  "constraints": "1. Only graphic design works are allowed, and all materials used must be free of copyright risks.\n2. No plagiarism is allowed. Covered industries include: electronic products, real estate, daily necessities, etc., suitable for designers to quickly advance.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether it still centers on a 60-day commercial poster check-in challenge with 8 major themes updated every Monday, rather than drifting into a single-poster task, brand promotion, or another type of design activity.",
+        "Whether it can naturally cover multiple industry themes such as electronics, real estate, daily necessities, greenery, and drones, while supporting theme rotation without requiring a complete redesign of the overall concept for each topic.",
+        "Whether it clearly serves designers' learning, exchange, and rapid skill-improvement goals, reflecting the practice-oriented nature of a check-in challenge instead of only presenting a generic commercial poster concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the element that most needs concrete presentation in the brief is translated into a clearly visible image component rather than described only by meaning or symbolism.",
+        "Whether the response specifies the overall composition of the image, including subject placement, framing, viewpoint, scale, and spatial relationships among the main elements.",
+        "Whether the response provides enough renderable visual detail, such as form or pose, color palette, lighting, and material or texture cues, for an illustrator or text-to-image model to begin without inventing major details.",
+        "Whether any mood or atmosphere is conveyed through visible cues rather than merely named, and whether the described visual details remain mutually consistent."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:55",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

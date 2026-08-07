@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_001",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "meaninglessness | nobody",
+    "distance": "0.715742"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea produces one unified entity rather than two separate symbols, figures, or scenes placed together.",
+        "Whether both source concepts—meaninglessness and nobody—remain recognizable in the fused result instead of one disappearing into the other.",
+        "Whether neither source is reduced to a mere decoration, texture, backdrop, or label while the other does all the conceptual work.",
+        "Whether the fusion is based on a meaningful structural, functional, or formal relationship between the two concepts rather than only on a shallow shared trait like emptiness, absence, or blankness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is rendered as a concrete, drawable object with specific form, structure, and material qualities, rather than only describing \"meaninglessness\" and \"nobody\" as separate ideas or abstract concepts.",
+        "Whether the description supplies enough spatial and compositional detail, such as viewpoint, framing, scale, placement, and the relationship between the fused entity and its surroundings, for an illustrator to stage the image.",
+        "Whether the visual design includes concrete color, lighting, and texture cues instead of leaving the image's palette, illumination, or surface feel undefined.",
+        "Whether any intended mood or atmosphere is supported by visible scene details rather than merely asserted with abstract emotional labels.",
+        "Whether the description is internally consistent, with no clashes in scale, style, material, or lighting that would make the fused image hard to render as a single coherent scene."
+      ]
+    }
+  }
+}

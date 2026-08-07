@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_016",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "boasting"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly points to boasting specifically, rather than a nearby concept like pride, confidence, arrogance, or simple celebration.",
+        "Whether the visual includes self-display or self-advertising behavior toward others, since boasting usually involves showing off to an audience.",
+        "Whether the concept of exaggeration or inflated self-importance is built into the image itself, not just implied by someone’s success or status.",
+        "Whether the idea can be understood as boasting without relying on text, captions, labels, or verbal explanation.",
+        "Whether the chosen visual carrier is specific enough to boasting, rather than a generic symbol of achievement, wealth, or positivity that could fit many different concepts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of boasting is expressed through a concrete visual carrier, with an actual scene, object, or situation shown rather than only explaining the meaning in words.",
+        "Whether the core subject is visually specific enough to draw, with clear form, pose, proportions, gestures, and standout features.",
+        "Whether the composition is concretely laid out, including setting, viewpoint, framing, and the relative placement of the main elements.",
+        "Whether key rendering cues are present, such as color, lighting, material, texture, and other surface details.",
+        "Whether the description is internally consistent as an image, with visual details that do not conflict or make the scene impossible to depict."
+      ]
+    }
+  }
+}

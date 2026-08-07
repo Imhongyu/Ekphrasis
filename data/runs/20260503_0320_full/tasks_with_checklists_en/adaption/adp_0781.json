@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0781",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "According to the specific requirements of the public interest topic, create from the graphic category. The work needs to revolve around social welfare issues (such as environmental protection, education, health, cultural preservation, etc.), conveying public interest values through creative visual expression. The work is required to have a sense of social responsibility, be able to resonate with the audience, and promote awareness and change of social issues.",
+    "constraints": "1. The work must strictly comply with the Advertising Law and relevant laws and regulations"
+  },
+  "constraints": "1. The work must strictly comply with the Advertising Law and relevant laws and regulations",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly serves a clear public interest issue and aims at a specific social value shift, such as awareness raising, behavior advocacy, or attitude change, rather than only naming a benevolent theme or staying at a generic positive-energy level.",
+        "Whether the visual logic itself communicates the public interest proposition, for example by revealing a social problem, showing cause-and-effect, or guiding audience action, instead of depending mainly on supporting text or external explanation.",
+        "Whether the idea is well suited to a public-facing flat graphic / exhibition & public art context, with broad communicability and the potential to evoke public resonance rather than feeling niche, private, or brand-centered.",
+        "Whether the proposal appears compatible with relevant legal and regulatory requirements, including the Advertising Law and related laws, by avoiding risky claims, misleading messaging, prohibited content, or rights-infringing elements."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the core image directly visible in concrete terms, naming the main subject and what the whole intended image looks like rather than explaining the idea abstractly.",
+        "Whether the description gives enough visual detail for execution of the main scene, including the subject’s form or pose, the spatial composition or viewpoint, and the placement and relationship of major elements.",
+        "Whether the description specifies the key visual properties that define the image, such as color palette, lighting, material or texture, and other surface qualities.",
+        "Whether the atmosphere is shown through visual cues rather than merely named, using concrete lighting, setting, and object details instead of relying on labels like dramatic or eerie alone.",
+        "Whether the visual details are internally consistent and mutually compatible, so the subject, setting, scale, style, lighting, and other elements do not contradict each other or force the reader to resolve conflicts."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:16",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show pelican in the state of erosion-worn, and create a visual idea and image description.
+
+Core Idea:
+The pelican's weathered, erosion-worn state is metaphorically linked to a worn, vintage globe, emphasizing the impact of time on both the natural and man-made worlds.
+
+Visual Description:
+A worn, vintage globe lies cracked on a rocky beach, partially buried in the sand. The pelican stands atop the globe, its feathers ruffled by the sea breeze. The pelican's once-vibrant plumage is now dulled by a layer of sand and salt, its beak worn from years of foraging. The globe's surface is etched with faint lines, like the wrinkles on a well-traveled face. The cracked surface reflects the dull blue of the overcast sky above. In the distance, the ocean stretches out, its waves gently lapping at the shore.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

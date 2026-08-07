@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0407",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design dual IP characters, incorporating regional elements, highlighting a friendly, professional, and lively visual style. Includes IP character creative concept, draft design, revision and optimization, finalization, production of standard three-view drawings and basic expressions and actions, compilation of a complete IP visual specification manual. Delivery period is 90 days after contract signing, budget is 600,000 yuan.",
+    "constraints": "1. Design dual IP characters, incorporating regional elements\n2. Highlight a friendly, professional, and lively visual style"
+  },
+  "constraints": "1. Design dual IP characters, incorporating regional elements\n2. Highlight a friendly, professional, and lively visual style",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept truly functions as a dual-IP system, with two distinct but coordinated characters and clear roles, rather than two unrelated mascots or a single character repeated twice.",
+        "Whether regional elements are embedded into the characters’ core identity and recognizability, rather than appearing as superficial local symbols or decorations.",
+        "Whether the design supports a public-interest communication tone that is friendly, professional, and lively for a broad audience, rather than leaning too far toward pure entertainment, overly formal authority, or niche humor.",
+        "Whether the design can be systematically expanded into a complete IP package, including standard three-view sheets, basic expressions and actions, and a coherent visual guideline manual, rather than remaining a one-off illustration."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image—including the main subject, required brief elements, and overall scene—so a reader can picture what should be drawn rather than only understand the concept.",
+        "Whether the core subject is visually specified in enough detail—such as form, pose, proportions, distinctive features, and surface qualities—so the viewer does not have to invent the subject’s appearance.",
+        "Whether the composition is clearly described—including spatial layout, framing, viewpoint, and the relative placement of major elements—so the image’s structure can be rendered without guesswork.",
+        "Whether the description provides concrete visual grounds for color, lighting, material or texture, and atmosphere, and keeps these details internally consistent rather than relying on vague mood words or mutually incompatible cues."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:55",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

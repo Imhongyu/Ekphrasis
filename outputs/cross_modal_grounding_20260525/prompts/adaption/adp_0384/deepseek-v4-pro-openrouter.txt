@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.
+
+Core Idea:
+A suspended, frayed rope is being continuously spliced and reinforced by numerous smaller, vibrant threads extending from a dense surrounding network of helping hands, lifting a heavy stone weight from a dark void.
+
+Visual Description:
+A thick, frayed rope descends from the top edge, its lower end knotted around a large, cracked gray stone that hangs over an inky black void. The rope’s lower section is worn and pale beige. At its midpoint, dozens of slender, multicolored threads—crimson, saffron, teal, and emerald—wrap tightly around the frayed strands, each thread pulled taut. These threads radiate outward to the silhouetted hands of a diverse crowd encircling the rope. The hands have varied warm brown and olive skin tones, their fingers gripping the threads with visible tension in the knuckles. The stone’s rough, pitted surface catches a soft, warm light from the threads, while the surrounding void remains a deep, unlit charcoal black, making the spliced rope the sole illuminated structure.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

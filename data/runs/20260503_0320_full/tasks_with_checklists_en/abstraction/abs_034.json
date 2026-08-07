@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_034",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "synchronization"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows at least two distinct elements becoming aligned in timing, phase, or state, rather than only one object moving in a regular way.",
+        "Whether it communicates specifically synchronization rather than a broader or neighboring idea like coordination, cooperation, or simple repetition.",
+        "Whether the concept is understandable from the visual scene itself, without depending on text labels, captions, arrows, or naming cues inside the image.",
+        "Whether the connection to synchronization is direct and immediate, rather than requiring a multi-step metaphor or verbal explanation to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of synchronization by specifying an actual scene, object, or situation to visualize rather than only abstractly explaining the concept.",
+        "Whether the core visual subject is sufficiently specified to draw, including its form, state, pose, or key features so the main object or scene does not need to be invented.",
+        "Whether the composition is visually clear, with enough information about spatial arrangement, relative positions, framing, or viewpoint to show how the synchronized elements appear together.",
+        "Whether the description includes concrete rendering cues such as color, lighting, material, texture, or surface qualities instead of relying mainly on abstract mood words or rhetorical language.",
+        "Whether the visual details are internally consistent, with no conflicting cues about scale, timing, lighting, or style that would make the image hard to render as a single coherent scene."
+      ]
+    }
+  }
+}

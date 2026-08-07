@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_051",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "ideality | tennis ball",
+    "distance": "0.826229"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as one unified fused entity rather than two separate things simply placed together or attached.",
+        "Whether both source concepts—ideality and tennis ball—remain recognizable and jointly present in the result instead of one disappearing or dominating completely.",
+        "Whether the fusion is structural or functional, combining the sources through form, role, or internal logic rather than merely decorating a tennis ball with ideality-themed cues.",
+        "Whether the connection between ideality and tennis ball is meaningful rather than superficial, going beyond shared roundness, color, or “perfect ball” symbolism."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused ideality + tennis ball entity is shown as one concrete visual object, with its merged form described directly rather than only naming the two source concepts separately.",
+        "Whether the core subject’s visible shape and structure are specific enough to draw, including its proportions, surface features, and the way the fusion is physically embodied.",
+        "Whether the image composition is clear, including viewpoint, framing, and the spatial relationship between the fused object and any surrounding elements.",
+        "Whether the description provides concrete visual cues for color, material or texture, and lighting, instead of relying on abstract mood words or purely decorative language."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Design and build the 2026 West Plaza Slow Flash Block for Taiyuan Mixc. The core task is to plan and execute the overall West Plaza Slow Flash Block with the theme 'WEST PARK 7.0'. The scope of services includes theme creative planning, KV design, theme atmosphere area creation, material production, transportation, on-site installation, and recycling. Qualification requirements: at least 2 signed or completed art installation projects in the past 2 years.
+
+Core Idea:
+A levitating, transparent, partially fragmented glass dome suspended above a lush green park.
+
+Visual Description:
+The static image captures a close-up view of the levitating glass dome, suspended approximately 5 meters above the lush green grass of the park. The dome's transparent surface reflects the surrounding foliage, creating a sense of depth and fusion with the environment. The glass is partially fragmented, with a few shards broken off and scattered around the base. The park's lush green grass and vibrant flowers are visible beneath the dome, with a few scattered leaves and petals caught in the air, as if suspended by an invisible force. The overall mood is one of serenity and ethereal wonder, with the dome's gentle curves and the surrounding foliage creating a sense of harmony and balance.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

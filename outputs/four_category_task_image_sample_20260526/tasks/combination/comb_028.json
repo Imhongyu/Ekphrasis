@@ -1,0 +1,14 @@
+{
+  "sample_index": 4,
+  "task_id": "comb_028",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "brief": "Fuse the concepts or objects \"oblivion\" and \"symbolism\" into one unified visual idea and image description.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/combination/comb_028__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/combination/comb_028__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/combination/comb_028/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/combination/comb_028/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

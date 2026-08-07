@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "hatefulness" into a visual idea and image description.
+
+Core Idea:
+A broken, antique music box is depicted with its lid shattered, and a single, twisted note protruding from the mangled mechanism.
+
+Visual Description:
+The music box lies on a worn, wooden floor, with splintered wood chips scattered around it. The box's once-luxurious, gold-plated exterior is now scratched and tarnished. A jagged shard of glass from the shattered lid pierces the air, reflecting faint, dusty light. The twisted note, now a distorted, silver sliver, appears to be pulled from the box's mangled interior. In the background, a faded, Victorian-era-style wallpaper with a subtle, floral pattern is visible, adding to the sense of nostalgia and decay.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

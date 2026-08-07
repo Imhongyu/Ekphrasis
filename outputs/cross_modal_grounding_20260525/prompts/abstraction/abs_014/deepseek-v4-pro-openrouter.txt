@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ridicule" into a visual idea and image description.
+
+Core Idea:
+A single pristine apple on a stark pedestal is being slowly peeled by a gleaming surgical scalpel held by a white-gloved hand, the curling skin revealing a bruised, worm-eaten core.
+
+Visual Description:
+A single glossy red apple sits centered on a cold, smooth concrete pedestal. A pristine white cotton-gloved hand enters the frame from the right, its thumb and forefinger delicately pinching the flat, polished steel handle of a surgical scalpel. The scalpel’s blade is precisely hooked under a thin ribbon of the apple’s bright red skin, which spirals downward in a perfect, unbroken curl. Where the skin is stripped away, the exposed flesh is not creamy white but a mottled, soft brown mush, punctured by a dark, jagged cavity from which a single small, pale worm emerges. The discarded peel hangs in mid-air, still connected, a flawless scarlet coil contrasting with the decay it reveals. A single drop of viscous brown juice slowly trails down the pedestal’s front edge.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

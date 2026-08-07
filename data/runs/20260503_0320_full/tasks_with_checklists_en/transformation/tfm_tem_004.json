@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_004",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "hollowed-out",
+    "Sample2": "sarcophagus"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly recognizable as a sarcophagus despite the transformation.",
+        "Whether the concept shows a real hollowed-out interior or emptied volume rather than only surface aging marks such as cracks, dust, or rust.",
+        "Whether the sarcophagus’s overall structure has been reshaped by the hollowing process instead of remaining basically intact with only cosmetic damage.",
+        "Whether the concept reads as the sarcophagus in the state of being hollowed out rather than as a generic old or damaged sarcophagus or a before-and-after story."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the sarcophagus in its hollowed-out state is shown concretely as the main subject, with clear visual cues of the empty interior, removed contents, eroded cavity, or collapsed sections rather than only being described abstractly.",
+        "Whether the transformed form is visually specific enough to draw, including shape, proportions, opening or cavity geometry, edge condition, lid-to-base relationship, and any cracks, missing chunks, or carved-away areas that define the hollowed-out state.",
+        "Whether the description provides enough visual composition information, such as viewpoint, framing, scale, and the sarcophagus’s placement in space, so the image layout is not left to the illustrator’s invention.",
+        "Whether material, surface, color, and lighting cues are concrete and renderable, for example stone type, weathering, dust, discoloration, shadows inside the hollow, and other visible details that make the transformed object legible."
+      ]
+    }
+  }
+}

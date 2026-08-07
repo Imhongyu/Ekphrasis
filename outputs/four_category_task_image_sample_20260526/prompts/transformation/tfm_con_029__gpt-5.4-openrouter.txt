@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place scarf in the context of pressure_bomb_cathedral and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A scarf becomes a cathedral pressure bomb, its wrapped fabric body swollen into a vaulted shell while tassels, seams, and folds harden into architectural ribs, fuses, and loaded chambers.
+
+Visual Description:
+At the center of the frame, a monumental bomb-shaped cathedral is constructed entirely from scarf material. The main body is wrapped in deep crimson wool with tightly wound horizontal bands, and its rounded surface bulges like inflated cloth under strain. Pointed Gothic arches are formed from stiffened folds of charcoal cashmere, running along the sides as structural buttresses. A rose window appears as an embroidered circular medallion stitched with gold thread near the front. The bomb’s metal nose is replaced by a knotted scarf tip, twisted into a conical spire. Along the rear, long tasseled fringes extend outward like a fuse bundle, each strand taut and slightly frayed. Small chapel domes emerge from layered silk pleats, and narrow seam lines trace the fabric like pressure cracks across the cathedral shell.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

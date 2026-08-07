@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity.
+
+Core Idea:
+A fractured mirror reflecting diverse male figures in motion, symbolizing the breaking of rigid masculinity norms through fragmented self-expression and fluid identity.
+
+Visual Description:
+A shattered mirror lies on the floor, its jagged pieces reflecting a group of men of varying ages, ethnicities, and body types. Some pieces show them in motion—running, dancing, laughing—while others capture them in stillness. The colors are muted with pops of bold red and electric blue. The lighting is soft and diffused, casting gentle shadows. The texture of the mirror is cracked and uneven, with some fragments glowing faintly. The mood is dynamic and inclusive, with each reflection conveying a different emotion: confidence, vulnerability, joy, and strength.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

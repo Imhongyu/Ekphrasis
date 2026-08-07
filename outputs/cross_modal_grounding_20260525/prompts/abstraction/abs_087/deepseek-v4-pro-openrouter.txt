@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "terseness" into a visual idea and image description.
+
+Core Idea:
+A single, tightly closed acorn rests alone on an infinite, featureless plain, its sealed shell holding an entire unspoken world within its compact form.
+
+Visual Description:
+On an immense, uniformly white plain stretching seamlessly to the horizon, a solitary acorn sits exactly at the center. The acorn’s dark, matte-brown cap bears a rough texture of minute overlapping scales, while the smooth, slightly glossy nut transitions to a faint auburn near its base. A hairline seam curves tightly around its equator where the cap grips the nut without any gap, the closure visibly absolute. The nut reflects a single, crisp pinpoint of light from its polished surface. No other objects, marks, or shadows disturb the plain’s sterile, studio-like perfection—only a barely perceptible, soft grey halo connects the acorn to the ground. The light is diffuse and directionless, enveloping the scene in a hushed, suspended stillness. The acorn’s compact form projects a taut, self-contained completeness, its tightly sealed cap radiating an aura of intense, withheld entirety.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

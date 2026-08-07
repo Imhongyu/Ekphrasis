@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0186",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport, including the design of the commercial orientation map and visual presentation of the signage system, with an annual budget of 120,000 RMB. The service period is from contract signing to project completion. Joint bids are not accepted, and a commitment letter regarding no copyright disputes must be provided.",
+    "constraints": "1. A commitment letter regarding no copyright disputes must be provided.\n2. Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport."
+  },
+  "constraints": "1. A commitment letter regarding no copyright disputes must be provided.\n2. Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly serves the task of designing a commercial map and signage visual system for Capital Airport, rather than drifting into a generic airport poster, brand image, or decorative graphic.",
+        "Whether the concept truly supports commercial guidance and location-finding behavior in the airport, helping users quickly understand where shops and commercial points are, rather than only naming the commercial theme.",
+        "Whether the idea can be consistently extended into both the map and the signage system as one coherent visual language, instead of working only for a single map, single sign, or isolated display.",
+        "Whether the proposal is compatible with the brief’s copyright and originality requirements, using rights-cleared visual elements and avoiding questionable third-party assets."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the central visual subject and any brief-required elements are described concretely enough to picture their form, pose, features, and appearance without the reader having to invent major details.",
+        "Whether the image’s composition is specified in visual terms, including framing, viewpoint, placement of elements, scale relationships, and what sits in the foreground, middle ground, and background.",
+        "Whether the description gives concrete renderable cues for color, lighting, material, and texture, rather than leaving these aspects implied or purely emotional.",
+        "Whether the visual details are internally consistent, with no contradictions in scale, lighting, setting, style, or other image-defining features."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

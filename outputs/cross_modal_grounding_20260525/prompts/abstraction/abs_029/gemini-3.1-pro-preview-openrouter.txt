@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "conglomeration" into a visual idea and image description.
+
+Core Idea:
+A massive, irregular spherical mass composed of wildly disparate elements—including brick houses, brass gears, coral reefs, and steel girders—fused together into a single object.
+
+Visual Description:
+In the center of a stark white background floats a dense, irregular spherical mass. The top left quadrant of the sphere consists of a Victorian brick house featuring peeling charcoal-grey paint and cracked glass windows. Protruding from the house’s chimney are interlaced, oxidized-green copper pipes that meld into a cluster of bright pink, porous brain coral. Below the coral, massive, oil-stained iron gears interlock with the exposed, splintered oak roots of a leafless tree. The right side of the mass is a chaotic entanglement of twisted, silver steel girders, shattered terracotta roof tiles, and a glossy, cherry-red vintage car chassis. A harsh, top-down white spotlight casts sharp, deep black shadows across the various textures of the sphere, highlighting the physical seams where the brick, metal, wood, and coral cement into one unified block.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

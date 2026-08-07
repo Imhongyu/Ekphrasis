@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0341",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design flat advertising-style posters, including seasonal posters that combine solar terms, festivals, hot topics, and throat symptom scenarios, as well as product promotional posters that align with product features. Styles may include hand-drawn, illustration, comic, etc., with no more than 6 pieces in a series. Photography posters must document real application scenarios of Sanjin Xiguashuang products, clearly convey the core theme, reflect brand image or product function, ensure authenticity, and avoid excessive fabrication.",
+    "constraints": "1. All works must incorporate the Sanjin Xiguashuang brand logo and product packaging.\n2. False advertising is prohibited.\n3. Must not violate the Advertising Law or the Regulations on the Administration of Drug Advertisements."
+  },
+  "constraints": "1. All works must incorporate the Sanjin Xiguashuang brand logo and product packaging.\n2. False advertising is prohibited.\n3. Must not violate the Advertising Law or the Regulations on the Administration of Drug Advertisements.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly serves the brief’s core communication goal by connecting solar terms, festivals, hot topics, or throat symptom scenarios with Xiguashuang’s educational and product functions, rather than using those themes only as surface decoration.",
+        "Whether the idea fits the allowed poster direction and format, clearly reading as a seasonal poster, product promotional poster, or real application scenario photography poster, while keeping the series within 6 pieces and staying within the intended communication type.",
+        "Whether the Sanjin Xiguashuang brand logo and product packaging are integrated into the visual itself as explicit elements, rather than appearing only in text descriptions.",
+        "Whether the concept stays within factual and legal boundaries, avoiding false advertising, exaggerated efficacy claims, and wording or implications that conflict with the Advertising Law or the Regulations on the Administration of Drug Advertisements.",
+        "Whether a photography-based concept presents a real and credible usage scenario with believable product application and clear theme delivery, instead of an over-staged or fictional scene."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core subject is described in concrete visual terms, including its form, key features, pose or action, scale, and other details a viewer would actually see rather than only abstract meaning or mood.",
+        "Whether the image’s composition is specified clearly enough, including framing, viewpoint, spatial layout, relative placement of elements, and what dominates the scene.",
+        "Whether color, lighting, and material or texture are concretely presented, such as a specific palette, light source, shadow quality, surface finish, or tactile qualities that make the image drawable.",
+        "Whether the entire intended image is covered, not just the concept, so that all brief-required visual elements are present in text and no major parts are left for the reader or model to invent.",
+        "Whether the description is internally consistent as a visual scene, with no contradictions in scale, lighting, style, setting, or other depicted details that would make the image hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:56",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

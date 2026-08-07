@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_049",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "consolidation"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual shows multiple separate elements being brought together into one integrated whole, rather than merely appearing side by side.",
+        "Whether the idea conveys consolidation specifically rather than a nearby concept such as simple collection, teamwork, organization, unity, or storage.",
+        "Whether the consolidation meaning is understandable from the visual alone, without captions, labels, arrows, or other text.",
+        "Whether the link between the concrete image and the abstract idea is direct, rather than relying on a long chain of symbolic or verbal interpretation.",
+        "Whether the concept suggests reduction of fragmentation, duplication, or separation into a stronger or more coherent form, rather than mere addition or growth."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of consolidation, showing the actual scene, object, or situation rather than only explaining the idea in words.",
+        "Whether the main subject is visually specific enough to draw, including its form, size, state, pose or action, and key features.",
+        "Whether the composition is clearly described, including spatial arrangement, foreground and background, viewpoint, and how the elements are grouped or brought together.",
+        "Whether the renderable visual cues are sufficiently specified, such as color palette, lighting, material, and texture, instead of relying only on abstract mood words.",
+        "Whether the visual details are internally consistent, with no conflicts in lighting, setting, scale, or object state."
+      ]
+    }
+  }
+}

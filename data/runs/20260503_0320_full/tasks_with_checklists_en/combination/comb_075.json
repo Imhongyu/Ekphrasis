@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_075",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "flipper | humerus",
+    "distance": "0.769134"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both the flipper and the humerus remain individually recognizable in the final entity instead of one disappearing entirely.",
+        "Whether the two sources are genuinely fused into one unified structure rather than merely placed side by side, stacked, or attached as separate parts.",
+        "Whether the humerus plays a real structural or functional role in the fused form rather than being hidden, ornamental, or only faintly implied.",
+        "Whether the combination reflects a meaningful anatomical correspondence between the flipper and the humerus beyond superficial similarity."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused flipper-humerus entity itself is described concretely enough to visualize, rather than only mentioning the two source objects separately",
+        "Whether the core shape and structural details of the fused object are specified, including proportions, contours, joints, and attachment points",
+        "Whether the visual composition is clear, including how the fused entity is framed, oriented, positioned in space, and related to any surrounding elements",
+        "Whether material, color, and surface qualities of the fused entity are concretely given, rather than relying on vague mood words or abstract descriptors",
+        "Whether the description’s visual details are internally consistent, with shape, scale, material, and lighting cues fitting together without contradiction"
+      ]
+    }
+  }
+}

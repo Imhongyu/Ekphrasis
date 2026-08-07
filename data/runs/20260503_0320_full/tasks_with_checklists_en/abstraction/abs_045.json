@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_045",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "recombination"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows components coming from distinct sources and being brought together into one visual system, rather than as a single blended mass.",
+        "Whether the image suggests reassembly, reshuffling, or exchange of existing parts—the “re-” in recombination—rather than ordinary merging, mixing, or cooperation.",
+        "Whether the concept can be understood from the visual alone, without relying on labels, arrows, captions, or other explanatory text to identify what is being recombined.",
+        "Whether the idea stays specific to recombination instead of drifting toward a neighboring concept such as fusion, hybridization, repair, or reproduction."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description shows the actual physical carrier of “recombination” as a concrete scene, object, or situation, rather than only explaining the concept in words.",
+        "Whether the core subject and its parts are visually specified enough to draw, including form, size, pose, structure, and how separate elements are combined.",
+        "Whether the image composition is concrete, including viewpoint, framing, spatial arrangement, and relationships between elements, so the scene is immediately visualizable.",
+        "Whether color, lighting, material, and texture are given in concrete visual terms instead of being left vague or described only through mood words.",
+        "Whether the description avoids internal visual conflicts and decorative abstraction, so the stated details work together as one clear, renderable image."
+      ]
+    }
+  }
+}

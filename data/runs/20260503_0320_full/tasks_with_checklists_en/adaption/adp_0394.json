@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0394",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Chongqing Mixc 11th Anniversary IP Scene and Activities, procurement includes IP recommendations that match the trendy luxury tone of the North District, entrance packaging, IP ICON, IP pain street transformation, and indoor extensions, etc. The bid deadline is July 28, 2025.",
+    "constraints": "1. Chongqing Mixc 11th Anniversary IP Scene and Activities\n2. Entrance Packaging"
+  },
+  "constraints": "1. Chongqing Mixc 11th Anniversary IP Scene and Activities\n2. Entrance Packaging",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept is genuinely built around the \"Chongqing MixC 11th Anniversary\" IP scenes and event activities, rather than staying at the level of generic festive visuals, a single photo spot, or a theme unrelated to the anniversary.",
+        "Whether \"entrance packaging\" is designed as one of the core focal points and is directly reflected in the main visual and spatial route, rather than being mentioned only in text without real entrance-level execution.",
+        "Whether the proposal fits the north district's trendy-luxury tone and commercial customer context of Chongqing MixC, rather than leaning toward overly childlike, low-end, purely artistic, or otherwise mismatched directions.",
+        "Whether the required key deliverables—IP presentation, IP ICON, IP street transformation, and indoor extensions—are all covered, with a clear integrated relationship among them rather than only one isolated element."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual concept is rendered as a concrete whole image, with subject, setting, and the brief’s most important visual element described clearly enough to start drawing without inventing major details.",
+        "Whether the composition is visually specified, including framing, viewpoint, placement, scale relationships, and spatial arrangement of key elements.",
+        "Whether the description gives enough visual rendering detail, including color palette, lighting, and material or texture cues, to guide the look of the image.",
+        "Whether the mood is conveyed through visible cues rather than only named, using scene details, light, color, and form instead of abstract labels.",
+        "Whether the description is internally consistent and imageable, with no conflicting visual details and no ornate or meaning-heavy wording that fails to add visible information."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:47",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Design the visual scheme for the commercial map and signage system of Beijing Capital International Airport, including the design of the commercial orientation map and visual presentation of the signage system, with an annual budget of 120,000 RMB. The service period is from contract signing to project completion. Joint bids are not accepted, and a commitment letter regarding no copyright disputes must be provided.
+
+Core Idea:
+A continuous, folded ribbon resembling intersecting flight paths acts as the structural foundation for the airport's commercial map and freestanding signage pillars.
+
+Visual Description:
+In a high-ceilinged airport terminal with polished white marble floors, a freestanding signage kiosk stands at a central intersection. The kiosk is built from a continuous, folded metallic silver ribbon twisting upward from the floor. Embedded within the ribbon's central loop is a frosted glass panel displaying the commercial orientation map. This map features glowing amber and cyan LED nodes marking retail zones, connected by thin, backlit white lines. Above the map, the silver ribbon extends into a sleek cantilevered arm holding a brushed aluminum directional sign. The sign displays tactile, raised black typography and sharp directional arrows. Cool, diffused daylight from a distant skylight catches the curved, reflective edges of the metallic ribbon, while the warm amber glow of the LED nodes softly illuminates the surrounding white marble floor.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_003",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "velvet",
+    "Sample2": "top hat"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a top hat, with its essential crown-and-brim structure recognizable despite the material change.",
+        "Whether velvet is treated as the hat's actual constitutive material rather than as a surface print, coating, or applied texture on a different base.",
+        "Whether the top hat's form reflects velvet's physical behavior, such as softness, plush pile, drape, and subtle weight, instead of keeping a rigid, non-velvety structure.",
+        "Whether the design avoids substituting a different material for velvet or using velvet only as a decorative add-on, trim, or patch instead of rebuilding the hat from it."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed top hat is described concretely enough to visualize its shape and velvet-specific surface changes, including the brim, crown, folds, softness, pile, and how velvet alters the hat’s silhouette or edges.",
+        "Whether the description provides enough material cues to make the velvet visually renderable, such as nap, matte sheen, light-catching highlights, texture direction, or plush softness, rather than naming velvet only.",
+        "Whether the image composition is specified clearly enough, including viewpoint, framing, the hat’s position in the scene, and any relevant spatial relationships to other elements.",
+        "Whether the description includes concrete visual details for color, lighting, and surface appearance so an illustrator can infer how the hat should look under the light instead of relying on abstract mood words.",
+        "Whether the visual details are internally consistent, with the hat’s material, lighting, texture, and form working together without contradictory or incompatible render cues."
+      ]
+    }
+  }
+}

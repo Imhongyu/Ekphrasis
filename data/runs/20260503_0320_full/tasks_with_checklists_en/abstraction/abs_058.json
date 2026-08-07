@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_058",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "shedding"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows an entity actively casting off an outer layer, covering, or part, so the core action is clearly shedding rather than just having something separate nearby.",
+        "Whether it reads as shedding specifically and not as a neighboring concept like peeling, breaking, falling, or molting into a different state.",
+        "Whether it avoids collapsing into a broader parent idea such as loss, change, decay, or transformation, keeping the notion of discarded material coming off a source central.",
+        "Whether the meaning can be understood from the visual alone, without text labels, symbols, or verbal explanation.",
+        "Whether the relationship between the source and what is shed is visually direct enough that the from-this-comes-off-that connection is immediate rather than forced."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of \"shedding\" as an actual person, animal, object, surface, or scene where something is visibly coming off, falling away, peeling, or being cast off, rather than only explaining the concept in words.",
+        "Whether the core subject is visually specified enough to draw, including its form, pose or state, scale, and the exact way the shedding happens, instead of leaving the main object or figure too generic.",
+        "Whether the image’s composition and spatial arrangement are clear, such as what is in the foreground and background, where the shedding occurs, the viewpoint, and the relative placement of key elements.",
+        "Whether the description includes concrete visual cues for color, light, material, and texture so the image can be rendered distinctly, not just described with abstract mood words.",
+        "Whether the visual details are internally consistent and mutually compatible, with no contradictions in lighting, material behavior, scale, or scene logic that would make the image hard to visualize."
+      ]
+    }
+  }
+}

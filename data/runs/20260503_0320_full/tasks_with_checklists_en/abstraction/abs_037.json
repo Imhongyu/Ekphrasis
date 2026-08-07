@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_037",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "gateway"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual shows a true threshold or entry point that mediates passage from one space or state to another, rather than just a nearby object like a door, arch, tunnel, or bridge.",
+        "Whether the visual keeps the meaning specific to “gateway,” instead of drifting into a broader idea such as access, transition, connection, opportunity, or travel in general.",
+        "Whether the concept can be understood from the visual alone, without needing text, labels, arrows, or explanation inside or outside the image.",
+        "Whether the link between the visual carrier and “gateway” is direct and single-step, rather than depending on a chain of symbolic reasoning or a forced metaphor."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “gateway” as an actual scene, object, or situation, rather than only explaining the metaphor or concept behind it.",
+        "Whether the central subject is visually specified enough to draw, including its form, structure, pose or orientation, scale, and any key identifying features.",
+        "Whether the composition is clear, with enough information about framing, viewpoint, spatial arrangement, and how the main elements relate to each other.",
+        "Whether the image includes concrete visual cues for color, lighting, and material or texture, instead of leaving those aspects vague or purely implied.",
+        "Whether the description is internally consistent, with no conflicting visual details about time, lighting, scale, style, or scene conditions."
+      ]
+    }
+  }
+}

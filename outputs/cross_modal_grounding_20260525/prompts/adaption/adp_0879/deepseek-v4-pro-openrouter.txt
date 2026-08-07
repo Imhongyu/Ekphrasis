@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual archive system for science-themed exhibitions, designing a grid structure inspired by scientific cataloging archives and field research, and develop a systematic classification and annotation visual language. Emphasize the integration of science and art.
+
+Core Idea:
+A monumental wooden specimen cabinet with a grid of open drawers contains field-collected natural artifacts and annotated scientific illustrations, forming a systematic visual archive that fuses raw discovery with crafted taxonomy.
+
+Visual Description:
+A towering wooden cabinet of drawers stands with many drawers pulled forward at varying depths; each drawer is internally divided into a regular grid of compartments. Compartments hold pinned insects with tiny handwritten labels, pressed botanical specimens on yellowed paper, and mineral samples resting on numbered cards. Some compartments display ink-and-watercolor illustrations of specimens, annotated with Latin names and collection dates. Hand-drawn grid lines and marginal measurements are visible on cream-colored compartment liners. A worn field notebook lies open in the lowest drawer, its pages covered in pencil sketches and geographic coordinates. Thin metal label holders frame each compartment, engraved with systematic codes. The wood grain is pronounced and darkened by handling; parchment surfaces show subtle foxing. A brass magnifying glass rests diagonally across one drawer edge.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

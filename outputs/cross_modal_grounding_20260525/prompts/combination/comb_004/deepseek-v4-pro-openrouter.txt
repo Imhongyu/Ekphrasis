@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "inclusion" and "subculture" into one unified visual idea and image description.
+
+Core Idea:
+A leather-gloved punk hand gently opens a weathered brick wall to reveal a living terrarium of delicate moss and ferns nestled within its core.
+
+Visual Description:
+A close-up frame centers on a cracked brick wall. A hand wearing a black leather glove with silver pyramid studs on the knuckles pulls back a loose brick like a door. The glove’s texture is scuffed and worn. Inside the dark cavity, a miniature ecosystem thrives: vivid emerald cushion moss clings to the inner brick surfaces, tiny unfurling ferns glow a bright chartreuse, and a single, fragile white mushroom stands among them. A small, iridescent beetle rests on the moss. Dust motes float in the shaft of warm, golden light that illuminates the hidden garden, contrasting the hard, cool grey of the surrounding brickwork and the metallic glint of the glove’s hardware.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

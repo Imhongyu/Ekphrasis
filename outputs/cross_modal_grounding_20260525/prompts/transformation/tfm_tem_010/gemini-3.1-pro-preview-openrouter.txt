@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show tape recorder in the state of pressure-pressed, and create a visual idea and image description.
+
+Core Idea:
+A vintage tape recorder is crushed into a dense, accordion-like pancake beneath a massive iron anvil, causing its magnetic tape to violently explode outward.
+
+Visual Description:
+In the center of the frame, a silver vintage tape recorder sits violently flattened into a warped, two-inch-thick metallic pancake between a scarred gray concrete floor and a massive, descending rusted iron anvil. The tape recorder's shattered black plastic casing splinters outward, while its silver speaker grilles bulge and buckle into jagged metallic waves. From the crushed central cassette deck, a chaotic, tangled explosion of glossy black magnetic tape erupts outward in tight, looping spirals. The heavy rusted iron anvil presses directly onto the tape recorder's top edge, bending the chrome carrying handle into a sharp V-shape. Sharp, high-contrast white spotlights reflect off the glossy black magnetic tape and the warped silver chrome details, casting harsh, elongated black shadows across the rough, dust-covered gray concrete floor.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

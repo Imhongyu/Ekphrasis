@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_063",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "chart | schoolbook",
+    "distance": "0.734240"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the chart and the schoolbook are fused into one single object with a shared structure, rather than merely placed next to, on top of, or inside each other.",
+        "Whether both source objects remain clearly recognizable in the result, so that neither the chart nor the schoolbook is lost or overwhelmed by the other.",
+        "Whether the chart’s informational or graphical function is genuinely integrated into the schoolbook’s form or use, instead of one source being reduced to decoration or surface patterning.",
+        "Whether the fusion is based on a meaningful structural correspondence between chart elements and schoolbook elements, rather than only superficial shared traits like color, shape, or an educational theme."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused chart-schoolbook entity is described as a single concrete object, with its combined form, structure, and material qualities actually shown rather than only naming the chart and the schoolbook separately.",
+        "Whether the composition is visually specified, including framing, viewpoint, placement, and the relative arrangement of parts so an illustrator can set up the scene.",
+        "Whether key renderable details are concretely provided, such as color, lighting, surface texture, and other material cues that guide drawing or image generation.",
+        "Whether the description relies on concrete visual language instead of abstract or evaluative wording, describing what can be seen rather than what the idea means or feels like.",
+        "Whether the visual description is internally consistent, with scale, style, lighting, and object features that do not contradict one another or leave the fused image ambiguous."
+      ]
+    }
+  }
+}

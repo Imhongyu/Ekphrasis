@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_064",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "insolvency"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image directly communicates insolvency as an inability to cover debts or obligations, rather than just general hardship, emptiness, or loss.",
+        "Whether the concept stays specific to insolvency instead of drifting into a neighboring idea like poverty, bankruptcy in the legal sense, or simple financial stress.",
+        "Whether the viewer can infer the meaning from the visual alone, without needing any text, labels, spoken explanation, or symbolic naming.",
+        "Whether the visual relationship is concrete and immediate enough that it reads as assets being insufficient for liabilities, rather than requiring several interpretive steps or a loose metaphor."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents insolvency through a concrete visual carrier such as a scene, object, or situation that can be drawn directly rather than explained only in words.",
+        "Whether the core subject and its visible state are sufficiently specified, including what the main object, person, or place looks like, its form, pose, condition, and distinguishing features.",
+        "Whether the image includes enough compositional detail to be visualized directly, such as spatial arrangement, viewpoint, framing, and the relative placement of major elements.",
+        "Whether the description supplies concrete visual cues for color, light, material, or texture so the image has an observable appearance rather than only an abstract mood.",
+        "Whether the visual details are internally consistent, with lighting, setting, scale, and style able to coexist in one image without contradiction."
+      ]
+    }
+  }
+}

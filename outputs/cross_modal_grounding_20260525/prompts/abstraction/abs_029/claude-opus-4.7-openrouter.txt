@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "conglomeration" into a visual idea and image description.
+
+Core Idea:
+A massive spherical boulder hovers above a cracked desert plain, formed from hundreds of mismatched objects—teacups, gears, books, antlers, doorknobs, coins—fused together into one dense orb.
+
+Visual Description:
+A single colossal sphere, roughly three meters wide, floats one meter above a cracked beige desert floor. The sphere is densely packed with mismatched objects fused at their edges: porcelain teacups with hairline cracks, brass gears tinted green with patina, leather-bound books with gilded spines, pale curling antlers, tarnished silver doorknobs, copper coins, a rusted bicycle wheel, knotted ropes, ivory dominoes, and a violin missing its strings. The objects interlock seamlessly, leaving no gaps. Warm amber sunlight rakes across the sphere from the left, casting a long elliptical shadow on the cracked earth below. The sky behind is a flat, dusty teal, cloudless. A few loose feathers and brass keys hover in the air around the sphere, suspended mid-drift. The overall mood is solemn and weighty.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

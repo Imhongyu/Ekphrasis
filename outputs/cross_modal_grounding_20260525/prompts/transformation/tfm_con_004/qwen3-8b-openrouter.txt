@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place hammock in the context of swimming_hole and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A hammock suspended between two boulders above a swimming hole, transformed into a natural raft that cradles the water's surface, symbolizing rest and immersion in a serene environment.
+
+Visual Description:
+A weathered hammock, its woven fabric faded to a sandy beige, hangs between two moss-covered boulders. The fabric sags slightly, creating a gentle curve that mirrors the arc of the water's surface below. The swimming hole glints with a cool, clear blue, reflecting the sky and surrounding trees. Sunlight filters through the canopy, casting dappled light on the hammock and the water. The boulders are rough and dark, with streaks of green moss. A few leaves drift on the water's surface, and a small ripple forms where a rock has just fallen in. The atmosphere is calm and still, with a soft, diffused glow.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

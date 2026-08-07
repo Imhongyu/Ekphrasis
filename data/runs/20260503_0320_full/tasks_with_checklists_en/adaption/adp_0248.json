@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0248",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign, aiming to inspire young people aged 15-25 to actively participate in anti-racial discrimination actions, emphasizing the importance of individuals actively opposing stereotypes in daily life. The plan needs to have cross-regional applicability.",
+    "constraints": "1. Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign\n2. The plan needs to have cross-regional applicability"
+  },
+  "constraints": "1. Create a public relations communication plan to support UNESCO's anti-racial discrimination campaign\n2. The plan needs to have cross-regional applicability",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly supports UNESCO’s anti-racism campaign rather than shifting into a broader theme such as general equality, diversity, or tolerance.",
+        "Whether the idea is genuinely designed for 15–25-year-olds in its communication style and participation format rather than using a different audience or a purely institutional tone.",
+        "Whether the idea makes individual daily action against stereotypes a core part of the concept rather than relying only on abstract awareness, moral slogans, or top-down advocacy.",
+        "Whether the idea functions as a public-relations communication plan that can mobilize participation and spread across channels rather than serving only as a one-off visual or isolated message.",
+        "Whether the idea remains cross-regionally applicable and avoids dependence on a single country’s politics, local events, language quirks, or culture-specific symbols that would limit reuse elsewhere."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea describes the intended image concretely enough that a capable illustrator could start drawing it, rather than only explaining the concept or mood.",
+        "Whether the core visual subject is specified with enough detail—such as form, pose, proportions, distinctive features, or materials—that the reader does not have to invent the main appearance.",
+        "Whether the description clearly presents the whole image composition, including spatial arrangement, framing, viewpoint, and the relationship among major elements, instead of leaving the scene layout vague.",
+        "Whether the idea concretely covers the key visual rendering factors—color palette, lighting, texture or material, and atmosphere-building cues—so the image can be visualized without guesswork.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, style, or other depicted elements that would prevent a coherent image from being formed."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:49",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

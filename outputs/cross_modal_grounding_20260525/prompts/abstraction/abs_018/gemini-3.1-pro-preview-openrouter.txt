@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "empowerment" into a visual idea and image description.
+
+Core Idea:
+A fragile glass chess pawn stands on a board, actively sprouting heavy metallic armor plating while casting the massive shadow of a queen.
+
+Visual Description:
+In the center of a scratched wooden chessboard, a small chess pawn made of transparent, fragile glass stands upright. From the base of the glass pawn, thick plates of brushed steel armor are visibly growing and wrapping around its delicate curves, locking together with sharp, mechanical joints. The pawn is illuminated by a harsh, low-angled spotlight from the left, which projects a long, stretched shadow onto the wooden squares to the right. This shadow does not match the pawn; it forms the distinct, towering silhouette of a chess queen wearing a spiked crown. The background is completely swallowed in pitch-black shadow, isolating the wooden board. Tiny shards of fractured glass rest on the board around the pawn's base, physically pushed outward by the actively expanding steel armor.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

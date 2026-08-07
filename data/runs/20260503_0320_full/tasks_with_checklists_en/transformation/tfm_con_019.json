@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_019",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "atom_shell_citadel",
+    "Sample2": "javelin"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the javelin’s form, scale, material, or function is genuinely altered by the atom_shell_citadel context, rather than merely being placed inside it unchanged.",
+        "Whether the result reflects the context’s own logic or constraints—such as shell-like enclosure, fortress function, atomic scale, or unusual physical rules—so the javelin is actively rewritten by the setting.",
+        "Whether the concept still reads as a javelin at its core, instead of becoming a wholly different object that only borrows the context’s style.",
+        "Whether the transformation remains centered on the javelin itself, rather than quietly replacing it with a native atom_shell_citadel object or a generic sci-fi structure."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the javelin itself—the object reshaped by the atom_shell_citadel context—is described in concrete visual terms, including its shape, altered parts, materials, and any new physical features, rather than only as a symbol or idea.",
+        "Whether the relationship between the javelin and the atom_shell_citadel setting is visually explicit, such as how it is embedded in, fused with, armored by, or structurally reworked into the citadel, so an illustrator can place it in the scene without guessing.",
+        "Whether the description provides enough composition and spatial information to picture the scene clearly, including scale, viewpoint or framing, and the arrangement of the javelin relative to surrounding citadel-like forms.",
+        "Whether key renderable surface details are specified, such as color, lighting, material, and texture, so the image can be drawn with a clear look rather than relying on vague mood words.",
+        "Whether the visual details are internally consistent across the javelin and atom-shell/citadel elements, with no clashes in scale, material, style, or lighting that would make the image difficult to realize."
+      ]
+    }
+  }
+}

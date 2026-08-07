@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_027",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "undersea_methane_plume",
+    "Sample2": "closet"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads as a closet after contextual transformation, rather than being replaced by a different undersea-native object.",
+        "Whether the closet is meaningfully altered by undersea conditions such as pressure, buoyancy, salinity, or lack of air, instead of remaining an ordinary land closet placed underwater.",
+        "Whether methane-plume-specific properties like escaping gas, bubbling, venting, or turbulence are driving the transformation rather than generic underwater conditions alone.",
+        "Whether the closet’s function or operation is redefined by the undersea methane plume context, such as storage, sealing, access, or floating behavior adapted to that environment."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely shows the closet as the main object transformed by the undersea methane plume, with visible changes to its shape, surface, doors, shelves, damage, bubbling, or deformation rather than abstract mention only.",
+        "Whether the spatial composition is clearly described, including the closet’s position relative to the plume, seafloor, water column, nearby objects, and any relevant framing or viewpoint.",
+        "Whether the image is given enough visual rendering detail, such as color palette, underwater lighting, material texture, transparency, corrosion, sediment, and bubble effects, so an illustrator could begin drawing without inventing major details.",
+        "Whether the prose builds the scene through concrete visual cues instead of mood words alone, showing the undersea methane environment through visible phenomena rather than only labeling it with atmosphere terms.",
+        "Whether the described visual details are mutually consistent, with the closet’s condition, underwater effects, scale, and lighting all aligning with one another and with the methane-plume setting."
+      ]
+    }
+  }
+}

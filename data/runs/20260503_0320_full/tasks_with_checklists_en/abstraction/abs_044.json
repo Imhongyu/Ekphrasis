@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_044",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "reassessment"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows an existing judgment, choice, or opinion being revisited rather than a first-time evaluation or generic thinking.",
+        "Whether the image makes clear that the change comes from a new comparison, evidence, or perspective instead of merely showing hesitation, uncertainty, or indecision.",
+        "Whether the concept stays specific to reassessment and does not drift into nearby ideas like regret, correction, second chances, or ordinary review.",
+        "Whether the visual meaning is understandable on its own without depending on captions, labels, arrows, or other text to explain that reassessment is happening."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of “reassessment” is shown concretely as an actual scene, object, or situation, rather than only being explained as a metaphor or abstract concept.",
+        "Whether the main visual subject is specified in enough detail—its form, state, pose, size, or key features—that an illustrator would not need to invent the core appearance.",
+        "Whether the composition is clear, including what is placed where, the viewpoint or framing, and the spatial relationship between the main elements.",
+        "Whether the image includes concrete rendering details such as color, lighting, and material or texture, instead of relying only on vague mood words.",
+        "Whether the described visual details are internally consistent and compatible, without contradictions in scene, scale, time of day, or lighting."
+      ]
+    }
+  }
+}

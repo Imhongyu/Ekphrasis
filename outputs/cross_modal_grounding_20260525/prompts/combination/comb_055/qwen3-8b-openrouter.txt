@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "steeliness" and "ironing board" into one unified visual idea and image description.
+
+Core Idea:
+A steely surface transforms into an ironing board, embodying the rigid, unyielding nature of metal through the act of pressing and smoothing.
+
+Visual Description:
+A large, metallic gray ironing board made of polished steel, its surface smooth and reflective. The board is placed on a dark wooden base with a subtle grain texture. A white cloth is draped over the board, slightly wrinkled, with faint steam rising from it. The lighting is soft and even, casting a cool blue glow on the steel surface, while the wooden base has a warm amber tone. A single iron, also made of steel, sits beside the board, its handle polished and its sole slightly warm to the touch. The overall mood is precise and controlled.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

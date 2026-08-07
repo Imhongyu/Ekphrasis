@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_024",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "subatomic_vacuum_lane",
+    "Sample2": "pencil sharpener"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the transformed object still reads as a pencil sharpener, rather than becoming an unrelated micro-device, particle tool, or abstract mechanism.",
+        "Whether the subatomic vacuum context actually reshapes how it exists or works, such as through extreme scale, near-empty space, quantum-like behavior, or altered sharpening mechanics, instead of leaving the sharpener’s normal design essentially intact.",
+        "Whether the lane aspect is integrated into the object’s function or behavior, so it operates within a guided passage or flow system rather than simply sitting in a sci-fi setting.",
+        "Whether the concept remains dependent on the original pencil sharpener identity instead of being replaced by a context-native object like a particle conduit, accelerator part, or vacuum apparatus."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the pencil sharpener is rendered with concrete visual details, including its shape, scale, parts, material, and any visible transformation caused by the subatomic_vacuum_lane context, rather than being mentioned only as a concept.",
+        "Whether the surrounding subatomic_vacuum_lane is visually staged in relation to the object, including placement, perspective, boundaries, and how the sharpener sits within or interacts with the lane, so the composition can actually be drawn.",
+        "Whether the description supplies renderable color, lighting, and texture or material cues for both the sharpener and the environment, instead of leaving the image visually generic.",
+        "Whether the image logic is internally consistent, including scale, physics, and style, so the final picture can be visualized without guessing.",
+        "Whether any mood or atmosphere is communicated through concrete visual cues rather than only abstract labels such as eerie, cool, or futuristic."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show eye in the state of crumbled-fragmented, and create a visual idea and image description.
+
+Core Idea:
+A hyperrealistic human eye is reimagined as a fragile, glazed ceramic orb, its surface fragmenting into jagged shards that peel away, revealing an empty interior.
+
+Visual Description:
+The eye, shaped from ivory-white porcelain, sits centered against a deep charcoal void. Fine black fracture lines spiderweb across the sclera and sweep over the cornea, mimicking blood vessels but now as cracks. The iris is a muted blue glaze, its color fractured into tessellated shards, some lifting off the surface. A crescent-shaped porcelain sliver, as thin as an eyelid, is peeling away from the brow area, frozen midair. The pupil is a jagged, bottomless black hole where ceramic has crumbled completely, exposing a shadowed hollow. Soft, cold light skims the raised edges of the cracks, giving them a sharp, tactile glisten. The surrounding skin is a seamless porcelain plane, now riddled with micro-fissures, and a few detached flakes hover in the darkness as if suspended by an invisible force.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0639",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design a 40th anniversary logo for Loose Plastics, Inc. Add a tagline to the existing logo, retain the original design, remove the ISO number, and ensure the style balances elegance, boldness, fun, and professionalism. Support multiple languages. Deadline: May 25, 2025.",
+    "constraints": "1. This is a typical logo upgrade/iteration project, emphasizing creative optimization while maintaining brand continuity."
+  },
+  "constraints": "1. This is a typical logo upgrade/iteration project, emphasizing creative optimization while maintaining brand continuity.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea keeps the existing Loose Plastics logo recognizable and treats this as an anniversary upgrade rather than a replacement identity.",
+        "Whether the idea explicitly adds the 40th-anniversary slogan and removes the ISO number as required.",
+        "Whether the concept can support multilingual use in the logo treatment instead of assuming a single-language-only solution or language-specific decoration.",
+        "Whether the idea stays focused on a brand-appropriate anniversary logo use case rather than drifting into a broader campaign graphic, poster, or unrelated celebration concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the entire intended image concrete enough to visualize, including the main subject, its form or pose, key surrounding elements, and the overall scene as a drawable picture rather than an abstract concept.",
+        "Whether the spatial composition is clearly specified, including framing, viewpoint, relative placement, scale relationships, foreground, midground, background, and the arrangement of the main elements in the image.",
+        "Whether the visual rendering details are sufficiently concrete, including color palette, lighting, material or texture, and other appearance cues that would let an illustrator start drawing without inventing major details.",
+        "Whether the description builds mood through visible cues rather than merely naming it, using concrete scene details that create the atmosphere instead of relying on abstract or evaluative words.",
+        "Whether the visual details are internally consistent and non-contradictory so the subject, setting, lighting, scale, and style can all coexist in one plausible image."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:54",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

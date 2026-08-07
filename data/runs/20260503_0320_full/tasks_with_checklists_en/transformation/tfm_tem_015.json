@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_015",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "rust-corroded",
+    "Sample2": "tape"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the tape is still clearly recognizable as tape despite the temporal change, rather than becoming an unrelated rusted object.",
+        "Whether the rust-corroded state changes the tape’s actual structure or material behavior, such as stiffening, flaking, perforating, fused buildup, or partial loss of its strip-like form, rather than just adding a rusty look on top.",
+        "Whether the concept communicates corrosion as the specific temporal state of the tape instead of merely showing generic oldness, dirtiness, or another kind of aging.",
+        "Whether the tape is presented in a final rust-corroded condition rather than as a before-and-after sequence or a story about the tape becoming rusty over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the tape’s rust-corroded transformed state is shown concretely, with visible shape changes, edge damage, tearing, stiffening, flaking rust, pitting, or other structural changes.",
+        "Whether the description gives enough visual detail to draw the tape without guessing, including its form, proportions, key features, and distinctive parts rather than only a vague idea of “rusty tape.”",
+        "Whether the spatial presentation is specified, including framing, viewpoint, placement, orientation, and how the tape relates to surrounding space or other elements.",
+        "Whether color, material, texture, and lighting are concretely described, including rusty tones, metallic corrosion, roughness, grime, shadowing, and highlights that support convincing rendering.",
+        "Whether the visual details are internally consistent and imageable, with no conflicting cues about the tape’s state, appearance, or environment, and without relying on mood words that are not grounded in visible features."
+      ]
+    }
+  }
+}

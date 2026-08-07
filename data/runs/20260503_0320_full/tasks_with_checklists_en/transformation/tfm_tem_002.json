@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_002",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "frozen-in-time",
+    "Sample2": "dynamite"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the transformed object remains identifiable as dynamite through its core cues, rather than becoming an unrecognizable abstract object or unrelated frozen material.",
+        "Whether the frozen-in-time state meaningfully changes the dynamite’s structure or constitution, instead of only adding surface frost, ice, cracks, or color shifts to an otherwise unchanged stick.",
+        "Whether the concept conveys temporal arrest of the dynamite itself at a specific moment or action state, rather than just implying cold, old, or another generic temporal condition.",
+        "Whether the concept presents a single frozen moment as the final state, rather than a before-and-after sequence, timeline, or story about dynamite across time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the dynamite’s frozen-in-time condition is described concretely enough to visualize its exact form, surface, and altered structural condition, including the sticks, fuse, casing, edges, cracks, residue, or other visible changes.",
+        "Whether the temporal state is shown through specific visible cues on the dynamite itself, rather than only being named, such as halted motion, suspended debris, paused sparks, frost- or ice-like immobilization, or other concrete evidence of being frozen in time.",
+        "Whether the description provides clear visual composition details, such as framing, viewpoint, scale, placement in the scene, and the dynamite’s relation to surrounding elements.",
+        "Whether color, lighting, and material or texture are specified in imageable terms, including the dynamite’s surface finish, shadowing, highlights, corrosion, dust, ice, smoke, or other renderable visual qualities.",
+        "Whether the visual details are internally consistent, especially whether the frozen-time cues, object condition, and lighting or material descriptions can coexist without contradiction."
+      ]
+    }
+  }
+}

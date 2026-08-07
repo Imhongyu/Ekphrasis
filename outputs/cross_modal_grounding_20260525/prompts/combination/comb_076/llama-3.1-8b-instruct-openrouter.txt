@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "north" and "thunderstorm" into one unified visual idea and image description.
+
+Core Idea:
+A lone, weathered compass pierces dark clouds, its needle twisted into a jagged lightning bolt shape, linking navigation and the stormy north.
+
+Visual Description:
+The image features a worn, stainless steel compass with a twisted, jagged needle that forms a lightning bolt shape. The compass body is partially submerged in a turbulent, dark grey cloud, with water droplets clinging to its surface. The cloud mass surrounds the compass, with strands of cloud stretching out like wisps of steam. In the background, a faint, pale blue sky is visible, with a few scattered, white clouds. The compass's metal surface is weathered, with scratches and scuffs visible on its surface. The overall mood is intense and dynamic, with the twisted needle and stormy clouds conveying a sense of power and turmoil.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

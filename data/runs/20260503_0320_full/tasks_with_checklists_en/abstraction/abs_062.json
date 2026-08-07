@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_062",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "impossibility"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows something that cannot actually happen or coexist, rather than something that is merely difficult, blocked, unlucky, or unsuccessful.",
+        "Whether the concept is understandable from the visual content alone, without needing text, labels, captions, or spoken explanation.",
+        "Whether the main visual carrier is specific to impossibility, instead of a generic symbol for failure, danger, limitation, or contradiction.",
+        "Whether the link to impossibility is direct and immediate, rather than requiring a chain of metaphorical interpretation or multiple reasoning steps."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the impossibility concept is conveyed through a clearly described physical carrier that an illustrator could depict, rather than only an explanation of what impossibility means.",
+        "Whether the core subject is visually specific enough to sketch, including its form, pose or state, proportions, and distinctive features.",
+        "Whether the composition is concretely laid out, with enough information about spatial arrangement, framing, viewpoint, and relative positions to make the image drawable.",
+        "Whether the description supplies concrete rendering cues such as color, lighting, material, and texture through visible details rather than abstract mood words alone.",
+        "Whether the visual details are internally consistent, with no contradictions in scale, lighting, setting, or style that would prevent the image from being rendered coherently."
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show eye in the state of crumbled-fragmented, and create a visual idea and image description.
+
+Core Idea:
+A shattered mirror reflects a fragmented eye.
+
+Visual Description:
+A cracked mirror lies on a dark surface, its shards scattered in a radial pattern. One shard reveals a half-open eye in silver-gray, with irises split into jagged pieces. The eye’s whites are cracked, exposing faint veins of blue. A single tear-shaped droplet hangs from the lower lid, reflecting a distorted version of the eye. The shards around it are dark, with faint cracks revealing glimpses of the background—dusty, shadowy, and blurred. Some fragments are jagged and sharp, others smooth and reflective, creating a contrast in texture and light. The overall mood is fractured and eerie.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

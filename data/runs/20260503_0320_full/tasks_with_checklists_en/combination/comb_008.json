@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_008",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "approximation | repression",
+    "distance": "0.715895"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both approximation and repression remain recognizable in the final entity, rather than one source disappearing or becoming too abstract to identify.",
+        "Whether the two sources are truly fused into one unified object, instead of being merely placed side by side, stacked, or otherwise combined without merging.",
+        "Whether each source contributes to the entity's structure, function, or form in a meaningful way, rather than one source serving only as decoration, texture, or surface styling.",
+        "Whether the fusion depends on a substantive conceptual or structural correspondence between approximation and repression, rather than a shallow shared trait or loose thematic association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely enough to visualize, with its overall shape, structure, and material qualities specified rather than only the two source objects being described separately or abstractly.",
+        "Whether the description gives enough visual detail to draw the object without guessing, including key proportions, pose or orientation, surface details, and distinctive parts that define its silhouette.",
+        "Whether the composition is visually clear, with the framing, viewpoint, scale, and spatial relationship between the fused entity and any surrounding elements stated instead of left implicit.",
+        "Whether color, lighting, and texture are concretely presented, identifying the visible palette, light source or effects, and surface treatment rather than relying on vague mood words.",
+        "Whether the visual details are internally consistent and non-contradictory, so the fusion, material, scale, and lighting all belong to the same drawable image and do not conflict with one another."
+      ]
+    }
+  }
+}

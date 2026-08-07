@@ -1,0 +1,14 @@
+{
+  "sample_index": 9,
+  "task_id": "tfm_tem_012",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "brief": "Complete the state transformation task: show nightstand in the state of chipped-and-cracked, and create a visual idea and image description.",
+  "image_model": "gpt-5.4-openrouter",
+  "image_path": "images/transformation/tfm_tem_012__gpt-5.4-openrouter.png",
+  "prompt_path": "prompts/transformation/tfm_tem_012__gpt-5.4-openrouter.txt",
+  "source_task_index": "outputs/cross_modal_grounding_20260525/selected_tasks.json",
+  "source_image_path": "outputs/poe_image_batch_nano_banana_full_20260525/transformation/tfm_tem_012/gpt-5.4-openrouter.png",
+  "source_prompt_path": "outputs/cross_modal_grounding_20260525/prompts/transformation/tfm_tem_012/gpt-5.4-openrouter.txt",
+  "random_seed": 20260526
+}

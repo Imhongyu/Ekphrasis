@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "ceasefire" into a visual idea and image description.
+
+Core Idea:
+A suspended clock face with broken hands and a shattered glass orb above it.
+
+Visual Description:
+A broken clock face lies on a dark surface, its hands frozen mid-swing, with shattered glass fragments floating above it. The glass orb, once whole, is now cracked and dimly glowing from within. A thin, translucent thread connects the orb to the clock's center, pulsing faintly with a soft blue light. The fragments around the orb are coated in a fine, silvery dust, catching the light in tiny prisms. The background is a deep, shadowy void with faint, ghostly outlines of figures in the distance. The overall mood is eerie and still, with a subtle tension in the air.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

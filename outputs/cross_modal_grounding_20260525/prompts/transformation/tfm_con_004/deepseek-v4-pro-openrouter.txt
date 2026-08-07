@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place hammock in the context of swimming_hole and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A hammock is woven from thick, living vines spanning a waterfall-fed pool, its net submerged just beneath the crystal water's surface to cradle floating swimmers.
+
+Visual Description:
+The visual field is filled by a wide, emerald swimming hole enclosed by dark, wet rock walls. A broad waterfall cascades down the back wall, its white foam churning the turquoise water. Stretched horizontally across the entire pool is a hammock, but its bed is uniquely constructed from intertwined, finger-thick green vines and broad leaves with visible veins, still attached to the mossy banks on either side. The vine hammock dips a few inches below the water’s surface, creating a submerged, undulating net. Two people lie within this watery cradle, their relaxed bodies partially submerged so only their faces, chests, and knees break the surface tension, surrounded by drifting yellow wildflowers. Sunbeams pierce the canopy above, projecting shifting, bright caustic lines onto the submerged vine lattice and the smooth, pale stones on the sandy pool floor below.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

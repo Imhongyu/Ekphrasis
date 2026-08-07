@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_096",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "eyesore"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea communicates something unpleasant or offensive to look at directly, without needing text, narration, or a label to identify it as an eyesore.",
+        "Whether the idea stays on the target concept \"eyesore\" specifically, rather than drifting into nearby concepts like general ugliness, messiness, damage, disgust, or inconvenience.",
+        "Whether the image gives a clear visual carrier of visual blight or ugliness instead of only a vague bad thing that could fit many abstract negatives.",
+        "Whether the connection to \"eyesore\" is immediately readable from the scene itself, rather than requiring multiple steps of metaphorical or verbal explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of the eyesore as an actual scene, object, or situation that can be drawn.",
+        "Whether the core subject is specified clearly enough to sketch, including its shape, condition, placement, and defining features.",
+        "Whether the composition is concrete and readable, with a clear spatial arrangement, viewpoint, framing, and relation between the eyesore and its surroundings.",
+        "Whether key rendering details such as color, lighting, material, and texture are included so the image can be directly painted or generated.",
+        "Whether the visual details are internally consistent and non-contradictory in scale, lighting, mood, and style."
+      ]
+    }
+  }
+}

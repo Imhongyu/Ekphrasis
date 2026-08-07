@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_090",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "delicacy"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea communicates delicacy itself, rather than drifting toward a neighboring idea like fragility, gentleness, elegance, or innocence.",
+        "Whether the chosen visual carrier is specific enough to delicacy, instead of only signaling a broader category like softness, smallness, lightness, or fineness.",
+        "Whether the concept can be understood from the image alone, without needing labels, captions, text, or verbal explanation to identify delicacy.",
+        "Whether the connection between the visual and delicacy is direct and immediate, rather than requiring a multi-step metaphor or interpretive chain to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of delicacy is shown through a concrete physical carrier—an actual object, scene, or situation that can be drawn—rather than only as an abstract idea or metaphor.",
+        "Whether the central subject is visually specific enough to picture, including its form, size, pose or state, and any defining features.",
+        "Whether the composition is clearly laid out, with enough information about framing, viewpoint, spatial arrangement, and the relationships between elements to indicate what the image looks like.",
+        "Whether the description gives concrete visual cues for color, lighting, and material or texture instead of relying on mood words alone.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, or setting that would make the image impossible or ambiguous to depict."
+      ]
+    }
+  }
+}

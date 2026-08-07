@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0090",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Design a complete visual identity system and packaging for the Beautiful Days brand, conveying a positive attitude towards life.",
+    "constraints": "1. Need to convey a positive attitude towards life\n2. Design a complete visual identity system and packaging for the Beautiful Days brand"
+  },
+  "constraints": "1. Need to convey a positive attitude towards life\n2. Design a complete visual identity system and packaging for the Beautiful Days brand",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is built around Beautiful Days as a distinct brand system, so the brand can be recognized consistently across applications rather than looking like a generic positive-lifestyle visual.",
+        "Whether the concept can support a complete visual identity system and packaging design as a unified framework, instead of only solving one isolated deliverable such as a logo, poster, or single package.",
+        "Whether the visual language genuinely communicates a positive attitude toward life at the concept level, rather than only relying on superficial cheerful symbols, colors, or decorative motifs.",
+        "Whether the idea is practically usable for commercial packaging, with clear brand and application logic that can carry product information and maintain consistency, rather than functioning only as an abstract artistic image."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the entire intended image concretely, including the main subject, its visible form, the spatial composition, and how the key elements are arranged so an illustrator or model could start rendering it.",
+        "Whether the description specifies the image’s physical look in enough detail, such as color palette, lighting conditions, materials, textures, surface quality, and other concrete visual attributes that make the scene drawable.",
+        "Whether the description uses imageable visual language rather than mostly abstract or evaluative wording, showing what is seen instead of mainly describing the concept as beautiful, powerful, symbolic, or otherwise interpretive.",
+        "Whether the visual details are internally consistent and mutually compatible, so the lighting, setting, scale, style, and object properties do not contradict one another or force the reader to invent how they fit together."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

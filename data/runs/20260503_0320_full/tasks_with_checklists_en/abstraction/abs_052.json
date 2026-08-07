@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_052",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "interruption"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows an ongoing action, flow, conversation, or process being cut off, paused, or diverted, rather than just a static broken or damaged object.",
+        "Whether the interruption is understandable from the visual alone, without relying on text, labels, arrows, or explanation to tell the viewer what is being interrupted.",
+        "Whether the idea reads specifically as interruption rather than a neighboring concept such as delay, obstruction, damage, chaos, or conflict.",
+        "Whether the visual contains a clear point of intrusion or cutoff that breaks continuity, instead of only showing general fragmentation or incompleteness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept’s physical carrier is concretely shown as a specific scene, object, or situation that visibly conveys interruption, rather than only explaining the metaphor or meaning in words.",
+        "Whether the main subject is visually specified enough to draw, including its form, posture or state, scale, and any key distinguishing features, instead of leaving the core subject to the reader’s imagination.",
+        "Whether the composition is clearly described, including the spatial arrangement, framing, viewpoint, and what is happening at the moment of interruption.",
+        "Whether color, lighting, and material or texture are concretely indicated so the image can be rendered with visible surface and atmosphere details.",
+        "Whether the description creates a visual mood through observable cues and remains internally consistent, avoiding vague emotional labels, decorative language, or conflicting scene details."
+      ]
+    }
+  }
+}

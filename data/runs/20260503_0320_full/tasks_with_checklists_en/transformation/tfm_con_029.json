@@ -1,0 +1,30 @@
+{
+  "task_id": "tfm_con_029",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "pressure_bomb_cathedral",
+    "Sample2": "scarf"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads as a scarf after transformation, rather than losing its source identity.",
+        "Whether the pressure_bomb_cathedral context rewrites the scarf’s form, function, material, scale, or behavior instead of leaving it basically unchanged.",
+        "Whether the scarf is integrated into the context’s logic of pressure, explosive force, sacred architecture, enclosed space, ritual function, or structural tension rather than simply being placed there as decoration.",
+        "Whether the transformation does not silently replace the scarf with a different object that already belongs to the context, such as an architectural, religious, or explosive component.",
+        "Whether the transformation reflects the combined character of the full pressure/bomb/cathedral hybrid context rather than responding to only one part of it in isolation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the scarf—the object being transformed by the pressure_bomb_cathedral context—is described in concrete visual terms, including its altered shape, structure, or surface details, rather than only being mentioned as a general symbol or idea.",
+        "Whether the description gives enough visual information to picture the scene’s composition, such as where the scarf sits relative to the cathedral, what surrounds it, and how the viewer is meant to see it.",
+        "Whether the idea specifies key renderable attributes like color, material, texture, and lighting, so the image can be visually constructed without the illustrator having to invent those details.",
+        "Whether the scene’s atmosphere is supported by observable visual cues—such as pressure effects, damage, crowding, compression, or architectural stress—instead of only naming a mood like tense or eerie.",
+        "Whether all described visual details are mutually consistent, with no conflicts in scale, form, lighting, or setting that would make the image hard to depict."
+      ]
+    }
+  }
+}

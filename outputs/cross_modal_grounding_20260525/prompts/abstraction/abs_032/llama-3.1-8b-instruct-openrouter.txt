@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "negotiation" into a visual idea and image description.
+
+Core Idea:
+A fragile glass sculpture of two interlocking pieces, suspended in mid-air, represents the delicate balance and connection in negotiation.
+
+Visual Description:
+The glass sculpture is transparent with a slight blue tint, with two distinct shapes: a larger, smooth oval and a smaller, more angular triangle. The oval is positioned slightly above the triangle, and the two pieces are connected at their centers, forming a thin, fragile-looking joint. The sculpture is suspended from a thin, black wire that is almost invisible against a stark, white background. The wire is not visible at the point of connection, creating a sense of the sculpture floating in mid-air.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

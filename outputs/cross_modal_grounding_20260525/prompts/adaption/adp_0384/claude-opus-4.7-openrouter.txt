@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: The core goal is to leverage the power of connection to create pathways out of poverty for impoverished communities, using visual communication to demonstrate how social connections help break the cycle of poverty.
+
+Core Idea:
+A vast bridge made of interlinked human hands stretches across a cracked, barren ravine, carrying a small family walking upward toward a green, thriving hillside village.
+
+Visual Description:
+A wide horizontal frame shows a deep ravine with dry, cracked grey-brown earth walls on the left side, where small clay shelters sit on dusty ledges. Spanning the ravine is a long bridge formed entirely of interlocked human hands and forearms, each hand a different skin tone—deep brown, olive, tan, pale pink—their fingers gripped tightly together to form a continuous walking surface and woven railings. On this hand-bridge, a barefoot mother in a faded red shawl holds a small child's hand, mid-step, walking toward the right. The right side reveals a sunlit green hillside dotted with whitewashed houses, terraced gardens of golden wheat, a small schoolhouse with a blue roof, and tall leafy trees. Warm yellow sunlight falls on the bridge and the green hill; cool grey shadow covers the ravine.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

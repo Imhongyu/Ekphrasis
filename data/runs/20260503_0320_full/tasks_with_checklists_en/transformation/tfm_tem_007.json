@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_007",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "silica-glazed",
+    "Sample2": "pastry"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly recognizable as a pastry rather than reading mainly as stone, glass, ceramic, or another unrelated material.",
+        "Whether the silica-glazed condition is conveyed as the intended temporal state rather than ordinary icing, frosting, shine, or a generic decorative glaze.",
+        "Whether the transformation changes the pastry’s actual form or structure, such as its crust, layers, filling, or volume, instead of only adding a surface coating or weathered look.",
+        "Whether the idea presents a single transformed end-state rather than a before-and-after sequence, process shot, or other narrative about becoming silica-glazed over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed pastry itself is described in concrete visual terms, including its new shape, surface, structural condition, and silica-glazed cues so it can be pictured without guesswork.",
+        "Whether the image’s composition is visually legible, with framing, viewpoint, scale, and placement of the pastry in space stated clearly enough for an illustrator to lay out the scene.",
+        "Whether the description supplies enough renderable sensory detail, such as specific color, lighting, sheen, translucency, texture, and surface effects, rather than leaving the image visually generic.",
+        "Whether any mood or transformation effect is shown through visible cues instead of only being named, with the silica-glazed state conveyed by observable material behavior that remains internally consistent."
+      ]
+    }
+  }
+}

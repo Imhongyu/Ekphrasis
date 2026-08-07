@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_050",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "fading"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows a gradual reduction in intensity, color, visibility, or presence, rather than a sudden disappearance or a generic gone state.",
+        "Whether the idea points specifically to fading and not to a neighboring concept such as dimming, weakening, aging, dissolving, or disappearing.",
+        "Whether the visual meaning is understandable from the image itself, without depending on labels, captions, arrows, or other verbal explanation.",
+        "Whether the chosen visual carrier is a direct and concrete way to express fading, rather than a broad or clichéd symbol that could stand for many abstract ideas."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the concept of fading is shown through a concrete physical carrier, such as an actual object, person, scene, surface, or material that visibly fades, rather than only explaining the metaphor.",
+        "Whether the core subject is visually specified enough to draw, including its form, condition, pose or state, and other identifying features, instead of leaving the main subject vague or generic.",
+        "Whether the image’s composition and spatial setup are concrete, including what is in the foreground and background, how elements are arranged, and from what viewpoint the scene is seen.",
+        "Whether the visual cues that produce the fading effect are explicitly rendered, such as changes in opacity, color loss, blur, erosion, wear, or gradual disappearance, instead of merely naming fading as an idea.",
+        "Whether the description is internally consistent in its visual details, with no conflicting lighting, scale, material, or scene conditions that would make the image hard to visualize."
+      ]
+    }
+  }
+}

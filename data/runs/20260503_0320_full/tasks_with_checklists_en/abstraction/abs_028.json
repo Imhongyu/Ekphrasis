@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_028",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "compartmentalization"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows one larger system or container being divided into distinct internal sections, rather than just separate unrelated objects or a generic split.",
+        "Whether the visual meaning specifically suggests compartmentalization, not a neighboring concept like mere organization, privacy, isolation, or separation in general.",
+        "Whether the separation is understandable from the visual content alone, without needing text labels, symbols, or a spoken explanation to connect it to the target concept.",
+        "Whether the concept of keeping different things contained yet partitioned is preserved, rather than collapsing into total breakup, exclusion, or a simple wall or barrier image."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of compartmentalization by showing an actual scene, object, or situation with visible compartments, separations, boundaries, or divided spaces rather than only explaining the concept in words.",
+        "Whether the core visual subject is sufficiently specified, including its form, structure, scale, and key features, so an illustrator would know what to draw without inventing major details.",
+        "Whether the spatial composition is clear, including the layout, framing, viewpoint, and relative arrangement of parts, so the image can be visualized as a scene rather than a vague idea.",
+        "Whether the image includes concrete visual cues such as color, material, and lighting that are specific and renderable rather than relying on mood words alone.",
+        "Whether the details are internally consistent, with the object, setting, lighting, and style fitting together without conflicts or impossible combinations."
+      ]
+    }
+  }
+}

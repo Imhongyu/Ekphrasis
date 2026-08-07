@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_030",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "weathered",
+    "Sample2": "trombone"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the trombone is still clearly identifiable as a trombone after the temporal change, rather than becoming an unrelated object or an ambiguous relic.",
+        "Whether “weathered” is expressed through a real transformation of form or structure—such as erosion, warping, thinning, or material breakdown—rather than only through surface aging like dirt, rust, or discoloration.",
+        "Whether the concept shows the specific state of being weathered, instead of just a generic “old” look or some other temporal condition that doesn’t fit weathering.",
+        "Whether the image presents the trombone in a single weathered state, rather than as a before/after sequence or a narrative about it becoming weathered over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the trombone’s weathered transformed state is described concretely, including visible dents, tarnish, rust or patina, worn lacquer, cracked joints, bent tubing, or other specific surface and structural changes that an illustrator can see.",
+        "Whether the description specifies the trombone’s visible form and key parts clearly enough to draw, including the slide, bell, mouthpiece, tubing proportions, and any deformations rather than leaving the instrument’s shape and condition to the reader’s imagination.",
+        "Whether the image composition is concretely laid out, including viewpoint, framing, orientation, and where the trombone sits in space relative to the background or other elements, instead of describing the object in isolation.",
+        "Whether color, material, and lighting are supplied with visual precision, such as brass dulled by oxidation, flaking varnish, matte corrosion, or specific highlights and shadows that make the weathered condition visually legible.",
+        "Whether the description’s visual details are internally consistent and imageable, with no conflicts in state, lighting, scale, or surface condition, and without relying on mood words alone instead of cues that actually produce the atmosphere."
+      ]
+    }
+  }
+}

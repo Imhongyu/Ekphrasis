@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0017",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "The competition theme is digital marketing, with the client being Gavi The Vaccine Alliance. The task is to clarify COVID-19 vaccine misinformation and recommend vaccination on digital platforms and social media. The competition format is teams of two, and proposals must be submitted in the form of presentation boards, with no live presentation.",
+    "constraints": "1. The competition theme is digital marketing, with the client being Gavi The Vaccine Alliance, and the task is...\n2. The competition format is teams of two, and proposals must be submitted in the form of presentation boards, with no live presentation."
+  },
+  "constraints": "1. The competition theme is digital marketing, with the client being Gavi The Vaccine Alliance, and the task is...\n2. The competition format is teams of two, and proposals must be submitted in the form of presentation boards, with no live presentation.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly targets clarifying COVID-19 vaccine misinformation and recommending vaccination as its core communication goal, rather than only providing general health education or broad pro-science messaging.",
+        "Whether the concept is designed specifically for digital platforms and social media, so it can work through feed posts, short-form sharing, scrolling, clicking, commenting, or reposting behaviors instead of relying only on offline poster-style communication.",
+        "Whether Gavi The Vaccine Alliance’s role and vaccination advocacy are logically relevant and credible within the proposal, rather than treating the client as a generic public-health label.",
+        "Whether the proposal can stand on its own as a presentation-board-only submission, with the intended message understandable without live speech or extra verbal explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response presents the entire intended image concretely, including the main subject, its defining features, and all brief-required visual elements in a way an illustrator could directly visualize.",
+        "Whether the composition is specified clearly, including framing, viewpoint, spatial arrangement, scale relationships, and foreground/background placement.",
+        "Whether the description provides enough concrete visual detail, such as color palette, lighting, and texture or surface cues, to make the scene renderable without the evaluator inventing details.",
+        "Whether any mood or style claims are grounded in visible cues and remain internally consistent with the described light, color, setting, and other visual details."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:41",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

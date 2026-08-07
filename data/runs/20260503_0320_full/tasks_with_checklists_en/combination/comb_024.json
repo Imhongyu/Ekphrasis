@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_024",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "delectableness | imagery",
+    "distance": "0.792645"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both delectableness and imagery remain recognizable in the fused concept, rather than one source disappearing or becoming unidentifiable.",
+        "Whether the result reads as one unified entity instead of two separate objects merely placed together, stacked, or attached.",
+        "Whether delectableness contributes to the entity’s structure, function, or form, rather than serving only as a decorative theme or surface cue.",
+        "Whether imagery contributes to the entity’s structure, function, or form, rather than being reduced to an illustration, label, or visual ornament.",
+        "Whether the connection between delectableness and imagery is substantive and structural, rather than based only on a shallow resemblance or loose association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused delectableness-imagery entity is depicted as one coherent merged object, with its combined form, structure, and material qualities explicitly described rather than only naming the two source objects separately.",
+        "Whether the central subject’s exact shape, proportions, parts, and surface features are concrete enough that an illustrator could sketch it without having to invent the main design choices.",
+        "Whether the spatial composition is clear, including framing, viewpoint, scale relationships, and how the fused entity is positioned in the scene.",
+        "Whether the description provides direct visual rendering cues such as color palette, lighting, texture, and finish, instead of relying mainly on abstract mood words.",
+        "Whether the described visual details are mutually consistent, with no conflicts in scale, perspective, lighting, or style that would block a single coherent image."
+      ]
+    }
+  }
+}

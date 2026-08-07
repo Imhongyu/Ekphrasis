@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_105",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "subconscious"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual points to mental content or mental processes below awareness, rather than just generic hiddenness, darkness, underground space, or secrecy.",
+        "Whether it shows an internal force influencing thoughts, behavior, dreams, or impulses without conscious control, rather than just sleep, unconsciousness, or mystery.",
+        "Whether the image can communicate “subconscious” on its own, without needing text, labels, or explanation to make the connection.",
+        "Whether the main visual symbol is specific enough to the subconscious instead of using a generic mind, emotion, or other broad substitute that could fit many abstract concepts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description shows a concrete physical scene, object, or situation for \"subconscious\" rather than only explaining the concept’s meaning or metaphor.",
+        "Whether the core visual subject is specified with enough form-level detail—shape, scale, posture or arrangement, and key features—that an illustrator would know what to draw.",
+        "Whether the composition is clear, including viewpoint, framing, spatial layout, and the relative placement of major elements instead of leaving them to imagination.",
+        "Whether the image includes renderable visual cues such as color, lighting, and material or texture, rather than relying on abstract mood words alone.",
+        "Whether the described visual details work together consistently, without contradictions in setting, lighting, scale, or style."
+      ]
+    }
+  }
+}

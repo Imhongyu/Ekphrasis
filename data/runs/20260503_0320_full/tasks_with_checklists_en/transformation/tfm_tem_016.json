@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_016",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "erosion-worn",
+    "Sample2": "pelican"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads clearly as a pelican, with its key identifying features preserved enough to recognize the source object.",
+        "Whether erosion is shown as a real temporal transformation that reshapes or subtracts material from the pelican’s form, rather than only adding surface wear, stains, or cracks.",
+        "Whether the chosen temporal state feels specifically erosion-worn, as if wind, water, or abrasion have worn down the pelican, rather than a different time state like fossilized, decayed, frozen, or simply old.",
+        "Whether the pelican is shown directly in that transformed state, instead of as a before-and-after sequence or a narrative about erosion happening over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the pelican’s erosion-worn transformation is rendered with concrete, observable details, such as which parts are chipped, abraded, thinned, cracked, weathered, or missing, and how those changes alter the beak, feathers, body, and silhouette.",
+        "Whether the description gives enough visual structure for composition, including the pelican’s pose, viewpoint, framing, and the placement of any ground, shoreline, water, or other surrounding elements relative to the bird.",
+        "Whether material, surface, color, and lighting are specified in a renderable way, such as worn feather texture, stone-like erosion, faded coloration, dust, salt stains, highlights, shadows, or other cues that let an illustrator visualize the image.",
+        "Whether the wording builds the image through visual cues rather than abstract mood claims, showing erosion, age, damage, and atmosphere through visible details instead of only calling the pelican ancient, melancholy, powerful, or similarly evaluative."
+      ]
+    }
+  }
+}

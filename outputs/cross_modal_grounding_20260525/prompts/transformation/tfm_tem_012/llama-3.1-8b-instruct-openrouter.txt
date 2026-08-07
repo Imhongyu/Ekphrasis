@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show nightstand in the state of chipped-and-cracked, and create a visual idea and image description.
+
+Core Idea:
+A chipped and cracked nightstand is a vessel for the fragments of a person's memories, reflecting the imperfections of time and use.
+
+Visual Description:
+The nightstand is a worn, wooden, rectangular box with a white porcelain top, cracked and chipped in multiple places. The surface is a warm, honey-brown color with visible grain. A small, glass vase on the right side has a few fresh flowers, their petals slightly wilted. The nightstand's drawers are slightly ajar, revealing a cluttered interior with scattered papers, a worn-out book, and a few lost buttons. The background is a dull, faded beige wall with a single, dusty window to the side, casting a faint, soft light.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

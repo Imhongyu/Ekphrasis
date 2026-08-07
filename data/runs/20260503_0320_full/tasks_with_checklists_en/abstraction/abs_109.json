@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_109",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "oneness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates true oneness specifically—a sense of unity, indivisibility, or one-ness—rather than a neighboring concept like togetherness, harmony, cooperation, or friendship.",
+        "Whether the visual carrier itself reads as a single unified whole, instead of merely showing multiple separate elements that are close, touching, or linked but still clearly distinct.",
+        "Whether the concept is understandable from the image alone, without needing written words, labels, numerals, or other explicit textual explanation to make the oneness connection.",
+        "Whether the idea avoids relying on an overly generic symbol of positive unity that could just as easily stand for other broad concepts, and instead points more distinctly to oneness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the physical carrier of oneness as an actual visible scene, object, interaction, or situation rather than only explaining its symbolic meaning.",
+        "Whether the main subject is visually specific enough to draw, including its form, scale, pose or state, and key distinguishing features.",
+        "Whether the composition is clear, including spatial arrangement, framing, viewpoint, and how the elements relate to each other in the image.",
+        "Whether the description supplies concrete visual cues for rendering, such as color, lighting, material, texture, and atmosphere, instead of relying on abstract wording alone.",
+        "Whether the visual details are internally consistent, with no conflicting cues about scene, time, lighting, scale, or style that would make the image hard to realize."
+      ]
+    }
+  }
+}

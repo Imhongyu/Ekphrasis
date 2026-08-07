@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_001",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "bamboo_forest",
+    "Sample2": "broccoli"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the broccoli remains recognizable as broccoli after the transformation rather than becoming an unrelated bamboo-like plant or generic forest vegetation.",
+        "Whether the bamboo forest context actively reshapes the broccoli’s form, scale, or function instead of merely placing ordinary broccoli in a forest scene.",
+        "Whether the transformation uses bamboo-forest-specific logic or constraints, such as vertical growth, dense grove structure, segmented stalks, or forest ecology, rather than a generic natural setting.",
+        "Whether the concept preserves broccoli as the target object instead of quietly replacing it with a native bamboo-forest object that only fits the setting."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the broccoli is described with concrete, drawable form changes caused by the bamboo forest context, rather than just being named as broccoli in a bamboo forest.",
+        "Whether the spatial composition clearly shows the broccoli’s relationship to the bamboo forest through placement, viewpoint, scale contrast, and how it sits among the bamboo stalks or ground.",
+        "Whether the description gives enough visual attributes to render the scene, including color, lighting, material or texture, and surrounding environmental details, without leaving major visual elements to invention.",
+        "Whether any mood or atmosphere is built through visible cues instead of only being stated abstractly, such as mist, dappled light, shadow, bamboo density, or surface texture.",
+        "Whether the visual details are internally consistent, with no clashes in scale, lighting, physical logic, or style that would make the broccoli-bamboo scene hard to picture."
+      ]
+    }
+  }
+}

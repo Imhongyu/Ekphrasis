@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_077",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "quadruple"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea makes exactly four units or parts visually legible, rather than only suggesting an undefined amount.",
+        "Whether the idea conveys a fourfold relationship, such as one thing becoming four, being repeated four times, or being scaled by 4, rather than just an unconnected group of four.",
+        "Whether the concept can be understood from the image itself without needing text, numerals, captions, or verbal explanation to supply the quadruple meaning.",
+        "Whether the idea stays specific to quadruple instead of drifting toward a neighboring meaning, such as a quartet, quadruplet, quartering, or generic multiplication or growth."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier for “quadruple” is shown concretely, meaning the image clearly depicts an actual scene, object, or situation that embodies “four” rather than only explaining the concept in words.",
+        "Whether the main subject is visually specified enough to draw, including its form, count, arrangement, pose or orientation, and any key distinguishing features so the illustrator does not have to invent the core look.",
+        "Whether the composition is clearly described, including framing, viewpoint, relative placement, and spatial relationships among the elements so the scene layout is not ambiguous.",
+        "Whether essential visual properties are provided, especially color, lighting, and material or texture, in a way that supports rendering the image rather than leaving major choices unspecified.",
+        "Whether the description is internally consistent and visually grounded, with no conflicting details and with any mood or atmosphere conveyed through concrete visual cues rather than abstract labels alone."
+      ]
+    }
+  }
+}

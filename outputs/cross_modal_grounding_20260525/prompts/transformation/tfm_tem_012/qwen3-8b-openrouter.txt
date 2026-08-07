@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the state transformation task: show nightstand in the state of chipped-and-cracked, and create a visual idea and image description.
+
+Core Idea:
+A nightstand transformed into a fractured mirror, reflecting the chaos of its broken state through fragmented reflections and jagged edges.
+
+Visual Description:
+The nightstand is made of dark, weathered wood with deep, jagged cracks running diagonally across its surface. A single, cracked mirror is mounted on the front, its surface split into uneven pieces, each reflecting distorted fragments of a dimly lit room. The edges of the cracks are rough and uneven, with flecks of white paint flaking off. A faint, amber glow emanates from a single nightlight on the side, casting warm, uneven light across the fractured mirror. The overall mood is tense and fragmented, with the mirror's reflections adding a sense of disorientation.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

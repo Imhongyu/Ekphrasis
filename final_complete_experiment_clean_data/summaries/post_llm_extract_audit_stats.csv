@@ -1,0 +1,6 @@
+model,n,raw_w_avg,core_w_avg,visual_w_avg,manual_review,format_issue_rows,content_issue_rows,language_counts
+llama-4-maverick-openrouter,400,258.4625,17.345,92.295,19,153,115,{'english': 400}
+phi-4-openrouter,400,182.6575,20.43,139.3025,52,21,265,{'english': 400}
+llama-3.1-8b-instruct-openrouter,400,130.405,19.76,100.4525,37,11,124,{'english': 400}
+minimax-m2.7-openrouter,400,148.6225,26.23,114.505,9,8,48,"{'english': 394, 'mixed': 6}"
+qwen3-8b-openrouter,400,126.64,17.4625,96.0875,25,19,170,"{'english': 399, 'mixed': 1}"

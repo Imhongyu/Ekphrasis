@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_029",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_far",
+  "task_properties": {
+    "cob_item": "antagonism | daughterhood",
+    "distance": "0.792823"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain recognizable in the fused entity, rather than one concept disappearing or becoming only a vague hint.",
+        "Whether antagonism and daughterhood are integrated into one coherent single form, rather than appearing as two separate objects, a side-by-side pair, or one object merely attached to the other.",
+        "Whether daughterhood is expressed as the role or identity of being a daughter, rather than as a generic young female figure or a decorative feminine cue.",
+        "Whether antagonism is built into the entity’s own structure or function as an internal tension or conflict, rather than shown only through an outside scene, opponent, or surrounding context.",
+        "Whether the fusion is grounded in a meaningful conceptual correspondence, rather than relying on a shallow shared trait, surface resemblance, or symbolic ornamentation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the fused entity itself as a single merged figure or object, rather than depicting antagonism and daughterhood only as separate ideas.",
+        "Whether the fused entity’s visual structure is specific enough to draw, including its shape, proportions, key body parts or details, and how the two source qualities are physically integrated.",
+        "Whether the composition is clearly defined, including the fused entity’s placement, viewpoint, framing, and relation to any surrounding elements so the image can be laid out without guessing.",
+        "Whether the description supplies rendering cues beyond abstraction, such as clear color, lighting, and material or texture details rather than only mood words or symbolic language.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, style, lighting, or physical structure that would make the image hard to realize."
+      ]
+    }
+  }
+}

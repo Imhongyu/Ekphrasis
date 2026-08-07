@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0943",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Design and build the 2026 West Plaza Slow Flash Block for Taiyuan Mixc. The core task is to plan and execute the overall West Plaza Slow Flash Block with the theme 'WEST PARK 7.0'. The scope of services includes theme creative planning, KV design, theme atmosphere area creation, material production, transportation, on-site installation, and recycling. Qualification requirements: at least 2 signed or completed art installation projects in the past 2 years.",
+    "constraints": "1. Emphasize the integration of KV design and atmosphere creation."
+  },
+  "constraints": "1. Emphasize the integration of KV design and atmosphere creation.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the proposal is centered on the overall planning and execution of the WEST PARK 7.0 slow-pop street block in the west plaza, rather than only a partial installation or a single visual focal point.",
+        "Whether the proposal preserves and translates the public-art / exhibition-style spatial experience of the slow-pop street block, rather than shifting toward pure commercial promotion, a standalone IP image, or other side objectives.",
+        "Whether the KV design is unified with the on-site atmosphere zones, materials, signage, and related elements into one visual system, so that the KV can be directly realized in space rather than remaining separate from the scene.",
+        "Whether the concept is suitable for Taiyuan MixC’s west plaza as an open commercial public setting, balancing foot traffic, lingering, interactive communication, and real-world use.",
+        "Whether the proposal includes a practical implementation logic for buildability, assembly and disassembly, transport, and recovery, supporting the full event execution rather than staying at the conceptual level."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the core visual subject, including its form, key features, pose or action, scale, and distinguishing details, rather than leaving the object or figure vague.",
+        "Whether the response describes the full intended image as a scene, including composition, framing, viewpoint, and spatial arrangement of the main elements, so the entire picture can be visualized.",
+        "Whether the response specifies renderable visual properties such as color palette, lighting, material or texture, and surface qualities with concrete cues instead of vague or evaluative wording.",
+        "Whether the response builds atmosphere through visible details such as weather, environment, shadows, contrast, or object states, rather than only labeling the mood.",
+        "Whether the visual details are internally consistent and drawable as stated, with no contradictions in lighting, time of day, scale, style, or spatial logic that would prevent a clear mental image."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:05",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

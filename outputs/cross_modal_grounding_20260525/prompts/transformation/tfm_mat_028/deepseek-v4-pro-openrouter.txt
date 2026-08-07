@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a syringe made of carbon_fiber, and create a visual idea and image description.
+
+Core Idea:
+A completely disassembled hypodermic syringe lies on a carbon fiber mat, each structural component—barrel, plunger rod, needle hub—machined from glossy carbon composite, its woven texture exposed.
+
+Visual Description:
+A dark gray carbon fiber mat with a broad twill weave fills the entire background, its glossy intersections catching soft overhead light. Resting flat on this surface is a disassembled syringe. The cylindrical barrel, positioned horizontally, is carved from carbon fiber; its shallow recessed finger flange reveals layered weave edges, and a razor-thin white rim light traces its open lumen. Adjacent, the slender plunger rod, a hollow carbon shaft, terminates in a knurled carbon thumb pad above a black silicone piston gasket whose matte seal contrasts with the glossy rod. Slightly apart, the needle assembly points upward: a conical carbon fiber hub anchors a stainless steel cannula, its bevel reflecting a crisp sliver of bright white light. All parts cast dense, sharp shadows across the woven mat.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

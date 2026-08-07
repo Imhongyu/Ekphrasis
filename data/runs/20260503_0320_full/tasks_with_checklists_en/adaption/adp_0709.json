@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0709",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Design an official logo for a bank account appointment mini-program/website. The brand positioning should reflect 'speed, security, professionalism, reliability, and convenience', integrating chivalrous spirit and technology interconnection attributes. It needs to adapt to multiple application scenarios such as mini-program icon, APP launch page, website homepage, and official account avatar.",
+    "constraints": "1. Provide color standard artwork, black-and-white artwork, and grid coordinate mapping\n2. Submit vector source files (AI/CDR format) and high-resolution renderings"
+  },
+  "constraints": "1. Provide color standard artwork, black-and-white artwork, and grid coordinate mapping\n2. Submit vector source files (AI/CDR format) and high-resolution renderings",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept directly serves the official bank account-opening appointment entry, clearly conveying the service attributes of speed, safety, professionalism, reliability, and convenience rather than leaning toward generic finance, generic technology, or pure martial-arts themes.",
+        "Whether the combination of \"righteous spirit\" and \"technology connectivity\" is expressed through the logo itself as the core visual language, rather than relying on the name, copy, or external explanation to complete the meaning.",
+        "Whether the logo's form logic supports long-term multi-scenario use, especially maintaining clear recognition and brand consistency in small-size or high-frequency applications such as mini-program icons, app splash screens, website homepages, and official account avatars.",
+        "Whether the proposal is structured to support complete design delivery and usage presentation across different formats, including color master artwork, black-and-white versions, grid construction, vector source files, and high-resolution renderings."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the entire intended image, including the key subject and all brief-required visual elements in visible, drawable terms rather than as abstract ideas.",
+        "Whether the core subject is visually specified enough to render, with clear form, pose, proportions, identifying features, and important details.",
+        "Whether the composition is clearly laid out, including framing, viewpoint, spatial arrangement, scale relationships, and placement of major elements.",
+        "Whether color, lighting, and material or texture are made visible through description, using concrete palette, illumination, and surface cues rather than vague mood language.",
+        "Whether the description remains internally consistent and imageable, with any atmosphere or style supported by compatible visual details and no conflicting scene information."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:03",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

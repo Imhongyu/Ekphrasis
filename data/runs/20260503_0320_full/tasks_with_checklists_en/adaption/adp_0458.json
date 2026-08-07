@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0458",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design carbon-reducing packaging for the official partner brand of the Asian Games, transforming the abstract concept of 'carbon footprint' into an easily understandable 'animal footprint' visual for consumers. The design must support online and offline integrated communication, emphasizing environmental protection concepts.",
+    "constraints": "1. Demonstrates how sustainable design drives commercial success"
+  },
+  "constraints": "1. Demonstrates how sustainable design drives commercial success",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the abstract idea of \"carbon footprint\" is genuinely translated into an immediately understandable visual metaphor of \"animal footprints,\" rather than simply adding animal elements or paw prints to the packaging.",
+        "Whether the communication focus remains on the core task of carbon reduction and environmental protection, rather than drifting into a generic animal theme, nature-conservation theme, or a simple sports-event co-branded packaging concept.",
+        "Whether the meaning of \"animal footprints\" works consistently across packaging, online communication, and offline displays, and can be understood without relying on extensive explanatory text.",
+        "Whether the sustainable design is clearly linked to commercial success, showing how the low-carbon packaging can simultaneously support brand communication, consumer acceptance, and co-branding value, rather than staying at the level of a moral appeal."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual subject is described concretely enough to picture its form, pose, proportions, and distinguishing features without the reader having to invent major details.",
+        "Whether the entire intended image is visually mapped out, especially the subject’s placement, spatial composition, framing, and viewpoint, rather than leaving the scene’s layout implicit.",
+        "Whether the description specifies key renderable surface qualities such as color palette, lighting, and material or texture, instead of relying on vague mood words alone.",
+        "Whether any atmosphere or implied meaning is supported by visible cues and remains internally consistent, without contradictions in light, scale, style, or setting."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:50",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

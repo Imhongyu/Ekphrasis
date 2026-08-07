@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_003",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "gayness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to same-gender attraction, affection, or a same-gender relationship rather than just general love, intimacy, or friendship.",
+        "Whether it stays specific to gayness instead of drifting into the broader LGBTQ umbrella, gender identity, or gender expression.",
+        "Whether the concept is understandable from the image itself without relying on words, captions, labels, or explicit naming inside the design.",
+        "Whether the visual link is direct enough that it does not require a long metaphorical chain or cultural decoding to connect back to gayness.",
+        "Whether the chosen carrier is distinctive to gayness rather than a generic symbol of positivity, pride, or identity that could stand for many different concepts."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical carrier for “gayness” that can actually be drawn, rather than only explaining the concept in words.",
+        "Whether the core visual subject is specified clearly enough to render, including its form, pose or action, appearance, and key identifying features.",
+        "Whether the image layout is concretely described, including framing, viewpoint, spatial relationships, and placement of the main elements in the scene.",
+        "Whether the description supplies enough visual rendering detail, especially color, lighting, and material or texture cues, to make the image directly imageable.",
+        "Whether the visual details are mutually compatible and concrete rather than decorative, abstract, or contradictory, so the scene reads as a coherent image."
+      ]
+    }
+  }
+}

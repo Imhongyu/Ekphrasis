@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0410",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Based on the 2024-2025 China Sports Lottery publicity efforts, create creative design materials around periodic sports lottery promotion themes or social hotspots, covering graphic design. Deliverables include key visual posters and supporting extensions, outdoor billboards, electronic posters, comic strips, long images, brochures, etc. The contract performance period ends on April 30, 2025, with a budget of 2,019,500 yuan.",
+    "constraints": "1. Based on the 2024-2025 China Sports Lottery publicity efforts\n2. Around periodic sports lottery promotion themes or social hotspots"
+  },
+  "constraints": "1. Based on the 2024-2025 China Sports Lottery publicity efforts\n2. Around periodic sports lottery promotion themes or social hotspots",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept centers on the public interest communication goals of China Sports Lottery rather than drifting into pure sales promotion, sports celebration, or a generic positive-life theme.",
+        "Whether the idea is clearly anchored in a specific 2024–2025 periodic sports lottery promotion theme or social hotspot, instead of only borrowing a topical label without substantive connection.",
+        "Whether the sports lottery public interest association and core message are visually self-evident in the concept itself, rather than relying on accompanying copy or explanatory text to make the link understandable.",
+        "Whether the idea can be effectively adapted across the required deliverables—key visual posters, outdoor billboards, electronic posters, comic strips, long images, brochures—without collapsing into a one-off composition that does not scale."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, especially the main subject and brief-critical visual elements, so an illustrator could start drawing without inventing the core scene.",
+        "Whether the subject is specified with enough visual detail, such as form, pose, proportions, distinguishing features, materials, or texture, rather than left vague or generic.",
+        "Whether the composition is clearly described, including framing, viewpoint, spatial arrangement, scale relationships, and where the key elements sit relative to one another.",
+        "Whether color, lighting, and atmosphere are built through visual details instead of merely named, showing the palette, light source, contrast, and environmental cues that create the mood.",
+        "Whether the description is internally consistent and imageable as a single scene, with no conflicting visual cues in style, lighting, scale, or setting that would prevent a coherent rendering."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:51",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

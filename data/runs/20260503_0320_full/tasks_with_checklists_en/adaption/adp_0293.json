@@ -1,0 +1,30 @@
+{
+  "task_id": "adp_0293",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create cover, illustration, and interior visual designs for a children's book series, using images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value. Consider child psychology and visual development stages; the illustration style needs consistency and recognizability, emphasizing the integration of storytelling and educational significance.",
+    "constraints": "1. Use images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value\n2. Consider child psychology and visual development stages"
+  },
+  "constraints": "1. Use images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value\n2. Consider child psychology and visual development stages",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual concept directly supports children’s reading interest while clearly conveying the story theme, rather than relying on a generic child-friendly scene or merely repeating theme keywords.",
+        "Whether the idea is appropriate for the intended children’s age group in terms of psychological understanding and visual development, rather than using imagery that is too abstract, too complex, or too mature.",
+        "Whether the concept can be consistently extended across the cover, illustrations, and interior pages with a recognizable series identity, rather than feeling fragmented or like unrelated visuals.",
+        "Whether the images integrate story narrative with educational value in a natural way, rather than becoming purely moralizing, textbook-like, or diagram-only presentations."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual element that most needs concrete presentation is described in enough detail to actually draw, including its form, pose or state, key features, proportions, and any brief-required elements that must appear in the image.",
+        "Whether the spatial setup of the image is clearly specified, including composition, framing, viewpoint or camera angle, placement of major elements, and their relative scale or arrangement.",
+        "Whether the description gives concrete rendering cues for the image’s surface and look, such as color palette, lighting conditions, and material or texture details that would affect how the scene is visually executed.",
+        "Whether the text creates the intended visual atmosphere through visible cues rather than abstract mood words alone, and whether those cues are internally consistent so the scene feels drawable."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:44",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

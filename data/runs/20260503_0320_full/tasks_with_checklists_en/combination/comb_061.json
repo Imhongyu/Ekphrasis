@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_061",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "polo | watchband",
+    "distance": "0.735891"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both the polo and the watchband remain recognizable as active parts of the same fused object, rather than one source disappearing into the other.",
+        "Whether the watchband is integrated into the polo’s structure or function, instead of being only a surface decoration, print, or color treatment.",
+        "Whether the result reads as one unified entity, rather than a polo with a separate watchband merely attached, draped on, or placed beside it.",
+        "Whether the fusion is based on a meaningful structural or functional correspondence between the two objects, rather than a superficial shared trait like shape, color, or style."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused polo-watchband entity is described as a single, concrete object with a visible integration method rather than as two separate source objects.",
+        "Whether the core form of the fused object is visually specified, including its silhouette, proportions, key parts, and distinctive structural features needed to sketch it.",
+        "Whether the composition is concrete enough to place the object in space, including viewpoint, framing, orientation, and the relative arrangement of the fused object's parts.",
+        "Whether the description gives enough material and surface detail to render the image, such as color, texture, sheen, lighting, or wear.",
+        "Whether the visual details are internally consistent and form a coherent image without conflicting scale, style, or lighting cues."
+      ]
+    }
+  }
+}

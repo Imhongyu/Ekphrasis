@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_026",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "extreme_cold_ice_ring",
+    "Sample2": "syringe"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the syringe is meaningfully transformed by the extreme-cold ice-ring conditions in its material behavior or operating principle, such as freezing, brittleness, crystallization, or pressure changes, rather than merely placed there unchanged.",
+        "Whether the ice-ring context actively reshapes the syringe’s form or function instead of serving only as a backdrop or decorative setting.",
+        "Whether the result still clearly reads as a syringe rather than becoming a different ice-context object or an unrecognizable ice sculpture.",
+        "Whether the transformation reflects the specific logic of an extreme-cold ice ring, such as thermal limits, frozen liquids, or ice-dominated mechanics, rather than a generic cold scene or simple syringe-in-snow placement."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the syringe itself is described in concrete visual terms as transformed by the extreme cold, including shape, surface, frost or ice buildup, brittleness, condensation, or cracking.",
+        "Whether the image’s spatial composition is clearly stated, including where the syringe sits in or against the ice ring, the framing or viewpoint, scale relationships, and how the object and cold environment are arranged.",
+        "Whether the description includes enough renderable visual attributes beyond the object name, especially color, material, texture, and lighting cues that would let an illustrator draw the syringe and icy ring without inventing major details.",
+        "Whether the cold atmosphere is shown through visual evidence rather than only named, such as visible frost, fog, ice sheen, frozen droplets, or other concrete cues.",
+        "Whether the description is internally consistent in its visual details, meaning the syringe’s condition, the ice ring’s form, and the lighting or material effects do not contradict one another or leave incompatible details for the image to reconcile."
+      ]
+    }
+  }
+}

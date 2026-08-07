@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_023",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "bio-mechanized",
+    "Sample2": "christmas tree"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the christmas tree itself is transformed into a bio-mechanical hybrid rather than merely being placed near machines, wires, or cyberpunk decorations.",
+        "Whether the transformation changes the tree’s underlying structure or constitution—such as the trunk, branches, needles, roots, or growth pattern—rather than only adding surface-level metallic or mechanical styling.",
+        "Whether the result still reads clearly as a christmas tree and not as a generic robot, machine, or abstract techno-organic form that loses the source object.",
+        "Whether the image presents a single bio-mechanized state of the tree rather than a before-and-after sequence, upgrade story, or other narrative about transformation over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the christmas tree’s bio-mechanized transformed body is described concretely, with its trunk, branches, needles, ornaments, wiring, gears, panels, or mechanical joints clearly specified so the reader can visualize the altered object.",
+        "Whether the description gives enough visual layout to stage the image, such as scale, framing, viewpoint, and the tree’s relation to surrounding elements, rather than naming the idea without showing how it appears in space.",
+        "Whether the image is rendered with concrete material, color, and lighting cues, such as metal finish, plastic casing, exposed circuitry, glowing components, frost, reflections, or a source of light, instead of leaving these qualities vague.",
+        "Whether the wording builds the intended mood through visible details rather than abstract labels, using specific visual signs of a cold, futuristic, industrial, or festive transformation instead of relying on terms like “striking,” “eerie,” or “beautiful.”",
+        "Whether the description avoids internal visual conflict, meaning the mechanical and organic aspects, lighting, scale, and surface treatment work together coherently instead of contradicting one another."
+      ]
+    }
+  }
+}

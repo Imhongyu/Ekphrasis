@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "north" and "thunderstorm" into one unified visual idea and image description.
+
+Core Idea:
+A colossal compass rose carved from churning storm clouds hovers above an arctic sea, its northern arrow forged from a single descending lightning bolt striking dark water.
+
+Visual Description:
+A massive circular compass rose fills the upper sky, its four cardinal points sculpted from dense, roiling cumulonimbus clouds in slate-gray and deep indigo. The northern arrow extends downward as a jagged, blinding-white lightning bolt, its forked tip piercing the black ocean surface below. The compass's outer ring is etched in pale electric-blue static, with faint Roman numerals glowing along its rim. Southern, eastern, and western arrows trail wispy gray vapor, less defined than the brilliant north spike. Beneath the strike, the dark sea erupts in a white spray crown, ringed by concentric ripples. A few jagged icebergs float in the foreground, their pale-blue facets catching the lightning's glare. The distant horizon shows a thin band of arctic twilight in muted violet.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_110",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "posterity"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual makes future generations or descendants legible as the key referent, rather than only showing the past, the present subject, or a generic family scene.",
+        "Whether the image conveys intergenerational continuity or inheritance across time, instead of collapsing into broader ideas like permanence, memory, survival, or lastingness.",
+        "Whether the connection to posterity is readable from the image alone, without captions, labels, dates, or explanatory text.",
+        "Whether the main visual carrier is specific to posterity and not just a generic symbol for legacy, ancestry, commemoration, or family unless the scene clearly distinguishes posterity from those related ideas."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the actual visual carrier of \"posterity\"—a specific scene, object, or situation is described rather than only explaining the concept’s meaning.",
+        "Whether the core subject is visually specified enough to draw—its form, identity, pose or state, or defining features are clear so the reader does not have to invent the main subject.",
+        "Whether the composition is described in visual terms—spatial arrangement, framing, viewpoint, and relationships between elements are clear enough to picture the scene.",
+        "Whether key renderable details are given—color, lighting, and material or texture cues are present rather than left completely unspecified.",
+        "Whether the description is internally consistent and imageable—its visual details do not conflict with one another in ways that would make the scene impossible or unclear."
+      ]
+    }
+  }
+}

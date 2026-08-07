@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_112",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "superstition"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as superstition specifically rather than drifting into a neighboring or broader concept like generic luck, fear, religion, magic, or a superstition-like atmosphere.",
+        "Whether the connection to superstition is visible in the image itself without needing captions, text labels, or an explanation to tell the viewer what it means.",
+        "Whether the visual carrier shows the core superstition mechanism—belief in omens, rituals, taboos, or charms affecting outcomes—rather than just an unlucky, spooky, or mystical object.",
+        "Whether the idea avoids relying on an overused stock symbol that could stand for many ideas and instead keeps a direct, concept-specific link to superstition."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether superstition is shown through a concrete visual carrier, such as a specific object, ritual, omen, or scene, rather than only explaining the concept.",
+        "Whether the main subject is visually specific enough to draw, with its form, pose or action, scale, and key distinguishing features clearly described.",
+        "Whether the composition is understandable, with enough information about spatial layout, framing, viewpoint, and how the elements relate to each other.",
+        "Whether the image includes renderable visual cues for color, light, material, and texture so an illustrator can choose the look without guessing.",
+        "Whether the visual details are internally consistent and clearly build the atmosphere instead of relying on abstract mood words or conflicting scene cues."
+      ]
+    }
+  }
+}

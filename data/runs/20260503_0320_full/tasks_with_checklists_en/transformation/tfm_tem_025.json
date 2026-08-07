@@ -1,0 +1,30 @@
+{
+  "task_id": "tfm_tem_025",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "erosion-worn",
+    "Sample2": "headlight"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as a headlight after the temporal change, rather than becoming an unidentifiable eroded object or a generic fragment.",
+        "Whether erosion has actually reshaped the headlight’s form or structure, such as worn-down contours, thinning, pitting, hollowing, or material loss, instead of only adding surface scratches, dirt, or discoloration.",
+        "Whether the temporal state is specifically erosion-worn rather than merely old, damaged, or decayed in a general sense.",
+        "Whether the visible changes are consistent with erosion as the cause, rather than unrelated aging effects like rust, rot, cracking, or breakage from some other process.",
+        "Whether the idea presents the headlight in a single erosion-worn state instead of mainly showing a before/after sequence or a narrative of it being worn down over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the headlight in its erosion-worn state is described with concrete, visible damage and surface change, such as worn edges, pitting, corrosion, scratches, a cloudy lens, chipped casing, exposed metal, or other specific signs of erosion.",
+        "Whether the description gives enough visual detail about the headlight’s shape, structure, and key parts so the reader can tell what kind of headlight it is and which elements remain intact, deformed, missing, or degraded.",
+        "Whether the idea includes clear visual cues for material, color, and lighting, such as dull metal, oxidized plastic, faded paint, dust, grime, reflected light, or shadow placement, to support accurate rendering.",
+        "Whether the spatial presentation is concrete enough to visualize, including framing, viewpoint, scale, orientation, and the headlight’s relationship to any surrounding elements.",
+        "Whether all visual details are mutually consistent and imageable, with erosion level, material condition, and lighting aligning without conflict and the description building a visible scene rather than relying on vague mood words alone."
+      ]
+    }
+  }
+}

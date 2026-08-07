@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_002",
+  "task_type": "combination",
+  "task_subtype": "abstract_abstract_near",
+  "task_properties": {
+    "cob_item": "denaturalization | particularization",
+    "distance": "0.715881"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both denaturalization and particularization remain identifiable in the final entity, rather than one source concept disappearing or becoming too vague to recognize.",
+        "Whether the two source concepts are genuinely fused into one entity, instead of being merely placed side by side, stacked, or otherwise combined without structural integration.",
+        "Whether the relationship between denaturalization and particularization is conceptually or structurally meaningful, rather than based on a shallow shared trait such as shape, color, or a generic sense of change.",
+        "Whether the result reads as a single coherent object with one unified structure or function, rather than as separate parts that still feel glued together."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is concretely visualized, showing its merged form, structure, proportions, and material qualities rather than only the two source objects separately.",
+        "Whether the overall image composition is specified, including the subject’s pose or orientation, framing, viewpoint, scale, and spatial relationships among the main elements.",
+        "Whether the key visual rendering cues are concrete, explicitly providing usable details for color, lighting, surface texture, and material or finish.",
+        "Whether the description builds the image with visual facts rather than abstract mood words, using specific cues that make the scene visibly interpretable.",
+        "Whether the visual details remain internally consistent, with the described form, materials, lighting, scale, and style fitting together without contradictions."
+      ]
+    }
+  }
+}

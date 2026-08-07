@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0066",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Provide online advertising visual maintenance, creative design and planning, material production and installation, comprehensive consulting and resource integration services for Shandong Energy Development Co., Ltd. The service period is from June 2026 to June 2028. Bidders must have at least 2 similar service contracts with a value of 1.5 million RMB or more within the past 5 years, and the project leader must have more than five years of experience in advertising business.",
+    "constraints": "1. Provide online advertising visual maintenance for Shandong Energy Development Co., Ltd.\n2. Creative design and planning"
+  },
+  "constraints": "1. Provide online advertising visual maintenance for Shandong Energy Development Co., Ltd.\n2. Creative design and planning",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is built around online advertising visual maintenance as an ongoing service scene or mechanism, rather than a one-time poster, campaign, or offline-only display.",
+        "Whether the idea makes creative design and planning a core part of the concept itself, instead of merely showing finished visuals without any sense of service design, iteration, or planning logic.",
+        "Whether the idea is framed for a commercial B2B procurement context serving Shandong Energy Development Co., Ltd., rather than drifting toward consumer marketing, public welfare messaging, or a different industry's communication goal.",
+        "Whether the concept stays aligned with the brief’s combined service scope and does not narrow itself to a single unrelated deliverable, such as only branding, only event promotion, or only engineering/production execution."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, especially the central subject and all brief-required elements, using specific visual nouns, shapes, poses, and distinguishing features rather than leaving them for the illustrator to invent.",
+        "Whether the composition is clearly visualized, including framing, viewpoint, spatial arrangement, scale relationships, and where the key elements sit in the scene.",
+        "Whether color, lighting, and material or texture are specified enough to render the image, including visible surface qualities, light sources, and palette cues rather than only mood words.",
+        "Whether the image’s mood is built through visual details rather than merely stated, showing atmosphere through setting, light, weather, or objects instead of abstract adjectives alone.",
+        "Whether the description is internally consistent and visually coherent, with no conflicting details about style, scale, time of day, lighting, or other render-critical features."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:40",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

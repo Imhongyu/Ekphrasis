@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "oblivion" and "symbolism" into one unified visual idea and image description.
+
+Core Idea:
+A colossal stone hand emerges from a still black lake, its open palm releasing carved symbols that dissolve into drifting ash before reaching the empty sky.
+
+Visual Description:
+A weathered grey stone hand, four times human scale, rises vertically from a glassy obsidian-black lake, water unbroken around its cracked wrist. The palm faces upward, fingers half-curled. Resting on the palm are seven small carved emblems: a bronze key, a silver eye, a gold crown, a copper heart, an iron anchor, a marble dove, a jade serpent. Each emblem is mid-transformation, its edges crumbling into fine pale-grey ash that lifts in a slow upward spiral. The ash thins as it rises, fading into a flat slate sky devoid of clouds, sun, or stars. Faint moss clings to the stone knuckles in muted green patches. Pale cold light falls evenly across the scene. The lake mirrors only the hand, not the dissolving symbols above it.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

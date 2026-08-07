@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_021",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "crumbled-fragmented",
+    "Sample2": "seatbelt"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the seatbelt remains recognizable as a seatbelt after the transformation, even though it has become crumbled and fragmented.",
+        "Whether the temporal state changes the seatbelt’s structure into disconnected, crumbly fragments rather than leaving the belt mostly intact with only surface aging, cracks, dust, or discoloration.",
+        "Whether the concept reflects the specific \"crumbled-fragmented\" state directly, instead of only suggesting a vague sense of being old, worn, damaged, or broken in a generic way.",
+        "Whether the seatbelt is presented in the transformed end-state, rather than as a before/after sequence or a narrative showing it breaking down over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the seatbelt’s crumbled-fragmented transformed state is shown concretely, with visible torn webbing, snapped fibers, split seams, broken buckle parts, or scattered fragments that clearly signal the temporal change.",
+        "Whether the description gives enough imageable spatial and compositional detail, such as how the damaged seatbelt is arranged, where the fragments sit relative to each other, and from what angle or framing it is seen.",
+        "Whether the text specifies visible material, surface, color, and lighting cues that make the damaged belt renderable rather than leaving those qualities generic or implied.",
+        "Whether the wording stays visually grounded instead of relying on abstract mood or evaluative language, and whether any mood is built from observable cues rather than asserted by labels alone.",
+        "Whether the visual details are internally consistent, including the level of fragmentation, the remaining intact parts, and any implied setting or lighting, so they do not contradict one another."
+      ]
+    }
+  }
+}

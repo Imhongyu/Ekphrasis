@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_042",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "stay | aerographer",
+    "distance": "0.823443"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as one fused entity rather than two separate objects merely placed side by side, stacked, or attached.",
+        "Whether the stay source remains recognizable in the final form instead of being lost or reduced to a minor decoration.",
+        "Whether the aerographer source remains recognizable in the final form instead of being lost or reduced to a minor decoration.",
+        "Whether the merger reflects meaningful structural or functional integration between stay and aerographer rather than a shallow match on surface traits like shape, color, or texture."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused stay–aerographer entity is shown as one concrete object with a clear silhouette, structure, key parts, and a physically merged form rather than only describing the two source concepts separately.",
+        "Whether the description provides enough spatial and compositional detail, such as pose, placement, viewpoint, framing, and relation to surrounding elements, to support a clear visual layout.",
+        "Whether the visual rendering cues are specified, especially color palette, lighting, surface material, and texture, instead of leaving these major image properties undefined.",
+        "Whether the described visual details are internally consistent, with no conflicts among lighting, scale, style, and material cues.",
+        "Whether the wording is concretely imageable rather than abstract or evaluative, using specific visual nouns and adjectives instead of non-visual terms like beautiful, powerful, or meaningful."
+      ]
+    }
+  }
+}

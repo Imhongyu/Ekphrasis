@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_001",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "quantum-tuned",
+    "Sample2": "train set"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a train set after the temporal transformation, rather than becoming too abstract or turning into a different machine or object.",
+        "Whether “quantum-tuned” is expressed as a true state of the train set, with its form, structure, or constitution meaningfully altered by quantum-level tuning rather than only decorated with sci-fi visuals.",
+        "Whether the transformation changes the train set’s underlying physical design, not just its surface appearance through glow, color shifts, circuitry, or other cosmetic effects.",
+        "Whether the idea presents the train set in its final quantum-tuned state, rather than showing a story, process, or before-and-after sequence of tuning over time.",
+        "Whether the temporal logic is specifically quantum-tuned and not just generic futuristic or advanced, so the result reflects the requested temporal state rather than a broad tech-themed redesign."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the train set in its quantum-tuned state is described with concrete visual changes, including altered shape, surface treatment, structural modifications, and any visible quantum-related cues, rather than only naming the transformation in abstract terms.",
+        "Whether the description gives enough composition detail to picture the scene, including viewpoint, framing, scale, and the spatial arrangement of the train set relative to surrounding elements, so an illustrator would not have to invent the layout.",
+        "Whether the idea supplies concrete rendering cues for color, light, and material or texture, such as metallic sheen, glowing seams, translucent parts, reflections, or shadow behavior, instead of relying on vague aesthetic labels.",
+        "Whether any mood or temporal effect is conveyed through visible details rather than merely stated, and whether those details remain internally consistent without conflicting lighting, material behavior, or scale cues."
+      ]
+    }
+  }
+}

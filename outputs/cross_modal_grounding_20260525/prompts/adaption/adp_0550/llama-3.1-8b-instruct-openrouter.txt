@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a set of highly visually impactful AIGC posters for an international environmental organization, using AI technology to achieve high-precision image fusion, transforming consumer products into images of threatened animals to form a strong metaphor, with the theme of the "hidden cost" of industrial production on animal habitats, to enhance communication efficiency.
+
+Core Idea:
+A single plastic water bottle is transformed into a majestic elephant, highlighting the 'hidden cost' of industrial production on animal habitats.
+
+Visual Description:
+The image features a 3D-rendered plastic water bottle in the center, now morphed into the body of a majestic African elephant, with its signature curved tusks and wrinkled gray skin. The bottle's transparent walls are now translucent, allowing the viewer to see the intricate texture of the elephant's skin beneath. The elephant's large ears and trunk are subtly integrated into the bottle's shape, as if emerging from its transparent walls. In the background, a faint image of a lush forest is visible, hinting at the elephant's natural habitat. The overall composition is balanced, with negative space around the elephant to emphasize its transformation.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

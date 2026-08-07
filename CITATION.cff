@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use Ekphrasis, please cite the paper and this software release.
+title: 'Ekphrasis: Measuring Visual Creative Ideation in Text-Only LLMs'
+type: software
+version: 1.0.0
+date-released: 2026-08-07
+authors:
+  - family-names: Luo
+    given-names: Hongyu
+  - family-names: Wang
+    given-names: He
+  - family-names: Jing
+    given-names: Huihao
+  - family-names: Tsang
+    given-names: Hong Ting
+  - family-names: Liu
+    given-names: Yuxuan
+  - family-names: Song
+    given-names: Wuganjing
+  - family-names: Yim
+    given-names: Yauwai
+  - family-names: Li
+    given-names: Chunyang
+  - family-names: Song
+    given-names: Yangqiu
+abstract: >-
+  Ekphrasis is a 400-task benchmark for measuring Visual Creative Ideation in
+  text-only language models across usefulness, expressiveness, and novelty.
+keywords:
+  - visual creative ideation
+  - language models
+  - creativity evaluation
+  - benchmark

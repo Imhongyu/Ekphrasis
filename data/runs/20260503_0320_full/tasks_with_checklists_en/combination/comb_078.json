@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_078",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "cement mixer | superjet",
+    "distance": "0.769351"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the cement mixer and superjet are genuinely fused into one single visual entity rather than merely placed together or shown side by side.",
+        "Whether both source objects remain recognizable in the merged result instead of one source object overwhelming or replacing the other.",
+        "Whether the combination is structurally or functionally integrated, such as by connecting the mixer drum, jet body, wings, engine parts, or motion logic into a coherent design.",
+        "Whether the fusion avoids a superficial treatment, such as simply painting one object with the other object's pattern, and instead proposes a plausible combined visual mechanism."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused cement mixer–superjet is described as one concrete combined object with a clearly visible merged shape, rather than as two separate source machines or a vague fusion idea.",
+        "Whether the description specifies the fused object’s key physical features, such as its body shape, proportions, attached parts, and structural details, so an illustrator would know what to draw without inventing the design.",
+        "Whether the composition is visually anchored by stating the viewpoint, framing, scale, and spatial placement of the fused machine in the scene.",
+        "Whether the description gives concrete color, lighting, and material or texture information instead of relying on mood words or abstract qualities alone.",
+        "Whether the visual details are internally consistent, with no clashes in scale, function, style, or lighting that would make the image hard to render."
+      ]
+    }
+  }
+}

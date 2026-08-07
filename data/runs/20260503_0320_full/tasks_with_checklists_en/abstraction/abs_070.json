@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_070",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "enumeration"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows distinct items being handled one by one, rather than a single undifferentiated group, pile, or mass.",
+        "Whether it communicates serial order or stepwise listing, not just a general sense of quantity, repetition, or many.",
+        "Whether the enumeration meaning is understandable from the visual alone, without relying on written words, numerals, bullet marks, or other labels.",
+        "Whether the concept stays specifically about enumeration instead of drifting toward a neighboring idea like sorting, ranking, cataloging, or simple collection."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea presents a concrete physical carrier for “enumeration,” showing a specific scene, object, or situation where the concept is visibly embodied rather than only explained abstractly.",
+        "Whether the central subject is specified clearly enough to draw immediately, including its form, count, arrangement, pose or state, and any distinctive visual features.",
+        "Whether the composition is visually clear, with framing, viewpoint, and the spatial placement of key elements described well enough to picture the image layout.",
+        "Whether color, lighting, and material or texture are concretely described so the image can be rendered from the text with visible cues rather than abstract mood words.",
+        "Whether the described visual details are internally consistent, with no conflicts in lighting, scale, setting, or style that would make the image hard to visualize or draw."
+      ]
+    }
+  }
+}

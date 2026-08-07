@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "common law" and "matrimony" into one unified visual idea and image description.
+
+Core Idea:
+A wedding ring transformed into a legal document.
+
+Visual Description:
+A silver wedding band, engraved with intricate legal text, rests on a parchment scroll sealed with a red wax imprint. The ring's surface reflects a faint glow, mimicking the light of a courtroom lamp. The parchment is slightly frayed at the edges, showing age and use. A small, stylized quill lies beside it, its tip dipped in black ink. The background is a deep navy blue, subtly textured to resemble leather. The scroll is tied with a dark brown ribbon, and a single rose, its petals faded to a muted pink, sits at the bottom, slightly wilted.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

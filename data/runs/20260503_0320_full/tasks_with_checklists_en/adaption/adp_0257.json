@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0257",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Create a visual story poster that blends hand-drawn typography with illustration.",
+    "constraints": "1. Create a visual story poster that blends hand-drawn typography with illustration\n2. Keep information clear and style consistent"
+  },
+  "constraints": "1. Create a visual story poster that blends hand-drawn typography with illustration\n2. Keep information clear and style consistent",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept forms a clear visual story that serves a commercial communication purpose rather than only expressing a general theme or atmosphere.",
+        "Whether handwritten typography and illustration are both essential to the idea and work together in the narrative rather than one being merely decorative or added afterward.",
+        "Whether the key information can be recognized quickly and unambiguously so the poster remains easy to read and communicate.",
+        "Whether the lettering style, illustration style, and overall visual language stay consistent enough to feel unified rather than visually fragmented.",
+        "Whether the idea fits a poster-based communication scenario and speaks directly to an audience rather than drifting toward a purely artistic or abstract concept."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the entire intended image is conveyed concretely enough to be seen mentally, rather than described mainly as an abstract idea, theme, or meaning.",
+        "Whether the core subject or subjects are visually specific in form, pose, proportions, defining features, and state, so an illustrator would not need to invent the main appearance.",
+        "Whether the composition is clearly laid out through viewpoint, framing, spatial arrangement, and relative scale of elements, so the scene’s structure is drawable without guesswork.",
+        "Whether the description supplies concrete render cues such as color palette, lighting, material or texture, and atmosphere, and whether these cues are mutually consistent rather than contradictory."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:43",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

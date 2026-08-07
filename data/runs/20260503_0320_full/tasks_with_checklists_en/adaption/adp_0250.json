@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0250",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Create digital promotion ideas for the KotoPios Charity Fund, aiming to attract public attention to the issue of pet overpopulation in shelters and promote adoption behavior, demonstrating how to spread the adoption concept through digital means.",
+    "constraints": "1. Create digital promotion ideas for the KotoPios Charity Fund\n2. Need to demonstrate how to spread the adoption concept through digital means"
+  },
+  "constraints": "1. Create digital promotion ideas for the KotoPios Charity Fund\n2. Need to demonstrate how to spread the adoption concept through digital means",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly centers on the core of pet overcapacity and adoption advocacy, rather than staying at a broad theme of pet welfare or animal care.",
+        "Whether the concept genuinely reflects a digital promotion approach and clearly explains, at a conceptual level, how online media, interactive mechanisms, or digital channels can spread adoption ideas, rather than being just a static poster.",
+        "Whether the idea clearly identifies KotoPios Charity Fund as the sponsoring organization, so the audience can understand it as a public-interest communication concept from that foundation rather than a generic public-interest concept.",
+        "Whether the idea not only presents the problem but also clearly conveys an action-oriented adoption message, so the audience understands what attitude or participation step is encouraged rather than only feeling sympathy or awareness."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response concretely presents the core intended image, including the main subject and any brief-required visual elements as visible things rather than abstract ideas.",
+        "Whether the composition is specified enough to draw from, with clear spatial layout, framing, viewpoint, scale, and placement of major elements.",
+        "Whether the image has concrete visual detail across color, light, and material or texture, using specific palette and lighting conditions rather than vague mood words.",
+        "Whether the description builds atmosphere through visible cues instead of merely naming a mood.",
+        "Whether the visual details are internally consistent, with the subject, setting, lighting, and style not contradicting one another."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:45",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_046",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "reorganization"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the same elements are shown being rearranged into a new structure, rather than being replaced by different elements or transformed into something else.",
+        "Whether the visual reads specifically as reorganization, rather than as sorting, cleaning, repairing, renovating, or another adjacent kind of change.",
+        "Whether the image communicates an actual shift from one arrangement to another, not just a finished neat layout or a static sense of order.",
+        "Whether the connection to reorganization is understandable from the visual alone, without needing text labels, captions, arrows, or spoken explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “reorganization” as an actual visible scene, object, or situation rather than only explaining the concept.",
+        "Whether the core subject is visually specific enough to draw, with its form, components, state, pose, or arrangement clearly described so the illustrator does not need to invent the main details.",
+        "Whether the spatial composition is clear, including the layout, framing, viewpoint, and relative placement of the main elements.",
+        "Whether the image includes enough renderable visual attributes, such as color, lighting, material, texture, and atmosphere cues, expressed through concrete details rather than abstract mood words alone."
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_069",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "byte"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea visually points to a computing or data unit specifically, rather than to a broader or neighboring concept such as information, computer, internet, or storage in general.",
+        "Whether the concept is conveyed by the image itself rather than by text or labels such as the word byte, code-like annotations, or explanatory symbols.",
+        "Whether the visual carrier preserves the small measurable chunk aspect of a byte instead of depicting only an undifferentiated stream, network, or generic digital object.",
+        "Whether the connection to byte is direct enough to read without a multi-step verbal analogy and does not depend on a separate meaning such as bite or another unrelated association."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of a byte—the actual object, scene, or situation that would appear in the image—rather than only explaining the metaphor or abstract meaning.",
+        "Whether the core visual subject is sufficiently specified in form, scale, state, or appearance so an illustrator would not need to invent the main visual details from scratch.",
+        "Whether the spatial composition is clear, including framing, viewpoint, placement, and the relationship between major elements, so the image can be directly visualized.",
+        "Whether key rendering details are concrete, such as color, lighting, material, or texture, instead of relying on vague or purely evaluative wording.",
+        "Whether the visual details are internally consistent and avoid clashes in setting, lighting, scale, or style that would make the scene hard to depict."
+      ]
+    }
+  }
+}

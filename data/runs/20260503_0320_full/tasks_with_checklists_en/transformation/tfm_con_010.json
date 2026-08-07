@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_010",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "valley",
+    "Sample2": "skirt"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still reads as a skirt after transformation, rather than losing the target object’s identity entirely.",
+        "Whether the valley’s rules or conditions meaningfully reshape the skirt’s form, scale, material, or function, instead of the skirt staying basically unchanged.",
+        "Whether the skirt is integrated into the valley’s logic or ecosystem, rather than simply being placed somewhere inside a valley scene as a backdrop.",
+        "Whether the concept remains a transformed skirt rather than quietly becoming a different valley-native object or landscape feature that merely suggests a skirt."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the skirt itself is described concretely enough to visualize its transformed form in the valley context, including shape, drape, texture, damage, alteration, size, or other context-driven changes.",
+        "Whether the skirt’s relationship to the valley is visually specified, including where it is placed and how it sits among slopes, grass, rocks, wind, or other valley elements.",
+        "Whether the description provides concrete rendering details such as color, lighting, and material or texture instead of leaving these qualities implied or abstract.",
+        "Whether the wording translates the idea into sceneable visual language rather than metaphorical or evaluative phrasing, so an illustrator could begin drawing without inventing major missing details.",
+        "Whether the visual details are internally consistent, including the skirt, valley setting, viewpoint, scale, and lighting not conflicting with one another."
+      ]
+    }
+  }
+}

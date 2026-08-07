@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_056",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_far",
+  "task_properties": {
+    "cob_item": "tautness | silverfish",
+    "distance": "0.846370"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain identifiable in the result, so the entity still reads as a silverfish while also conveying tautness.",
+        "Whether tautness is built into the entity’s form or function, rather than appearing only as an added pose, background condition, or surface effect.",
+        "Whether the two sources are truly fused into one unified entity, instead of a silverfish merely attached to, wrapped by, or placed beside something taut.",
+        "Whether the connection between tautness and silverfish is conceptually substantive rather than superficial, rather than relying only on vague shared traits like slenderness, tension, or sheen."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described concretely as a single integrated form, not just \"tautness\" and \"silverfish\" listed separately, but one clear hybrid creature or object with visible merged traits.",
+        "Whether the core silhouette and structure of the fused entity are specific enough to draw, including proportions, body segments, limbs, antennae, tail shape, tension lines, or other defining structural features.",
+        "Whether the description specifies surface qualities such as color, material, and texture, so the fused result has a renderable look rather than an abstract concept.",
+        "Whether the image includes clear spatial and compositional information, such as pose, viewpoint, framing, and how the fused entity is positioned in the scene.",
+        "Whether the visual details are internally consistent and supported by concrete cues, such as lighting, atmosphere, and scale, rather than remaining vague or contradictory."
+      ]
+    }
+  }
+}

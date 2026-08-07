@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_tem_003",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "deep-time fossilized",
+    "Sample2": "sarcophagus"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object remains clearly recognizable as a sarcophagus after the transformation, with enough coffin or sepulchral cues to identify the source concept.",
+        "Whether “deep-time fossilized” is conveyed as a genuine material and structural change, such as mineralization, stone-like replacement, or geological embedding, rather than only surface weathering.",
+        "Whether the sarcophagus’s underlying form has been reshaped by long-term fossilization, not merely left intact with a fossil-like coating or worn exterior.",
+        "Whether the image reads as a single transformed state of the sarcophagus, rather than as a before-and-after sequence or time-lapse narrative of fossilization."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the sarcophagus in its deep-time fossilized state is described with concrete, drawable details such as altered shape, cracked surfaces, mineral encrustation, buried edges, erosion, or other visible signs of fossilization rather than only general words like \"ancient\" or \"transformed\".",
+        "Whether the description specifies the image’s spatial presentation, including the sarcophagus’s framing, angle, scale, placement in the scene, and relation to surrounding ground, rock, dust, or ruin so an illustrator can compose it.",
+        "Whether the visual language clearly covers surface, material, color, and light, such as stone texture, petrified layers, sediment colors, weathering patterns, shadows, or reflective mineral effects, instead of leaving rendering-critical details implicit.",
+        "Whether any atmosphere or temporal feeling is built through visible cues rather than merely named, such as deep burial marks, geological compression, fossil strata, or age-worn surface evidence, rather than only saying the object feels \"prehistoric,\" \"mysterious,\" or \"eerie\".",
+        "Whether the description is internally consistent in its visual claims so the sarcophagus is not simultaneously presented as fully intact and heavily eroded in incompatible ways, or as belonging to conflicting material states that cannot be shown together."
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0536",
+  "task_type": "adaption",
+  "task_subtype": "Educational Communication",
+  "task_properties": {
+    "task_breif": "Design the popular science picture book 'Endless Rats,' based on 'The Plague' for infectious disease science communication. Select historical epidemics or contemporary pandemics as themes, design character images and story narratives, integrate scientific knowledge points and humanistic reflections, suitable for children or teenagers, including multiple layers such as introduction, story, and supplementary knowledge.",
+    "constraints": "1. It needs to combine historical research, medical knowledge, and illustration creation, emphasizing the educational significance and emotional resonance of science communication."
+  },
+  "constraints": "1. It needs to combine historical research, medical knowledge, and illustration creation, emphasizing the educational significance and emotional resonance of science communication.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly functions as an educational science picture book for children or teens, rather than drifting into an adult-oriented horror, social critique, or general historical story.",
+        "Whether it is grounded in a specific historical infectious disease or contemporary outbreak as the adaptation basis, instead of only borrowing the mouse/plague/disaster imagery without a direct epidemic communication focus.",
+        "Whether it explicitly supports the brief’s multi-layered structure, such as an introduction, story narrative, and knowledge supplement, rather than presenting only a single plot line or standalone illustration concept.",
+        "Whether it meaningfully combines historical research, medical knowledge, and humanistic reflection in the concept itself, rather than leaning only toward factual explanation or only toward emotional symbolism.",
+        "Whether the characters, narrative tone, and information density are appropriate and understandable for young readers, while still creating emotional resonance and educational value."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the entire intended image concretely enough to visualize at a glance, including the main subject, its setting, and all brief-required visual elements, rather than only stating the concept or meaning.",
+        "Whether the core subject is imageable in concrete visual terms, with clear details about form, pose, proportions, orientation, and distinguishing features so an illustrator would not need to invent the subject’s appearance.",
+        "Whether the composition is specified clearly, including framing, viewpoint, spatial arrangement, scale relationships, and how the major elements are positioned relative to one another.",
+        "Whether the description gives enough visual rendering information, such as color palette, lighting, and material or texture cues, to support a concrete image without major guesswork.",
+        "Whether the visual details are internally consistent and grounded in observable cues, with no contradictions in lighting, scale, style, or environment, and without relying mainly on abstract, mood-only, or decorative language."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:04",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

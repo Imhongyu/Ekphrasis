@@ -1,0 +1,30 @@
+{
+  "task_id": "comb_080",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "paper towel | reclining chair",
+    "distance": "0.769264"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea reads as one merged object rather than a paper towel simply placed on, draped over, or attached to a reclining chair.",
+        "Whether both source objects remain recognizable in the fused result instead of one being lost or reduced to an unidentifiable hint.",
+        "Whether the paper towel contributes structurally or functionally to the combined form rather than appearing only as surface decoration, texture, or color.",
+        "Whether the reclining chair’s distinctive reclining structure and function are preserved in the fusion rather than being replaced by a generic seat-like shape.",
+        "Whether the connection between the two sources is based on meaningful structural integration rather than a loose match on shallow shared traits like softness, curves, or light color."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused paper towel–reclining chair is described as a concrete single object with visible form, structure, and attachment points, rather than only mentioning the two source objects separately.",
+        "Whether the description gives enough visual detail about the object’s shape, proportions, posture, and key parts that an illustrator could sketch the fused entity without guessing the major design.",
+        "Whether the image includes clear composition cues such as viewpoint, placement in frame, and the relation between the fused object and any surrounding elements, so the scene’s layout is visible.",
+        "Whether the description specifies material, texture, color, and lighting in a way that supports rendering the fused object, rather than leaving these visual qualities vague or entirely absent.",
+        "Whether the visual details are internally consistent, with no conflicts in scale, structure, or lighting that would make the fused chair-paper towel object hard to picture."
+      ]
+    }
+  }
+}

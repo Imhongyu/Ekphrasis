@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_082",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "foulness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea maps to foulness itself rather than a nearby concept like general dirtiness, decay, ugliness, sickness, or disgust.",
+        "Whether the image can communicate the concept without text or labels, so the meaning comes from the visual content alone.",
+        "Whether the chosen visual carrier is specific to foulness instead of a generic symbol for bad, negative, or unpleasant.",
+        "Whether the idea shows foulness directly as a quality or state rather than only showing a reaction to it, its cleanup, or some other consequence."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents a concrete physical carrier for “foulness” — a specific scene, object, creature, or situation that can be drawn, rather than only explaining what foulness means.",
+        "Whether the central subject is visually specific enough to sketch — with clear form, size, pose or state, and distinctive features, instead of leaving the main subject largely to the reader’s imagination.",
+        "Whether the image’s composition is concretely laid out — including framing, viewpoint, spatial arrangement, and how the main elements relate to one another.",
+        "Whether the visual rendering cues are sufficiently grounded — such as color palette, lighting, material, texture, and surface condition, rather than relying on abstract mood words alone.",
+        "Whether the described visual details are internally consistent — so that the scene does not contain conflicting lighting, scale, or style cues that would prevent a clear image from being formed."
+      ]
+    }
+  }
+}

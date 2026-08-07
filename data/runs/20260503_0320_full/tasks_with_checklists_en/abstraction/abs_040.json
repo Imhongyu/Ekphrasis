@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_040",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "shortcut"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image directly shows a shorter path or a step-bypass to the same destination, rather than merely suggesting speed, urgency, or motion.",
+        "Whether it stays specific to “shortcut” instead of drifting into neighboring ideas like efficiency, convenience, an easy solution, or simply “fast.”",
+        "Whether the concept is understandable from the visual alone, without relying on text, captions, labels, or spoken explanation to make the shortcut meaning clear.",
+        "Whether the visual carrier is a concrete, legible scene or object that naturally maps to taking a shorter route, rather than a generic symbol or a multi-step metaphor that needs extra interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely shows the physical carrier of “shortcut” — the actual scene, object, or situation that visually represents the shortcut — rather than only explaining the concept in words.",
+        "Whether the core visual subject is sufficiently specified in form, scale, pose, and distinctive features so an illustrator could draw it without inventing the main appearance from scratch.",
+        "Whether the spatial composition is clear, including layout, viewpoint, foreground/background relations, and how the key elements are arranged in the image.",
+        "Whether concrete color, lighting, and material or texture cues are provided instead of relying on vague mood words or purely abstract descriptors.",
+        "Whether the visual details are internally consistent and do not conflict with each other in ways that would make the image impossible or unclear to render."
+      ]
+    }
+  }
+}

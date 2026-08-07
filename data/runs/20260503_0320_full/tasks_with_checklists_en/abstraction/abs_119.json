@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_119",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "otherworld"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea still conveys an elsewhere beyond ordinary reality rather than just something strange, magical, surreal, or unfamiliar.",
+        "Whether it avoids drifting into a neighboring concept such as fantasy, sci-fi, dream, heaven or afterlife, or alienness that would change the target meaning.",
+        "Whether the concept can be understood from the visual itself alone, without relying on written words, captions, or naming the idea in the image.",
+        "Whether the link to otherworld is direct enough to read visually, rather than needing a multi-step symbolic explanation or an arbitrary metaphor."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the physical carrier of “otherworld” — the actual scene, object, or situation shown in the image — rather than only explaining the concept’s meaning.",
+        "Whether the core subject is visually specific enough in form, proportions, pose or state, and distinguishing features that an illustrator could begin drawing without inventing major details.",
+        "Whether the composition is clearly described, including setting, spatial arrangement, viewpoint or framing, and how the main elements relate to one another.",
+        "Whether the description provides concrete rendering cues such as color palette, lighting, and material or texture, rather than leaving the image too vague to visualize.",
+        "Whether the visual details are internally consistent, with no conflicts in lighting, scale, environment, or style that would make the image impossible or unclear to render."
+      ]
+    }
+  }
+}

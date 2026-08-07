@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0866",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Conduct brand identity design and VI visual application for Yameidada Children's Art, with the design concept of 'Encounter Art, Foresee the Future'. The brand image building should embody a vibrant education and reflect the core value that the most beautiful art comes from innocent childlike hearts.",
+    "constraints": "1. Service scope includes brand identity design and VI visual application"
+  },
+  "constraints": "1. Service scope includes brand identity design and VI visual application",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea is built as a true brand identity system for Yameidada Children's Art rather than drifting into a generic art poster, exhibition concept, or unrelated visual theme.",
+        "Whether the concept can extend coherently into VI visual applications across multiple touchpoints instead of working only as a single logo or standalone image.",
+        "Whether the idea meaningfully expresses 'Encounter Art, Foresee the Future' as a forward-looking children's art education message rather than only repeating literal keywords like art and children.",
+        "Whether the tone and positioning fit a children’s art education brand by conveying innocence, vitality, and educational warmth rather than an adult, elite, or purely gallery-style atmosphere.",
+        "Whether the brand meaning is self-evident from the visual concept itself without depending on explanatory text to connect it to the brief."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the entire intended image immediately visible in the mind, including the core subject and all brief-critical visual elements, so a capable illustrator could start drawing without inventing major details.",
+        "Whether the main subject is specified concretely enough in form, pose or action, proportions, and distinguishing features that the reader knows exactly what it looks like.",
+        "Whether the spatial composition is clear, including framing, viewpoint, placement of elements, and their relative sizes or depth relationships.",
+        "Whether color, lighting, and material or texture are described with concrete visual cues rather than left as vague mood words or abstract impressions.",
+        "Whether the described visual details are internally consistent, with no conflicts in style, lighting, scale, or environment."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:05",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_011",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "misfortune"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to misfortune specifically rather than a neighboring concept such as sadness, danger, failure, tragedy, or simple bad luck.",
+        "Whether the concept is communicated through the image alone, without needing captions, labels, numbers, or other text to explain it.",
+        "Whether the proposed visual carrier is specific enough to avoid a generic negative or bad symbol, instead preserving the particular sense of unlucky or unfortunate circumstances.",
+        "Whether the connection to misfortune is immediate and direct, rather than requiring a metaphorical chain or several steps of interpretation to make sense."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “misfortune” as a specific scene, object, or situation that can actually be drawn, rather than only explaining what misfortune means.",
+        "Whether the main subject is visually specified enough to sketch without guessing, including its form, pose or state, key parts, and distinguishing features.",
+        "Whether the composition is clear, with the spatial layout, viewpoint, scale relationships, and placement of elements described so the image structure is apparent.",
+        "Whether the visual rendering cues are concrete, including color, lighting, material or texture, and surface details, instead of only using abstract mood words.",
+        "Whether the description is internally consistent as an image, with no conflicts in lighting, setting, scale, or style."
+      ]
+    }
+  }
+}

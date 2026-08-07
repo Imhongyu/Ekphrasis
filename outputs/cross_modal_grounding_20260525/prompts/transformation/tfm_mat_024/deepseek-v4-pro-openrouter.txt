@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a axe made of refraction, and create a visual idea and image description.
+
+Core Idea:
+An axe with a faceted glass head, its prismatic edge splitting white light into a fan of colored rays that streak across a wooden stump.
+
+Visual Description:
+A transparent, heavy axe hovers just above a weathered wooden chopping block. Its handle is a thick, cylindrical rod of optical glass, polished to a high gloss, while the blade is a broad wedge faceted into multiple prism-like planes. A single strong beam of white daylight enters from the upper left, strikes the axe’s head, and immediately splits into a wide, arching spectrum of red, orange, yellow, green, blue, and violet light. The colored rays fall across the stump and the floor, forming a vibrant rainbow stripe that warps over the uneven wood grain. Along the axe’s cutting edge, a thin, brilliant line of prismatic color glows continuously. Inside the glass body, tiny trapped air bubbles and fine stress cracks scatter specks of cyan and magenta light. A few wood chips, caught in mid-air beside the blade, are illuminated by the passing spectrum, their edges tinted with soft color. The scene is frozen, motionless.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

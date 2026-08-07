@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_012",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "chipped-and-cracked",
+    "Sample2": "nightstand"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object is still clearly recognizable as a nightstand, with key furniture cues like a tabletop, storage compartment, legs, or drawers still legible.",
+        "Whether the chipped-and-cracked condition changes the nightstand's actual structure or form, not just its surface appearance with scratches, dirt, fading, or discoloration.",
+        "Whether the transformation specifically reads as chipped-and-cracked rather than a different temporal state such as generic aging, rusting, decaying, fossilizing, or collapsing.",
+        "Whether the concept presents the nightstand in its transformed state directly, instead of showing a before/after story, a repair process, or the moment it breaks."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the nightstand is described in a concretely visible chipped-and-cracked state, with specific damage cues such as broken corners, split wood, missing fragments, fissures, or worn edges rather than a generic claim of damage.",
+        "Whether the nightstand’s physical form and structure are clear enough to draw, including its shape, size or proportions, number of drawers or legs, and any asymmetry caused by the chipping or cracking.",
+        "Whether the image’s spatial presentation is concrete, including viewpoint, framing, and the nightstand’s placement relative to nearby space or objects instead of leaving the composition vague.",
+        "Whether the surface qualities are visually legible through concrete material, color, lighting, and texture details such as wood grain, exposed splinters, faded finish, shadowing in cracks, or dust in the chipped areas rather than relying on mood words alone."
+      ]
+    }
+  }
+}

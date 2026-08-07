@@ -1,0 +1,27 @@
+{
+  "task_id": "abs_083",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "hideousness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea visually conveys hideousness specifically rather than drifting to a neighboring concept such as horror, disgust, decay, violence, or moral evil.",
+        "Whether the concept can be understood from the image alone, without relying on text, captions, labels, or spoken explanation.",
+        "Whether the visual carrier is a concrete, legible source of hideousness rather than a generic ugly or bad cliché that could stand for many negative ideas.",
+        "Whether the connection between the visual and hideousness is immediate and direct, rather than requiring a chain of symbolic or verbal interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description actually presents a concrete physical carrier for “hideousness” — a specific scene, person, object, or creature that can be pictured — rather than only explaining the concept in words.",
+        "Whether the core subject is visually specific enough to sketch, including form, proportions, facial or body features, deformation, surface details, or other defining traits, so the reader does not have to invent the main look.",
+        "Whether the description gives enough composition and spatial information, such as viewpoint, framing, placement, and relationships between elements, to let an illustrator place the image on the canvas.",
+        "Whether the image includes clear visual rendering cues like color, lighting, material, and texture instead of relying on mood words alone, and whether those cues are mutually compatible rather than contradictory."
+      ]
+    }
+  }
+}

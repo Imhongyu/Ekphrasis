@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "conglomeration" into a visual idea and image description.
+
+Core Idea:
+A single chandelier assembled from hundreds of mismatched, scavenged table lamps, all wired together and glowing as one chaotic, unified light source.
+
+Visual Description:
+A massive, spherical chandelier hangs in the center of the frame, constructed entirely from a dense cluster of different table lamps. Each lamp retains its original form—brass banker's shades, green glass library domes, chrome articulated arms, ceramic ginger jar bases, and pleated fabric shades—all crammed and bolted together into a single tangled mass. Frayed cloth-wrapped electrical cords drip from the structure, looping and knotting before converging at a central ceiling canopy. Every bulb glows with a warm, uneven intensity, casting overlapping pools of light and a complex web of hard shadows against a bare concrete wall. The brass elements gleam dully, the fabric shades appear jaundiced, and the glass shades emit a murky, greenish luminescence. The overall texture is one of dense, cluttered abundance, with sharp metallic edges and soft, dusty surfaces competing for space.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

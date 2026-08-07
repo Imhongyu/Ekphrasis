@@ -1,0 +1,30 @@
+{
+  "task_id": "tfm_mat_016",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "wool",
+    "Sample2": "sprouts"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the sprouts are still clearly recognizable as sprouts, rather than becoming an abstract wool tuft or a different object.",
+        "Whether wool is the actual constitutive material of the sprouts, not just a surface texture, coating, or printed pattern on ordinary sprouts.",
+        "Whether wool’s physical properties change the sprouts’ form—such as making them fibrous, soft, fluffy, tangled, compressible, or draped—instead of only changing color or surface finish.",
+        "Whether the transformation applies to the sprouts as a whole, including the main visible parts, rather than only to one section or a few added wool accents.",
+        "Whether the idea uses wool specifically as the material basis, rather than substituting a different fabric or generic soft material that only resembles wool."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the sprouts are concretely reimagined in wool, with visible changes to silhouette, edges, surface texture, and structural details that make the material transformation readable at a glance.",
+        "Whether the core subject’s form is specific enough to draw without guessing, such as size, growth stage, cluster shape, stem and leaf arrangement, and key proportions.",
+        "Whether the spatial setup is clear, including framing, viewpoint, placement of the sprouts, and their relation to any surrounding elements.",
+        "Whether the description supplies concrete color, lighting, and texture cues instead of only mood words, so the wool material can be visually rendered.",
+        "Whether the details are internally consistent, with no clashes in material behavior, scale, or lighting that would make the image ambiguous or impossible."
+      ]
+    }
+  }
+}

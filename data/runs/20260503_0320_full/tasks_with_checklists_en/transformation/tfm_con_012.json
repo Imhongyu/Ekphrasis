@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_012",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "field_cultivated",
+    "Sample2": "ladybug"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the cultivated field actually reshapes the ladybug’s form, scale, behavior, or role, rather than leaving it essentially unchanged and merely surrounded by crops.",
+        "Whether the field is acting as a governing system on the ladybug, not just a backdrop, so the idea reflects field-specific constraints or functions instead of a simple scene placement.",
+        "Whether the transformed concept still reads clearly as a ladybug, rather than quietly turning into a different insect, a generic farm creature, or a field object.",
+        "Whether the idea is specifically grounded in a cultivated field’s logic, such as managed rows, crops, harvesting, irrigation, or human agricultural intervention, rather than a vague natural landscape."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the ladybug itself is described concretely as visually transformed by the cultivated-field setting, including any changes to its shell pattern, size, posture, appendages, surface texture, or other visible traits, rather than only naming it in a field.",
+        "Whether the spatial composition is clear enough to picture, including where the ladybug is placed in relation to crops, soil, stems, rows, the horizon, or other field elements, and from what viewpoint the scene is seen.",
+        "Whether the description gives explicit visual cues for color, lighting, and texture or material so an illustrator would not have to invent these major renderable details.",
+        "Whether any mood or atmosphere is built through observable details rather than only named abstractly, and whether those details remain internally consistent with one another."
+      ]
+    }
+  }
+}

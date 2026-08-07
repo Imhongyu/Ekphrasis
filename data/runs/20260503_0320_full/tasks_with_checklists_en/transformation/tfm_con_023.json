@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_con_023",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "desert_vegetation",
+    "Sample2": "keyboard"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the keyboard is genuinely reshaped by desert-vegetation conditions, such as drought tolerance, sand exposure, heat, or plant-like adaptation, rather than merely being placed beside desert plants.",
+        "Whether the result still reads as a keyboard at a glance, instead of becoming an unrelated desert plant or another native object.",
+        "Whether the keyboard’s core structure or input logic remains present in some transformed form, rather than being fully replaced by a generic plant shape with no keyboard identity.",
+        "Whether the transformation is driven by the specific logic of desert vegetation, not just a generic desert setting or a decorative cactus-in-the-background treatment."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the keyboard is described concretely as the main transformed object, including its shape, key layout, proportions, and the specific ways desert vegetation has physically altered it.",
+        "Whether the relationship between the keyboard and the desert vegetation is visually explicit, including how plants, sand, cacti, vines, or roots are arranged around, on, inside, or through the keyboard.",
+        "Whether the composition is specific enough to draw, including viewpoint, framing, scale, and spatial arrangement so the foreground, background, and object placement are clear.",
+        "Whether color, material, and surface qualities are concretely specified, including textures, weathering, lighting, and palette details that make the image renderable."
+      ]
+    }
+  }
+}

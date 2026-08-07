@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_068",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "birthrate"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual makes the rate aspect clear by implying births over time or per unit of population, rather than only showing a single baby, birth event, or pregnant person.",
+        "Whether the idea works at a population or demographic level instead of reading as an individual family, motherhood, or childbirth scene.",
+        "Whether the concept can be understood from the image alone without needing captions, labels, numbers, or verbal explanation.",
+        "Whether the visual carrier maps directly to birthrate rather than requiring several steps of interpretation or a loose symbolic leap.",
+        "Whether the idea stays specific to birthrate instead of drifting to a neighboring concept like fertility, parenthood, pregnancy, or general population growth."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea is shown through a concrete visual carrier, such as a specific scene, object, or situation that can actually be drawn, rather than only explaining what \"birthrate\" means in words.",
+        "Whether the main visual subject is described with enough specificity that its form, scale, pose or state, and key features are clear instead of leaving the illustrator to invent its appearance.",
+        "Whether the description provides enough compositional information, including placement of the main elements, viewpoint, framing, and relationships between objects or figures, to visualize the image spatially.",
+        "Whether the image includes concrete visual details of color, light, and material or texture, rather than relying on vague or purely evaluative language.",
+        "Whether the visual details are internally consistent and imageable, without contradictions in time, lighting, scale, or style, and without unsupported mood words."
+      ]
+    }
+  }
+}

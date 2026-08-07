@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_018",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "marble",
+    "Sample2": "nightstand"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept still reads as a nightstand, with the bedside-table identity, proportions, and core furniture function remaining recognizable.",
+        "Whether marble is the actual constitutive material of the whole object rather than just a marble texture, color, or surface skin applied over another base form.",
+        "Whether marble’s physical behavior meaningfully shapes the design, such as through carved slabs, thick rigid masses, brittle edges, or heavy monolithic construction instead of a normal wooden nightstand shape.",
+        "Whether marble is not merely added as separate decorative pieces like inlays, chips, or glued-on ornaments, but instead forms the object itself.",
+        "Whether the idea uses marble specifically, not a different stone-like substitute that changes the requested material transformation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed nightstand is described with concrete, drawable form details, such as its silhouette, proportions, legs, drawer shape, edges, and any structural changes caused by the marble material, rather than only saying it is marble or elegant.",
+        "Whether the description specifies material-visible surface cues, such as veining, polish or roughness, reflectivity, edge chipping, weight, or stone thickness, so the marble finish can actually be visualized.",
+        "Whether the idea includes enough visual scene information to place the object, including viewpoint, framing, and its relation to surrounding space or nearby objects, instead of describing the concept in isolation.",
+        "Whether the text translates mood into visible cues rather than naming the mood alone, for example by using light, shadow, color temperature, and texture to create the atmosphere instead of relying on abstract words like luxurious or serene."
+      ]
+    }
+  }
+}

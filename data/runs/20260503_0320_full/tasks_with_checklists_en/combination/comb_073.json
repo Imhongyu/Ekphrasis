@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_073",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_medium",
+  "task_properties": {
+    "cob_item": "natives | squid",
+    "distance": "0.769548"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain recognizable in the final concept, with neither natives nor squid being effectively erased or dominating completely.",
+        "Whether the result reads as one fused entity rather than two separate things simply placed together, stacked, or attached.",
+        "Whether the squid and native elements participate in the same body or system in a functional or structural way, instead of one serving only as costume, ornament, or surface pattern.",
+        "Whether the fusion is based on meaningful conceptual or structural correspondence, rather than a shallow shared trait like similar shape, color, or texture."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused natives-squid entity is presented as one concrete, drawable form, with clear body structure, proportions, merged features, and material or texture details rather than only describing the two source things separately or in abstract terms.",
+        "Whether the description gives enough spatial and compositional information, such as pose, framing, viewpoint, scale, and the relationship between the fused entity and any surroundings, so the image can be laid out without major guesswork.",
+        "Whether the visual rendering cues are concrete, including color palette, lighting, surface finish, and texture, instead of relying on vague or evaluative wording.",
+        "Whether the image’s mood is built through visible details and remains internally consistent, with atmosphere supported by scene cues and no contradictions in scale, lighting, style, or physical form."
+      ]
+    }
+  }
+}

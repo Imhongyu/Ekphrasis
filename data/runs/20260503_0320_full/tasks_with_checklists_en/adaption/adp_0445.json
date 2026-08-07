@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0445",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "To participate in the Welfare Lottery public interest creative theme activity, you need to design a poster in A3 size, JPG format, with PSD/AI source files attached, single or series (≤3 pieces), with a deadline of July 25, 2026.",
+    "constraints": "1. All works must include the China Welfare Lottery logo; photographic works must be related to Welfare Lottery public interest funded projects"
+  },
+  "constraints": "1. All works must include the China Welfare Lottery logo; photographic works must be related to Welfare Lottery public interest funded projects",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the core message clearly focuses on China Welfare Lottery public interest communication and its social impact, rather than becoming a generic charity theme or a lottery-brand promotion.",
+        "Whether the visual concept itself makes the connection between 'Welfare Lottery' and public interest outcomes easy to understand, instead of relying on captions or explanatory text to complete the meaning.",
+        "Whether the China Welfare Lottery logo is naturally and clearly integrated into the poster concept, rather than appearing missing or added as an afterthought.",
+        "Whether, if the idea uses photography, the subject matter is directly tied to a China Welfare Lottery public interest funded project rather than any unrelated positive social scene.",
+        "Whether the concept is compact enough to work as one A3 poster or a short series of up to 3 images without needing a long narrative to convey the campaign point."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core image is described concretely enough to make the intended subject clear, especially the element that most needs concrete presentation, rather than being left at an abstract or conceptual level.",
+        "Whether the spatial composition is specified well enough to visualize the scene layout, including framing, viewpoint, scale, and the relative placement of the main elements.",
+        "Whether the description provides concrete rendering cues for color, lighting, material, and texture instead of leaving those visual decisions undefined.",
+        "Whether any stated mood or atmosphere is supported by visible details and the description avoids internal contradictions that would make the image hard to render consistently.",
+        "Whether the wording is imageable rather than merely ornate, giving an illustrator enough concrete visual information to begin drawing without having to invent major details."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:49",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

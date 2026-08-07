@@ -1,0 +1,28 @@
+{
+  "task_id": "tfm_tem_022",
+  "task_type": "transformation",
+  "task_subtype": "temporal",
+  "task_properties": {
+    "Sample1": "erosion-worn",
+    "Sample2": "toaster"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the toaster remains clearly identifiable as a toaster after the temporal transformation, rather than becoming an unrecognizable lump or a different object.",
+        "Whether erosion has substantially reshaped the toaster’s form or structure, such as by wearing away edges, thinning parts, hollowing sections, or truncating features, instead of only adding surface cracks, dirt, or discoloration.",
+        "Whether the result conveys erosion-worn specifically, meaning material worn down by long-term erosion, rather than a more generic old, rusty, decayed, or weathered look.",
+        "Whether the transformation is presented as a final state of the toaster, not as a before/after sequence or a story about it being gradually eroded over time."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the toaster’s erosion-worn condition is shown through specific visible damage, such as pitting, rust, flaked paint, corroded edges, warped metal, or missing parts, rather than only being described as old, worn, or aged.",
+        "Whether the toaster’s core form is clearly specified, including its silhouette, proportions, slots, lever, dial, base, and other structural features, so its basic design is unmistakable.",
+        "Whether the description includes enough concrete visual cues for composition and rendering, such as viewpoint, framing, color palette, lighting, and surface texture or material.",
+        "Whether the details remain internally consistent, with no contradictory materials, decay levels, or lighting conditions that would make the toaster hard to visualize as one coherent scene."
+      ]
+    }
+  }
+}

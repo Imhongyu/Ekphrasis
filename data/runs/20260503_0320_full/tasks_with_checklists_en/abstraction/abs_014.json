@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_014",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "ridicule"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the image shows a clear act of mocking or belittling aimed at a specific target, rather than general laughter, amusement, or comedy.",
+        "Whether the concept of ridicule remains distinct from nearby ideas like insult, contempt, teasing, humiliation, bullying, or sarcasm.",
+        "Whether the visual meaning can be understood without text, labels, speech bubbles, or explanation to identify what is being ridiculed.",
+        "Whether the visual carrier is a direct, concrete scene or relationship for ridicule, rather than a vague negative symbol or a metaphor that requires several interpretive steps."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the physical carrier of “ridicule” is shown concretely, using a specific scene, object, or interaction with visible actions and details rather than only explaining the meaning in abstract terms.",
+        "Whether the central figures or objects are visually specific enough to draw, including form, pose, facial expression, gestures, scale, or distinctive features.",
+        "Whether the composition is clear, including spatial arrangement, framing, viewpoint, and how the main elements relate to each other in the scene.",
+        "Whether the image is grounded in renderable visual cues such as color, light, material, texture, and atmosphere instead of vague evaluative words.",
+        "Whether the described visual details are mutually consistent, with no clashes in lighting, setting, scale, or scene logic that would make the image hard to visualize."
+      ]
+    }
+  }
+}

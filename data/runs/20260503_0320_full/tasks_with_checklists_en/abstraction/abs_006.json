@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_006",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "indecision"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea specifically shows being unable to choose between options, rather than drifting into a neighboring state like confusion, doubt, hesitation, or anxiety.",
+        "Whether the meaning is readable from the visual scene itself without relying on text, labels, captions, or verbal explanation.",
+        "Whether the visual carrier has a direct, recognizable link to indecision instead of depending on a generic symbol or cliché that could stand for many different ideas.",
+        "Whether the concept of unresolved choice is preserved, with competing paths or alternatives still open, rather than showing a decision already made or the situation reduced to a different kind of conflict."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea is shown through a concrete, drawable carrier—a specific scene, object, or situation that can be pictured directly rather than explained only in abstract or metaphorical terms.",
+        "Whether the central subject’s visual form and indecisive action are clearly specified, including pose, gesture, orientation, or repeated alternatives that tell an illustrator what to draw.",
+        "Whether the composition is visually grounded, with a clear subject placement, spatial arrangement of elements, and viewer perspective or distance.",
+        "Whether the description provides enough rendering cues to visualize the image, such as color, lighting, material or texture, and atmosphere, using concrete visual evidence rather than only naming a mood.",
+        "Whether the visual details are internally consistent, with no conflicting lighting, scale, setting, or action details that would make the image hard to render coherently."
+      ]
+    }
+  }
+}

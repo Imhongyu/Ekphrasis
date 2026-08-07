@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0932",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Project Name: Capital Airport Commercial Map and Signage Design Project. The annual budget is RMB 120,000, and the service period runs from the contract signing date until project completion. Elements in the design must be free of copyright disputes, and an original copyright commitment letter with an official seal must be submitted.",
+    "constraints": "1. Qualification requirement: Must be an independent legal entity enterprise or public institution registered within China."
+  },
+  "constraints": "1. Qualification requirement: Must be an independent legal entity enterprise or public institution registered within China.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly supports airport commercial wayfinding by helping passengers identify, locate, or understand commercial spaces and sign information, rather than becoming generic airport-themed decoration.",
+        "Whether the concept fits the airport public-space context by being easy to read quickly, clear at a glance, and appropriate for high-traffic passenger flow, rather than relying on slow interpretation or exhibition-style storytelling.",
+        "Whether the idea preserves both required functions of the project—commercial map and signage graphics—by integrating map logic, spatial hierarchy, and sign system elements, rather than addressing only one part superficially.",
+        "Whether the idea can be executed with original or rights-cleared visual elements without relying on copyrighted characters, logos, landmarks, or borrowed graphics that would create copyright risk.",
+        "Whether the concept is realistic for a domestic qualified service provider to implement within a commercial airport project, without assuming an incompatible production model, legal arrangement, or asset source that would make delivery impractical."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the main image-defining element in concrete visual terms, including its form, key features, pose or state, and other details that let the intended image be seen directly rather than only explained abstractly.",
+        "Whether the composition is clearly specified, including framing, viewpoint, foreground/background arrangement, relative scale, and where the major elements sit in the image.",
+        "Whether color, lighting, and material or texture are explicitly described with enough specificity to guide rendering rather than leaving these visual layers unspecified.",
+        "Whether the intended mood or atmosphere is conveyed through visible cues such as setting, light, weather, objects, or spatial design instead of being only named as an emotion or impression.",
+        "Whether the visual details are internally consistent, with no conflicting cues about time of day, illumination, scale, style, or other image-defining properties."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:04",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

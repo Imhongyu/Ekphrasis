@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_023",
+  "task_type": "abstraction",
+  "task_subtype": "relational_structural",
+  "task_properties": {
+    "abs_concept": "dependency"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly shows that one thing needs another to function, survive, or proceed, rather than merely being near, connected to, or associated with it.",
+        "Whether the visual relationship is specifically dependent and asymmetric, with one side relying on the other rather than showing mutual partnership, simple interaction, or equal balance.",
+        "Whether the concept is understandable from the image alone without labels or explanation to identify what depends on what.",
+        "Whether the idea stays focused on dependency instead of drifting toward nearby abstract ideas such as support, attachment, cooperation, trust, or causation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the core visual carrier of \"dependency\" is shown concretely as a specific scene, object, or situation with clear physical relationships rather than only explaining the concept in words.",
+        "Whether the dependent subject is visually identifiable enough to draw, including its form, state, pose, or mechanism of dependence, so the illustrator does not have to invent the main visual details.",
+        "Whether the composition is described clearly, including spatial arrangement, framing, viewpoint, and how the dependent elements are positioned relative to each other.",
+        "Whether renderable surface details are provided, such as color, light, material, and texture, instead of leaving the image visually generic.",
+        "Whether the described visuals are internally consistent and build mood through concrete imagery, with no contradictions in scale, setting, or lighting."
+      ]
+    }
+  }
+}

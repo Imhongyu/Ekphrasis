@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "accomplishment" into a visual idea and image description.
+
+Core Idea:
+A pair of calloused, clay-covered hands places a final, perfectly smooth ceramic leaf onto the uppermost branch of a towering, intricately sculpted porcelain tree.
+
+Visual Description:
+In the center of the frame, a pair of deeply wrinkled, clay-dusted hands hovers at the apex of a towering porcelain tree. The fingers gently pinch a single, perfectly smooth, translucent white ceramic leaf, suspending it millimeters above a waiting notch on the highest jagged branch. Beneath this focal point, the tree trunk twists downward, constructed from thousands of individually sculpted, textured porcelain scales that overlap like thick armor. A concentrated beam of warm, amber sunlight cuts across a dark, dusty background, illuminating the translucent leaf so it glows brightly from within. The dense lower branches are submerged in deep, cool violet shadows, emphasizing the sharp, rigid angles of the fired clay. Tiny flecks of dried, chalky slip cling to the weathered fingertips, contrasting with the flawless, glossy glaze of the uppermost foliage.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

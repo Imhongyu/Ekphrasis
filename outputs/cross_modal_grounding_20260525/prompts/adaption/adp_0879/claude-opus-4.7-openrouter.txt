@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual archive system for science-themed exhibitions, designing a grid structure inspired by scientific cataloging archives and field research, and develop a systematic classification and annotation visual language. Emphasize the integration of science and art.
+
+Core Idea:
+A weathered scientific specimen cabinet displays botanical, mineral, and celestial samples organized within a numbered grid, each compartment annotated with handwritten labels, measurement scales, and taxonomic diagrams.
+
+Visual Description:
+A single static frame shows a tall oak specimen cabinet, twelve compartments arranged in a 4×3 grid, viewed straight-on. The cabinet wood carries pale honey grain with darkened edges. Each glass-fronted compartment holds one object: a pressed fern with cream paper backing, a faceted amethyst crystal, a brass orrery fragment, a labeled glass vial of cobalt liquid, a moth pinned on linen, a meteorite chunk, a coiled ammonite fossil, a folded star chart, a copper coil, a butterfly wing, a dried seedpod, a small bone. Beneath every compartment, ivory index cards display black typewritten Latin names, hand-inked numbers, and small ruler markings. Faint pencil grid lines connect compartments. Soft daylight from the upper left casts gentle shadows. The overall palette is muted parchment, sepia, and forest green, evoking quiet scholarly precision.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

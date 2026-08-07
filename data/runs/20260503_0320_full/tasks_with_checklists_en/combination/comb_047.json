@@ -1,0 +1,29 @@
+{
+  "task_id": "comb_047",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "saneness | hair",
+    "distance": "0.823112"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both saneness and hair remain recognizable contributors to the final entity, rather than one source disappearing or becoming only a vague hint.",
+        "Whether the two sources are fused into one entity, rather than merely placed together, stacked, or attached.",
+        "Whether the connection between saneness and hair is structural or functional, not just a surface-level trait, pattern, or decoration.",
+        "Whether the result reads as a single coherent whole, rather than a collage of loosely connected parts that still feel separate."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused entity itself is described as one concrete visual object, with merged features, structure, and material qualities rather than separate references to saneness and hair.",
+        "Whether the core shape and visible structural details of the fused entity are specified, including overall silhouette, proportions, pose, and key parts that support direct illustration.",
+        "Whether the composition is visually grounded, including framing, viewpoint, spatial placement, and the fused entity’s relationship to any surrounding elements or background.",
+        "Whether the description provides renderable surface cues, such as concrete color, lighting, texture, and material information that make the image visually distinct.",
+        "Whether the visual details are internally consistent, so the described form, scale, style, and lighting do not conflict in ways that would make the fused entity hard to visualize."
+      ]
+    }
+  }
+}

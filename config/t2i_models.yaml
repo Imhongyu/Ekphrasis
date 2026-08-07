@@ -1,0 +1,22 @@
+# ==================================================
+# Text-to-Image 模型配置（用于 adequacy 评分）
+# ==================================================
+
+t2i_models:
+  - name: dall-e-3
+    provider: openai
+    model_id: dall-e-3
+    params:
+      size: "1024x1024"
+      quality: standard
+      n: 1
+
+  # - name: stable-diffusion-xl
+  #   provider: stability
+  #   model_id: stable-diffusion-xl-1024-v1-0
+  #   params:
+  #     steps: 30
+  #     cfg_scale: 7.0
+
+# 默认使用的 T2I 模型
+default: dall-e-3

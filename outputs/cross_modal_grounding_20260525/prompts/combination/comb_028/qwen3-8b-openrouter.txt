@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "oblivion" and "symbolism" into one unified visual idea and image description.
+
+Core Idea:
+A shattered mirror reflecting a fading star
+
+Visual Description:
+A fractured mirror lies on a dark surface, its shards reflecting a dim, pulsing star that flickers and fades. The mirror's edges are jagged and blackened, with cracks radiating outward like veins. The star is a soft, pale blue, surrounded by faint, ghostly halos. In the background, a shadowy, abstract shape emerges, its form indistinct and shifting. The surface of the mirror has a matte texture with faint, ghostly fingerprints. A single, thin beam of light pierces through the center of the mirror, illuminating a tiny, eroded symbol etched into the glass—its edges worn and blurred. The overall mood is eerie and desolate.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

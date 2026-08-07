@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "negotiation" into a visual idea and image description.
+
+Core Idea:
+Two mountain climbers on separate cliff faces knot their ropes together across a narrow chasm, each leaning back in controlled tension while creating a shared lifeline.
+
+Visual Description:
+A single frame shows two sheer rock walls facing each other across a narrow gap. On the left wall, a climber in a matte red jacket, charcoal harness, and scuffed black boots braces one foot on a ledge and grips a thick rope with both hands. On the right wall, a second climber in a muted blue jacket and dark gray harness mirrors the pose. Their two ropes meet at the center of the chasm in a freshly tied knot, with loose rope ends curling outward. The tan rock surfaces are rough and cracked, with small tufts of dry grass in crevices. Fine chalk dust marks both climbers’ hands. Clear daylight strikes the knot and upper rock edges, while the lower gap falls into cool shadow. The climbers’ faces show focused, restrained concentration.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

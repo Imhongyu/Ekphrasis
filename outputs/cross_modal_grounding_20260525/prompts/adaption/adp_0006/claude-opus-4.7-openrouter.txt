@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a visual creative proposal for the Kahf brand, redefining modern masculinity for men in 2026. Challenge traditional stereotypes of masculinity and create an inclusive, diverse visual expression of male identity.
+
+Core Idea:
+Six men of different ages, ethnicities, and body types stand shoulder-to-shoulder forming a human mosaic, each holding a Kahf product like a shared offering toward the viewer.
+
+Visual Description:
+A horizontal group portrait shows six men standing close together against a warm sand-beige backdrop. From left: an elderly South Asian man with a silver beard wearing a cream linen kurta; a young Black man with locs in a soft sage-green t-shirt; a plus-size Southeast Asian man in a pale terracotta button-up; a wheelchair-using man in a charcoal sweater with henna patterns on his hands; a slender bearded man with eyeliner in an off-white tunic; a teenager with vitiligo in a muted olive shirt. Each holds a Kahf bottle at chest height, deep emerald and matte black packaging catching soft directional light from the left. Their expressions are calm, gazes steady toward the camera. Faint geometric Islamic patterns are embossed subtly into the backdrop wall.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

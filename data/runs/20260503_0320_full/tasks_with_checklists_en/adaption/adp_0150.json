@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0150",
+  "task_type": "adaption",
+  "task_subtype": "Commercial Communication",
+  "task_properties": {
+    "task_breif": "Design the \"Red Envelope Brings You Luck\" series visuals, integrating intangible cultural heritage elements from various regions into the red envelope design to convey the dual meaning of culinary delight and blessings, while showcasing regional characteristics and intangible cultural heritage.",
+    "constraints": "1. Need to reflect regional cultural characteristics within a small size, balancing practicality and collectible value"
+  },
+  "constraints": "1. Need to reflect regional cultural characteristics within a small size, balancing practicality and collectible value",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept still reads first and foremost as a red envelope or red envelope series product for gifting and blessings, rather than drifting into a general festival poster or regional culture display.",
+        "Whether the idea clearly embeds a specific local non-heritage New Year tradition or craft from a recognizable region, instead of relying only on generic Chinese New Year symbols or a broad Chinese-style collage.",
+        "Whether the visual logic itself communicates the dual meaning of culinary delight and blessings, rather than depending on accompanying text to explain the connection.",
+        "Whether the regional cultural cues remain legible at small size and can be simplified into a form that is still practical for use as a red packet, rather than requiring large-format detail to make sense.",
+        "Whether the concept can support a series structure with distinct regional variants while keeping a coherent brand identity, so it has both collectible value and a clear family resemblance across the set."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the main visual element required by the brief is described concretely enough to imagine directly, with specific subject features, pose or form, and any required visible components rather than only a general concept or meaning.",
+        "Whether the image’s overall scene is visually specified, including composition, framing, viewpoint, and the spatial relationship between the main subject and other elements, so an illustrator would know how to lay out the image.",
+        "Whether the description covers the key rendering details needed to visualize the scene, such as color palette, lighting source or quality, and material or texture, instead of leaving one or more major visual dimensions vague or absent.",
+        "Whether the stated mood or atmosphere is supported by concrete visual cues, such as light, color, weather, setting, or physical details, rather than only naming an emotion or ambience.",
+        "Whether the visual details are mutually consistent, including lighting, time of day, scale, setting, and style, without contradictions that would make the image hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:41",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

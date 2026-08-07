@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "ambiance" and "seediness" into one unified visual idea and image description.
+
+Core Idea:
+A decaying chandelier hangs in a room, its broken glass and frayed wires.
+
+Visual Description:
+A large, ornate chandelier with cracked glass pendants and frayed electrical wires hangs from a ceiling, casting jagged shadows on peeling wallpaper. The floor is covered in a patchwork of cracked tiles, some with faded floral patterns. A single, flickering bulb emits a weak amber glow, illuminating a dusty wooden table with a half-empty glass of whiskey. A moth rests on a frayed curtain, and a faint trail of dust swirls in the still air. The walls are stained with water rings and mold, and a faint smell of mildew lingers in the stillness.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

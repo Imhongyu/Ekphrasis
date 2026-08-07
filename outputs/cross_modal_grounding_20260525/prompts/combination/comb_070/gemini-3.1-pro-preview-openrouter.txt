@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "goggles" and "nightie" into one unified visual idea and image description.
+
+Core Idea:
+A delicate silk nightie hangs suspended, its traditional fabric bodice replaced entirely by the thick glass lenses and heavy leather rims of vintage aviator goggles.
+
+Visual Description:
+A garment hangs suspended against a bare concrete wall from a rusted iron hanger. The lower half of the garment is a flowing nightie constructed from sheer, pearl-white silk that cascades into a ruffled lace hem. The bodice of this nightie transitions abruptly into mechanical elements. In place of fabric cups, two oversized vintage aviator goggles form the bustline. The goggles feature thick, scratched glass lenses encased in tarnished brass frames, with cracked brown leather padding stitched directly into the delicate white silk. A weathered leather goggle strap acts as the halter necktie, looping around the iron hanger. Soft daylight filters from the upper left, casting a sharp diagonal shadow of the goggles' brass rims onto the translucent silk below, illuminating the thick glass and the weightless, floating fabric.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

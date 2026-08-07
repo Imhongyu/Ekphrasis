@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0743",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Participate in the OPPO ColorOS Kids Space illustration contest with the theme 'My Monster Buddy'. The submission period is from April 26 to May 16, 2022 (now closed, provided as a reference case). Open globally, winning entries will be showcased in an online exhibition.",
+    "constraints": "1. Participate in the OPPO ColorOS Kids Space illustration contest with the theme 'My Monster Buddy'\n2. Participate in the OPPO ColorOS Kids Space illustration contest"
+  },
+  "constraints": "1. Participate in the OPPO ColorOS Kids Space illustration contest with the theme 'My Monster Buddy'\n2. Participate in the OPPO ColorOS Kids Space illustration contest",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept clearly works as an entry for the OPPO ColorOS Kids Space illustration contest, rather than only reading as a generic monster-themed artwork with no clear event or platform fit.",
+        "Whether the visual idea genuinely expresses 'My Monster Buddy' as a companion or partner relationship, instead of merely showing a monster character, creature, or decorative mascot.",
+        "Whether the concept fits the Kids Space context and child audience, avoiding a tone or framing that feels too scary, too mature, or otherwise mismatched to a kids-focused digital product space.",
+        "Whether the idea preserves both required brief anchors at once: the OPPO ColorOS Kids Space illustration contest and the specified theme 'My Monster Buddy'."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description makes the entire intended image concretely visible, especially the core subject and the main visual elements that most need presentation.",
+        "Whether the subject is specified in a drawable way, including its form, pose or state, proportions, key features, and any important objects or characters.",
+        "Whether the composition is clearly described, including spatial layout, framing, viewpoint, relative placement, scale relationships, and foreground and background.",
+        "Whether the visual rendering cues are concrete and complete, including color palette, lighting, material or texture, and surface qualities.",
+        "Whether the description is internally consistent and imageable, with visual details that work together without contradiction and atmosphere conveyed through visible cues rather than abstract language."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:02",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

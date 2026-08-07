@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0879",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Create a visual archive system for science-themed exhibitions, designing a grid structure inspired by scientific cataloging archives and field research, and develop a systematic classification and annotation visual language. Emphasize the integration of science and art.",
+    "constraints": "1. Create a visual archive system for science-themed exhibitions\n2. Design a grid structure inspired by scientific cataloging archives and field research"
+  },
+  "constraints": "1. Create a visual archive system for science-themed exhibitions\n2. Design a grid structure inspired by scientific cataloging archives and field research",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept is truly developed as a visual archive system for a science-themed exhibition, supporting the organization and presentation of exhibition information rather than merely borrowing scientific imagery as decoration.",
+        "Whether a grid structure inspired by scientific catalog archives and field surveys is clearly established, and whether that structure serves record-keeping, categorization, or indexing functions.",
+        "Whether systematic classification and annotation rules are provided so that hierarchies, labels, and relationships among different contents remain consistent instead of appearing as isolated tags.",
+        "Whether the work reflects a balance between scientific rigor and artistic expression, without becoming a purely technical document or drifting away from the visual language of a science-themed project.",
+        "Whether the solution is suitable for exhibition and public art contexts, clearly communicating archival logic and classification information in public viewing environments rather than only in internal research settings."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image—including the main subject, key brief-required elements, composition, color, lighting, and other visible details—so the scene can be mentally pictured without guessing.",
+        "Whether the core subject is visually specific enough to draw, with clear form, pose, proportions, distinguishing features, and important surface details rather than a vague concept.",
+        "Whether the spatial arrangement is clearly described, including framing, viewpoint, relative placement of elements, and scale relationships, so the image’s layout is unambiguous.",
+        "Whether the description gives concrete visual cues for appearance and mood, such as palette, illumination, material or texture, and atmosphere, rather than only naming an abstract feeling.",
+        "Whether the visual details are internally consistent, with no clashes in lighting, style, scale, or other depicted elements that would make the image impossible or unclear to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:02",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

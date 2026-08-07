@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place hammock in the context of swimming_hole and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A hammock is remade as a suspended basin of swimming-hole water, slung between two riverside trees so the resting sling becomes a swimmable natural pool.
+
+Visual Description:
+Between two bent cedar trees, a hammock hangs on thick tan ropes, but the hammock’s bed is a clear oval pocket of water stretched into a deep sag. Inside the water pocket, smooth gray stones line the bottom, a few tiny silver fish hover near the center, and green pondweed curls along one side. The water surface shows gentle ripple lines and a faint mirrored reflection of the trees. Below, the real swimming hole sits in a rocky basin, edged by dark mossy boulders and pale sandy patches. A weathered wooden ladder leans from one boulder into the hole. On the bank, a folded red towel rests beside a pair of brown sandals. The cedar bark has rough texture, and the ropes bite slightly into the trunks.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

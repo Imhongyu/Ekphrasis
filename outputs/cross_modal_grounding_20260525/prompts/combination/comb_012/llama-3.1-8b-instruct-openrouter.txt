@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "common law" and "matrimony" into one unified visual idea and image description.
+
+Core Idea:
+A delicate, hand-worn key is suspended within a pair of intertwined, gnarled tree branches, symbolizing the union of common law and matrimony.
+
+Visual Description:
+A weathered, antique key hangs suspended just below a knotted, twisted union of two gnarled tree branches. The key's metal surface is weathered to a soft, muted silver, with a subtle patina that hints at years of wear. The branches, a deep umber color, are intertwined in a loose, organic knot, with visible ridges and grooves that suggest age and history. A few dried leaves cling to the branches, their edges curled and brown. The key's shape is smooth, with an intricate, floral-patterned keyhole.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

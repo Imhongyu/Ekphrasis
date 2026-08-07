@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_099",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "smoothness"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual carrier shows smoothness as an observable lack of roughness, bumps, jagged edges, or abrupt changes in texture or motion.",
+        "Whether the idea points specifically to smoothness rather than a nearby surface quality such as glossiness, softness, slipperiness, cleanliness, or sleekness.",
+        "Whether the concept is understandable from the image itself, without needing text, labels, or an external explanation to make the smoothness connection.",
+        "Whether the chosen object, scene, or action is a direct and natural fit for smoothness rather than a generic pleasant or refined image that only suggests the concept indirectly."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of smoothness, such as a specific object, surface, substance, or scene element that can actually be drawn.",
+        "Whether the core subject is visually specified enough to sketch, including its shape, size, pose, contour, or other defining features.",
+        "Whether the composition is clear, including framing, viewpoint, spatial placement, and the relationship between the main subject and surrounding elements.",
+        "Whether color, lighting, and material or texture are explicitly described so the image’s surface quality and visual finish are renderable.",
+        "Whether the visual details are internally consistent, including whether the described lighting, environment, and material properties fit together without contradiction."
+      ]
+    }
+  }
+}

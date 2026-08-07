@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create cover, illustration, and interior visual designs for a children's book series, using images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value. Consider child psychology and visual development stages; the illustration style needs consistency and recognizability, emphasizing the integration of storytelling and educational significance.
+
+Core Idea:
+A curious fox cub in a patchwork scarf opens a giant pop-up book whose pages unfold into a forest, river, and starry sky inhabited by tiny animal characters.
+
+Visual Description:
+The cover shows a plump orange fox cub sitting cross-legged at the center, wearing a striped red-and-mustard knitted scarf and round wooden-framed glasses. In its paws, an oversized hardcover book springs open vertically; from its pages rise paper-cut layers: emerald pine trees, a curling cobalt river with a paper sailboat, and a navy sky dotted with pale yellow stars and a crescent moon. A small gray rabbit in dungarees peeks from behind one tree; a green frog perches on the book's spine. The background is a soft buttercream cream with hand-drawn dotted texture. The title "Little Fox's Story Forest" arches across the top in chunky rounded teal lettering. Linework is warm brown, slightly wobbly, with flat gouache-style shading throughout.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

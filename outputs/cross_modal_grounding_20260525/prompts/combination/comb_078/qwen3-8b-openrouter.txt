@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "cement mixer" and "superjet" into one unified visual idea and image description.
+
+Core Idea:
+A cement mixer transformed into a superjet.
+
+Visual Description:
+A massive cement mixer, its cylindrical body stretched into a streamlined fuselage, sits on jet-like landing gear. The mixer’s drum has been reimagined as a swept-wing, with concrete pouring from its front like a jet engine’s exhaust. The fuselage is a deep metallic gray, with rivet patterns resembling aircraft panels. The cockpit is a small, glass-enclosed pod at the front, glowing with blue LED indicators. The tail features a reinforced concrete cone, textured with visible aggregate. The background shows a blurred, sunlit sky with faint contrails, and the ground is a mix of cracked concrete and asphalt.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

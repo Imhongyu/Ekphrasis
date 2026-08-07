@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Call for designs of 'Xue Nini' cartoon IP cultural and creative products in Daoli District, requiring a good brand story, designs that align with contemporary trendy aesthetics, and appeal to young people and out-of-town tourists.
+
+Core Idea:
+A snow-white fox cub mascot named Xue Nini sits atop a stack of Daoli District cultural-creative products, holding a miniature replica of the Central Street cobblestone lantern.
+
+Visual Description:
+Centered in the frame, Xue Nini is a plump cartoon fox cub with snow-white fur, oversized round head, glossy sky-blue eyes, pink cheek blush, and a tiny ice-crystal tiara on her forehead. She wears a cropped cobalt-blue padded jacket trimmed with cream faux-fur and embroidered baroque scrollwork echoing Harbin's Russian architecture. Her fluffy tail curls forward, tipped in mint gradient. She sits cross-legged atop a stack of products: a pastel-pink tote bag printed with Saint Sophia Cathedral, a cylindrical washi-tape roll, an enamel pin set, and a frosted acrylic keychain. In her paws she holds a miniature ornate street lantern glowing soft warm yellow. The background is flat mint-green with scattered white snowflake icons and a small "Harbin·Daoli" seal in red at the lower right.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

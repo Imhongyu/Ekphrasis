@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_066",
+  "task_type": "combination",
+  "task_subtype": "concrete_concrete_near",
+  "task_properties": {
+    "cob_item": "arcade | guesthouse",
+    "distance": "0.732651"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source objects remain meaningfully recognizable in the final entity, rather than one being largely lost or overwritten by the other.",
+        "Whether the arcade and guesthouse are fused into a single unified form, instead of appearing as two separate objects simply placed together, stacked, or connected by an obvious attachment.",
+        "Whether one source is integrated into the other through structure or function, rather than serving only as surface decoration, signage, or a themed skin.",
+        "Whether the fusion depends on a real conceptual or structural correspondence between arcade and guesthouse, rather than a shallow shared trait such as shape, color, or style."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused arcade-guesthouse entity itself is described concretely as a single integrated object, with visible features showing how the two are physically merged rather than described separately.",
+        "Whether the core form and structure of the fused entity are specific enough to visualize or draw, including its overall shape, proportions, major parts, and distinctive built-in details.",
+        "Whether the description gives enough spatial composition information, such as viewpoint, framing, scale, and the arrangement of the fused entity relative to any surrounding elements.",
+        "Whether the visual rendering cues are concrete and complete enough, including color, lighting, material, and texture, instead of relying on abstract mood words or decorative language."
+      ]
+    }
+  }
+}

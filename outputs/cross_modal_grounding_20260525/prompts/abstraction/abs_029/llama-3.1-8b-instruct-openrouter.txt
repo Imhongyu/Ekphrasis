@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "conglomeration" into a visual idea and image description.
+
+Core Idea:
+A fragmented, three-dimensional puzzle piece suspended in mid-air, attached to a giant, rusty anchor chain.
+
+Visual Description:
+The puzzle piece, a complex mesh of interlocking gears, is rendered in a mixture of worn, industrial steel gray and exposed copper tones. Its edges are rough, with visible weld seams and scratches. The anchor chain, a massive, twisted mass of blackened steel, stretches from the puzzle piece to the background, where it vanishes into darkness. The chain's links are corroded, with flaking rust and visible bolts. In the foreground, the puzzle piece's surface is partially obscured by a tangle of thin, frayed ropes, each in a faded, sandy beige color.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

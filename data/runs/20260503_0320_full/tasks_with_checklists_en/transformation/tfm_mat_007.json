@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_mat_007",
+  "task_type": "transformation",
+  "task_subtype": "material",
+  "task_properties": {
+    "Sample1": "bronze",
+    "Sample2": "cymbal"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the object still reads clearly as a cymbal, such as a round struck metal instrument with a central form and playable profile.",
+        "Whether bronze is the constitutive material throughout the cymbal rather than only a bronze color, finish, or surface pattern.",
+        "Whether bronze’s physical properties meaningfully reshape the cymbal’s form, including weight, rigidity, thickness, or solidity.",
+        "Whether the material is genuinely bronze rather than a different material that merely suggests bronze."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the transformed cymbal is described concretely enough to visualize, including how bronze changes its silhouette, edge profile, surface finish, and any visible structural details like thickness, dents, patina, or casting marks.",
+        "Whether the description gives enough compositional information to stage the image, such as viewpoint, framing, scale, and how the cymbal is positioned relative to surrounding space or objects.",
+        "Whether material and color cues are explicitly specified in visual terms, rather than left vague, so the bronze reads through concrete details like hue, reflectivity, oxidation, wear, and texture.",
+        "Whether the image’s lighting and atmosphere are built through observable visual cues instead of only being named, so the reader can see what creates the look.",
+        "Whether the visual details are internally consistent, with no contradictions between the cymbal’s form, material behavior, lighting, and surface treatment."
+      ]
+    }
+  }
+}

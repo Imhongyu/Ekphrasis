@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0872",
+  "task_type": "adaption",
+  "task_subtype": "Exhibition & Public Art",
+  "task_properties": {
+    "task_breif": "Organize an art call for an environmental organization, soliciting works in various art forms (sculpture, photography, video, installation, etc.) that creatively express themes of ecology and climate change. Design exhibition space layouts and visual presentations, integrating environmental concepts with artistic aesthetics to create visually impactful works addressing social issues.",
+    "constraints": "1. Solicit works in various art forms (sculpture, photography, video, installation, etc.)\n2. Organize an art call exhibition for an environmental organization"
+  },
+  "constraints": "1. Solicit works in various art forms (sculpture, photography, video, installation, etc.)\n2. Organize an art call exhibition for an environmental organization",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the concept is clearly grounded in an art works call-for-entries exhibition organized for an environmental organization, rather than drifting into a generic eco-poster, a single artwork, or a broad thematic exhibition?",
+        "Whether it can accommodate and organize multiple art forms for submission and display, such as sculpture, photography, video, and installation, rather than being suitable only for a single medium?",
+        "Whether it genuinely addresses social issues such as ecology and climate change, rather than staying at the surface level of keywords like “green,” “nature,” or “low carbon”?",
+        "Whether it considers both exhibition spatial styling and visual presentation as curatorial functions, supporting the full process of call-for-entries, display, and communication, rather than only proposing the artworks themselves?"
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the main visual subject, including its form, pose or orientation, proportions, and distinctive features needed to recognize what to draw.",
+        "Whether the composition is clear enough to visualize the whole image, including framing, viewpoint, spatial layout, and the relative placement of the subject and other elements.",
+        "Whether the description gives enough concrete visual detail about color, lighting, material, and texture for the image to be rendered without inventing major visual properties.",
+        "Whether the element that most needs concrete presentation in the brief is described as a complete visual scene, covering the key required elements together rather than only naming the concept or implying it abstractly.",
+        "Whether the visual details are internally consistent and non-contradictory, including lighting, time of day, scale, and style cues."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:14:03",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

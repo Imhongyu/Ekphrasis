@@ -1,0 +1,32 @@
+{
+  "task_id": "adp_0532",
+  "task_type": "adaption",
+  "task_subtype": "Public Interest Campaign",
+  "task_properties": {
+    "task_breif": "Design social media public welfare content that promotes products naturally, with the core theme of being a throat care representative and offering tips for oral and throat health. It requires creating authentic and vivid product usage experience posts, flat posters, and comic designs. The distribution platforms are Xiaohongshu, Douyin, and social media. The target audience includes people who overuse their voices, young consumers, and health-conscious individuals. The success metrics are comprehensive interaction data and evaluation of creative ideas.",
+    "constraints": "1. Avoid false advertising and efficacy claims\n2. No images of minors; product recommendation posts must include 3-9 original images, and the copy must be at least 100 characters"
+  },
+  "constraints": "1. Avoid false advertising and efficacy claims\n2. No images of minors; product recommendation posts must include 3-9 original images, and the copy must be at least 100 characters",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea directly conveys “being a throat care representative and offering tips for oral and throat health” through specific throat-care scenarios and actions, rather than only mentioning oral or throat health in a general way.",
+        "Whether the idea clearly fits young heavy-voice users and social media communication contexts, using relatable daily voice-strain pain points and a light, shareable public-interest tone instead of hard medical education or vague brand promotion.",
+        "Whether the idea can be implemented in the required content formats and output specifications, including authentic product-use experience visuals, posters, or comics, and a visual plan that naturally satisfies 3-9 original images and at least 100 Chinese characters of copy.",
+        "Whether the idea avoids explicit or implied efficacy promises and false advertising while still maintaining credible “public welfare product promotion” expression, without writing the experience as curing, guaranteed to work, or overstating results.",
+        "Whether the idea completely avoids minor imagery and is suitable for compliant expression across Xiaohongshu, Douyin, and other social media platforms."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the main visual element that matters most in the brief is described concretely enough to picture it, including its form, pose or state, proportions, and distinguishing features rather than just its idea or meaning.",
+        "Whether the image’s composition is specified clearly, including framing, viewpoint, placement of elements, and their spatial relationships, so an illustrator can place everything without guessing.",
+        "Whether the description gives concrete visual cues for color, lighting, and material or texture instead of leaving these qualities generic or entirely unspecified.",
+        "Whether the intended mood or atmosphere is made visible through specific scene details rather than only being named with abstract labels like \"eerie,\" \"warm,\" or \"dramatic.\"",
+        "Whether the visual details are internally consistent, including lighting, scale, setting, and style, so they work together without contradictions that would make the image hard to render."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:52",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

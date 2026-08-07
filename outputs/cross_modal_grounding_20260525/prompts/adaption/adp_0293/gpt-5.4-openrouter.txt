@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create cover, illustration, and interior visual designs for a children's book series, using images to spark children's reading interest, convey story themes, while aligning with children's aesthetics and educational value. Consider child psychology and visual development stages; the illustration style needs consistency and recognizability, emphasizing the integration of storytelling and educational significance.
+
+Core Idea:
+An open storybook becomes a growing adventure tree, with child heroes climbing through branching scenes where animals, letters, numbers, and everyday discoveries connect each book’s learning journey.
+
+Visual Description:
+At the center, a large open book rests on a grassy hill, and from its spine rises a broad tree with rounded branches shaped like turning pages. Three child characters stand on different branches: a girl in a red striped shirt holds a magnifying glass toward a blue butterfly, a boy in yellow overalls counts five orange pears, and a smaller child in green rain boots traces floating alphabet letters with one finger. On nearby branches, a brown bear reads a tiny map, two white rabbits stack geometric blocks, and a fox balances a clock and a pencil. The tree bark has soft painted texture, the leaves are simple oval shapes in bright green, and the clouds are puffy white cutout forms. A warm sky-blue background and clean outlined forms give the scene a cheerful, friendly mood.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

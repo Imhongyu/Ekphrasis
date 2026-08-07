@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_093",
+  "task_type": "abstraction",
+  "task_subtype": "perceptual_qualia",
+  "task_properties": {
+    "abs_concept": "swoosh"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea captures the specific feel of a swoosh: a quick, smooth sweeping motion or passing rush, rather than just generic movement, speed, or energy.",
+        "Whether the idea stays distinct from nearby concepts like swirl, whip, slash, gust, or wave, instead of drifting toward a sibling meaning.",
+        "Whether the swoosh is readable from the visual alone without needing a word, caption, sound-effect text, or other labels inside the image.",
+        "Whether the connection to swoosh is direct and immediate rather than requiring a chain of metaphorical reasoning or explanation to make sense.",
+        "Whether the concept is shown as an actual visual event or carrier, such as something moving, sweeping, or passing through space, rather than just a static shape or generic abstract mark."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier of “swoosh,” showing a specific object, scene, or motion that can be directly pictured rather than only explaining the concept in words.",
+        "Whether the main subject’s visible form and motion are specific enough to draw, including shape, direction, size, pose, or trajectory.",
+        "Whether the composition is visually established, including viewpoint, framing, relative placement, and spatial arrangement of the moving element and its surroundings.",
+        "Whether the description supplies enough visible surface cues, such as color, lighting, material, texture, or transparency, to make the image renderable.",
+        "Whether the visual details are internally consistent, with no clashes in motion, scale, lighting, style, or scene logic that would make the image hard to visualize."
+      ]
+    }
+  }
+}

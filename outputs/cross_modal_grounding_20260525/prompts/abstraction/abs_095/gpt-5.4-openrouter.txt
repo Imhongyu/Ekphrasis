@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Abstraction
+Task brief: Turn the abstract concept "crispiness" into a visual idea and image description.
+
+Core Idea:
+A paper-thin autumn leaf snaps midair like a potato chip between two fingertips, with a burst of tiny fractured shards freezing the instant of maximum break.
+
+Visual Description:
+Centered in the frame, a curled amber-brown autumn leaf is pinched at its narrow waist by a thumb and forefinger entering from opposite sides. The leaf’s surface shows dry, veined ridges, brittle wrinkles, and slightly translucent edges. A sharp crack splits through the middle, and dozens of tiny jagged fragments scatter outward in a suspended ring. The fingertips have natural skin texture and short clean nails, pressing just enough to bend the leaf into a tense arc. Against a plain pale cream background, each shard appears distinct, from dust-like specks to flake-sized splinters. A narrow band of bright light catches the broken edge, making the fracture line look razor-clean, while the rest of the leaf retains a matte, papery finish.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

@@ -1,0 +1,11 @@
+openai>=1.0
+openpyxl>=3.1
+PyYAML>=6.0
+tqdm>=4.66
+tiktoken>=0.7
+matplotlib>=3.8
+nltk>=3.8
+numpy>=1.26
+pandas>=2.2
+Pillow>=10.0
+requests>=2.31

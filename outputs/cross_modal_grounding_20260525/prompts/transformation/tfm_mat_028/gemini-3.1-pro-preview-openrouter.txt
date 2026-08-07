@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the material transformation task: show a syringe made of carbon_fiber, and create a visual idea and image description.
+
+Core Idea:
+A carbon-fiber syringe acts as a mechanical tuning instrument, plunging its needle directly into the exposed gear mechanism of a racing engine block.
+
+Visual Description:
+The central focus is a large medical syringe where the main cylindrical barrel is constructed from black, diagonally-woven carbon fiber sealed under a glossy resin layer. A machined silver titanium plunger is depressed halfway into the carbon-fiber barrel. At the bottom, a thick, beveled stainless-steel needle pierces directly into the center of a brushed-aluminum engine gear. A single drop of neon-blue viscous fluid clings to the point where the steel needle meets the aluminum gear. A harsh, cool-white overhead spotlight casts sharp white reflections across the curved carbon-fiber weave and creates long, deep-black shadows beneath the gear mechanism. The background features a blurred, matte-grey workbench surface scattered with out-of-focus silver hex wrenches, emphasizing the sharp, high-contrast textures of the carbon-fiber syringe in the foreground.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

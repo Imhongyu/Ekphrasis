@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "steeliness" and "ironing board" into one unified visual idea and image description.
+
+Core Idea:
+An ironing board is reimagined as a forged steel girder, its domestic form transformed into an industrial object whose rigid metallic body visibly embodies steeliness.
+
+Visual Description:
+Centered in the frame, a full-length ironing board stands open on crossed legs, but every part is made from heavy steel. The board’s top is a thick, dark gunmetal slab with beveled edges, faint hammer marks, and a row of rivets running along both sides. Its tapered nose resembles the pointed end of an I-beam, with exposed structural flanges visible underneath. The legs are angular brushed-steel struts, bolted at the joints with oversized hex nuts and reinforced by diagonal braces. A short length of linked chain hangs from one side where a fabric rest would normally sit. The surface shows cold silver scratches, patches of bluish heat tempering, and small areas of reddish oxidation near the bolts. Beneath it, the floor is smooth concrete with a few scattered metal filings.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

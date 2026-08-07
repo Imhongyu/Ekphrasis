@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_111",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "precognition"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea shows knowledge of a specific future event before it happens, rather than just a general sense of the future, time passing, or destiny.",
+        "Whether it depicts future information reaching the subject in advance, instead of merely showing guessing, planning, intuition, memory, or later hindsight.",
+        "Whether the precognition can be understood from the visual content alone, without relying on text, labels, speech bubbles, or an accompanying explanation.",
+        "Whether it avoids defaulting to a generic prophecy or fortune-telling cliché that would fit many concepts besides precognition.",
+        "Whether the scene or object makes a direct visual link between present awareness and a not-yet-happened event, rather than combining unrelated symbols that need verbal interpretation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the physical carrier, scene, object, or situation that expresses precognition, rather than only explaining the concept’s meaning.",
+        "Whether the central subject or object is visually specific enough to draw, including its form, pose or state, scale, and other distinguishing features.",
+        "Whether the spatial composition is clear, including where key elements are placed, the viewpoint or framing, and how the elements relate to each other.",
+        "Whether the image includes concrete rendering cues such as color, lighting, and material or texture, instead of relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent, with no clashes in time, lighting, setting, or object state that would block a single coherent image."
+      ]
+    }
+  }
+}

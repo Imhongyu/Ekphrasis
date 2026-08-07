@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_071",
+  "task_type": "abstraction",
+  "task_subtype": "mathematical_logical",
+  "task_properties": {
+    "abs_concept": "hertz"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual idea communicates frequency as a measurable rate of repetition per second, rather than just a repeated pattern, wave, or motion.",
+        "Whether it points specifically to the unit hertz and not only to the broader concept of frequency, vibration, or oscillation.",
+        "Whether the concept can be understood from the visual itself without relying on text labels, abbreviations, captions, or verbal explanation.",
+        "Whether the chosen visual carrier stays focused on hertz instead of drifting into neighboring concepts such as sound pitch, radio signals, electricity, or generic waves.",
+        "Whether the link between the image and hertz is direct and immediate, rather than requiring several interpretive steps or specialized technical knowledge to make sense of it."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the response clearly presents a concrete physical carrier for hertz — a specific scene, object, or situation that can be directly seen in the image rather than only explaining the concept abstractly.",
+        "Whether the main visual subject is sufficiently specified — its shape, size, pose or state, and key identifying features are concrete enough that an illustrator would not have to invent the core form from scratch.",
+        "Whether the image’s composition is visually legible — the description provides enough information about framing, spatial arrangement, viewpoint, and relationships between elements to imagine how the scene is laid out.",
+        "Whether renderable surface details are present — color, lighting, and material or texture are described concretely enough to support a clear visual rendering instead of leaving the image visually flat.",
+        "Whether the visual details are internally consistent and not merely mood labels — the description avoids incompatible cues and grounds any atmosphere in visible elements rather than abstract feeling words alone."
+      ]
+    }
+  }
+}

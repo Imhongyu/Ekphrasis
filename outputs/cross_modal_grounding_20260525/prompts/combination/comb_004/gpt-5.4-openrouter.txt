@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Combination
+Task brief: Fuse the concepts or objects "inclusion" and "subculture" into one unified visual idea and image description.
+
+Core Idea:
+A clubhouse tent sewn from many subcultural garments stands with its entrance tied wide open, turning distinct scene uniforms into one shared shelter.
+
+Visual Description:
+Front view of a tent pitched on a cracked concrete lot. The left wall is black biker leather with silver studs; the next section is red punk tartan covered in rectangular band patches; the roof strip is faded blue skate denim with frayed seams; the right wall is glossy silver rave fabric threaded with plastic kandi bracelets; a rear flap shows deep purple goth velvet edged with white lolita lace ruffles. The entrance is pulled open by a chunky wallet chain on one side and pink hoodie drawstrings on the other. Above the doorway, enamel pins, safety pins, and small club badges form a neat semicircle. On the ground sit platform boots, worn sneakers, combat boots, and roller skates in an even row beside a scratched skateboard and a stickered boombox.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

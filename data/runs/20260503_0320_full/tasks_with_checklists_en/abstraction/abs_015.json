@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_015",
+  "task_type": "abstraction",
+  "task_subtype": "emotional_psychological",
+  "task_properties": {
+    "abs_concept": "accomplishment"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the visual points to accomplishment specifically, as a goal reached through effort, rather than a neighboring idea like success, pride, victory, or happiness.",
+        "Whether the concept is conveyed through a concrete visual situation that implies accomplishment, rather than depending on text, labels, captions, or other verbal cues.",
+        "Whether the image shows completion after effort, such as a finished task, crossed finish line, or achieved milestone, rather than only planning, striving, progress, or reward.",
+        "Whether the connection to accomplishment is immediate and self-contained, rather than requiring a multi-step metaphor or explanation to make sense.",
+        "Whether the proposed symbol or scene remains specific to accomplishment, rather than collapsing into a generic success emblem that could stand for many positive outcomes."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description presents the key physical carrier of accomplishment as a concrete, drawable image rather than only explaining the metaphor or meaning.",
+        "Whether the main subject’s visible form is specified clearly enough to render, including what it is, its state or pose, and any distinguishing features.",
+        "Whether the composition is concretely described, including subject placement, other elements in frame, viewpoint, scale, and spatial relationships.",
+        "Whether the visual rendering cues are sufficiently concrete, including color, lighting, material or texture, and atmosphere-building details rather than abstract mood words alone.",
+        "Whether the visual details are mutually consistent, with no clashes in time, lighting, scale, setting, or style that would make the image unclear or impossible to depict."
+      ]
+    }
+  }
+}

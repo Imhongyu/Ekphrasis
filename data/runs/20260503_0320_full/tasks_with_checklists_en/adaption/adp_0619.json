@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0619",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Demonstrate the groundbreaking application of AI in creativity, explaining how the technology is used, with the deliverable being a response to client brief requirements.",
+    "constraints": "1. Demonstrate the groundbreaking application of AI in creativity\n2. Explain how the technology is used"
+  },
+  "constraints": "1. Demonstrate the groundbreaking application of AI in creativity\n2. Explain how the technology is used",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea makes AI the core breakthrough of the concept rather than a decorative add-on or generic tech label.",
+        "Whether the concept shows a concrete creative use case for AI in a digital product context so it is clear what AI is doing in the workflow or output.",
+        "Whether the idea explicitly explains how the technology is used, including what inputs it takes, what process it performs, and what result it produces, rather than only naming AI tools or models.",
+        "Whether the concept directly answers the client brief as a solution proposal instead of drifting into a pure art piece, speculative vision, or unrelated product story."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the description concretely presents the entire intended image, including the main subject, its pose or action, and all key required visual elements explicitly rather than implicitly.",
+        "Whether the subject itself is visually specific enough to draw, with concrete form, proportions, distinctive features, pose, and notable object details instead of broad or abstract labels.",
+        "Whether the composition and spatial layout are clear, including framing, viewpoint, placement of elements, foreground/background relationships, and relative scale.",
+        "Whether color, lighting, and material or texture are expressed concretely, with a specified palette, light source or quality, and surface characteristics that support rendering the image.",
+        "Whether the visual details work together without contradiction, with lighting, time of day, style cues, scale, and other image-level details remaining mutually compatible."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:52",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

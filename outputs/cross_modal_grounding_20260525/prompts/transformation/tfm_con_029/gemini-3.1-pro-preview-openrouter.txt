@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Transformation
+Task brief: Complete the contextual transformation task: place scarf in the context of pressure_bomb_cathedral and let that context reshape it, and create a visual idea and image description.
+
+Core Idea:
+A colossal scarf woven from reinforced iron mesh and pressure valves tightly binds a bulging, bomb-shaped gothic cathedral spire, its tassels formed by venting steam pipes.
+
+Visual Description:
+Centrally, a colossal, bulging cathedral spire made of fractured grey stone and riveted brass panels dominates the composition. Wrapped tightly around the spire's midsection is a massive scarf constructed from heavy, interwoven iron mesh and thick copper cables. The scarf's metallic fabric stretches taut over the swelling curvature of the stone spire. Along the scarf's edges, rows of circular brass pressure dials display bright red indicator needles. At the bottom end of the iron scarf, the tassels are formed by a fringe of clustered, rusted steel exhaust pipes. Plumes of dense, white steam violently blast outward from the pipe openings. Deep amber light spills from cracked stained-glass windows behind the straining iron mesh, casting sharp black shadows across the curved brass panels of the bomb-like architecture.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

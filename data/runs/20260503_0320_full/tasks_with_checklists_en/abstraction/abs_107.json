@@ -1,0 +1,28 @@
+{
+  "task_id": "abs_107",
+  "task_type": "abstraction",
+  "task_subtype": "metaphysical",
+  "task_properties": {
+    "abs_concept": "utopia"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea points to a specifically ideal social world or system, rather than just a pleasant, beautiful, wealthy, or peaceful scene.",
+        "Whether it distinguishes utopia from nearby concepts such as heaven, fantasy, escapism, or generic happiness.",
+        "Whether the meaning is carried by the visual itself, without needing text, labels, or a verbal explanation to identify it as utopia.",
+        "Whether the image avoids relying on a stock symbol or cliché that could stand for almost any positive idea, instead giving a clear visual cue tied to utopia."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea concretely presents the physical carrier of “utopia” as a specific scene, object, or situation that can be visually depicted, rather than only explaining the abstract meaning of utopia.",
+        "Whether the main subject is visually specified enough to draw, including its form, scale, pose or state, and distinctive features, so the image does not depend on the illustrator inventing the core design.",
+        "Whether the spatial composition is clear, including foreground and background, relative placement, framing, and viewpoint, so the scene has an actual visual layout.",
+        "Whether the description gives renderable visual cues for color, lighting, and material or texture instead of relying on vague mood words or purely evaluative language.",
+        "Whether the visual details are internally consistent, with no contradictions in lighting, scale, time, or style that would prevent a single coherent image from being rendered."
+      ]
+    }
+  }
+}

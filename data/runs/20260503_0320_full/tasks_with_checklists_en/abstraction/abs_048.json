@@ -1,0 +1,29 @@
+{
+  "task_id": "abs_048",
+  "task_type": "abstraction",
+  "task_subtype": "process_temporal",
+  "task_properties": {
+    "abs_concept": "acceleration"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea communicates acceleration as an increase in speed or rate of motion, rather than just generic movement, speed, or urgency.",
+        "Whether the visual implies a change over time or across stages, instead of only showing a single fast state.",
+        "Whether the concept is understandable from the image alone, without relying on captions, labels, numbers, or arrows to explain it.",
+        "Whether the idea stays focused on acceleration rather than drifting to related concepts such as force, momentum, energy, or hurry.",
+        "Whether the mapping from the visual carrier to acceleration is direct enough to read in one step, rather than requiring a chain of metaphorical explanation."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the idea clearly presents a concrete physical carrier for \"acceleration\"—an actual scene, object, or situation is described in visual terms rather than only explaining the metaphor or concept.",
+        "Whether the core visual subject is specific enough to draw—its form, state, motion, size, and key features are described instead of left vague for the illustrator to invent.",
+        "Whether the image’s spatial composition is understandable—the framing, viewpoint, placement of main elements, and their relative positions are described with enough clarity to visualize the scene.",
+        "Whether the description includes concrete visual cues for rendering—such as color, lighting, material, texture, or motion effects—so the image can be pictured without relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent—the described scene does not contain incompatible cues in motion, scale, lighting, or setting that would make the image hard to realize."
+      ]
+    }
+  }
+}

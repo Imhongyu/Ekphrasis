@@ -1,0 +1,17 @@
+Create one faithful static image for human evaluation.
+
+Task family: Adaptation
+Task brief: Create a visual idea and image description based on the following design request: Create a public service advertisement with the theme 'Respect and Love Walk into the Future Together,' focusing on youth growth and social welfare. It should demonstrate care for the elderly, disabled, orphans, and people in need, reflect the practical application of welfare lottery public welfare funds, and convey warmth and hope. The work must be aesthetically pleasing and visually impactful.
+
+Core Idea:
+A young girl with a bouquet of flowers walks hand-in-hand with an elderly woman, accompanied by a procession of diverse individuals.
+
+Visual Description:
+The image features a serene, sunny day with a light blue sky. A girl aged around 8 wears a bright yellow sundress with white flowers embroidered along the hem, carrying a bouquet of vibrant red roses. An elderly woman, dressed in a soft lavender sweater and blue jeans, has a warm smile and a gentle hand on the girl's shoulder. Behind them, a diverse group of people walks in a gentle procession: a wheelchair-bound man with a kind face, a young mother carrying a baby, and a teenager with a backpack, all moving towards a bright, modern cityscape in the distance. The cityscape is depicted in warm, golden tones, with sleek skyscrapers and lush greenery. The group's collective movement creates a sense of movement and energy, while the girl and the elderly woman at the forefront remain stationary.
+
+Rendering requirements:
+- Preserve the Core Idea and Visual Description faithfully.
+- Show a single coherent static image or design deliverable.
+- Do not add extra symbolic elements that are not present in the visual plan.
+- Do not add captions, watermarks, UI chrome, or explanatory text unless the Visual Description explicitly says visible text appears in the image.
+- Keep the composition clear enough for blind human preference annotation.

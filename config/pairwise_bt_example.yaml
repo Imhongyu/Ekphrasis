@@ -1,0 +1,36 @@
+# Example pairwise BT run config.
+# For the current 3-model pilot, leave anchors unset: outputs will be relative only.
+
+dimensions:
+  - usefulness
+  - expressiveness
+  - novelty
+
+task_types:
+  - abstraction
+  - combination
+  - transformation
+  - adaption
+
+target_models:
+  - gpt-4o-mini-20240718-openrouter
+  - gpt-5.4-openrouter
+  - qwen3-8b-openrouter
+
+# Full 22-model run:
+# - Put the 20 target models above.
+# - Set two separate anchor models below. They must not be repeated in target_models.
+anchor_low:
+anchor_high:
+anchor_low_score: 0
+anchor_high_score: 100
+
+judge_model_name: deepseek-v4-flash-openrouter
+json_repair_model_name: gpt-4o-mini-20240718-openrouter
+budget_per_question: 250
+workers: 8
+seed: 42
+double_judge: auto
+cycle_min_samples: 3
+bootstrap_samples: 200
+rank_probability_samples: 4000

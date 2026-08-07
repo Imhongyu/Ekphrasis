@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_004",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "swimming_hole",
+    "Sample2": "hammock"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the swimming hole’s conditions reshape the hammock’s form, materials, support, or function through water, rocks, humidity, trees, currents, or the need to float, dry, or anchor differently.",
+        "Whether the hammock is integrated into the swimming hole’s own logic rather than simply placed nearby, so it participates in how people use the site, move through it, or interact with the water and terrain.",
+        "Whether the transformation still reads as a hammock rather than quietly becoming a different native object such as a raft, dock, swing, lounger, or pool float.",
+        "Whether the context’s rules visibly do work on the object rather than the swimming hole merely serving as a backdrop for an otherwise ordinary hammock."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the hammock is concretely transformed by the swimming-hole setting, with its suspension, shape, wetness, wear, or interaction with rocks, trees, or water described rather than merely named.",
+        "Whether the spatial composition is clearly specified, including where the hammock sits in relation to the water, shoreline, trees, rocks, and viewpoint so the scene can be placed without guessing.",
+        "Whether the description gives enough visual detail about color, material, texture, and lighting, such as rope or fabric texture, reflections, dappled sunlight, shadows, or water clarity, to make the image renderable.",
+        "Whether the image is built from visible cues rather than abstract mood words alone, so any atmosphere like calm, secluded, or refreshing is supported by concrete scene details.",
+        "Whether the visual details are internally consistent, meaning the hammock’s form, placement, and environmental conditions do not contradict each other or create an impossible scene."
+      ]
+    }
+  }
+}

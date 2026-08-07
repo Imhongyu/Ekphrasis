@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_020",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "shopfront",
+    "Sample2": "pumpkin"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the pumpkin’s form, scale, or function is genuinely reshaped by shopfront logic rather than merely placed unchanged near a storefront.",
+        "Whether the transformed result still reads as a pumpkin at its core instead of becoming so altered that the source object is no longer recognizable.",
+        "Whether the transformation is driven by shopfront-specific roles such as display, signage, entrance, window display, or merchandising rather than by a generic street or retail setting.",
+        "Whether the concept preserves pumpkin identity while avoiding a simple substitution with a native shopfront object."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the pumpkin is described as a clearly visual, concretely altered object, with its shape, surface, proportions, carving, placement, or shopfront-induced changes specified well enough to picture the transformed pumpkin itself.",
+        "Whether the pumpkin’s relationship to the shopfront is visually explicit, such as being shown as a sign, display item, window prop, hanging ornament, storefront sculpture, or other concrete spatial placement rather than just being abstractly “in” a shopfront.",
+        "Whether the description gives enough compositional detail to stage the image, including viewpoint, framing, relative size, foreground/background, and the arrangement of the pumpkin and storefront elements.",
+        "Whether key rendering cues are present for a complete visual read, including color, light, material, texture, and atmosphere described in concrete visual terms rather than left vague or merely implied.",
+        "Whether the visual details are internally consistent and not rhetorically inflated, with lighting, scale, materials, and style aligned and the wording relying on pictureable detail rather than abstract mood words or decorative prose."
+      ]
+    }
+  }
+}

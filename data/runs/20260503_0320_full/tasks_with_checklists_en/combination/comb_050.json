@@ -1,0 +1,28 @@
+{
+  "task_id": "comb_050",
+  "task_type": "combination",
+  "task_subtype": "abstract_concrete_medium",
+  "task_properties": {
+    "cob_item": "inflection | pay phone",
+    "distance": "0.824237"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether both source concepts remain recognizable in the fused entity, so neither inflection nor pay phone disappears or becomes generic.",
+        "Whether the result is one unified object rather than a side-by-side or stacked combination, meaning the two source objects are truly merged into a single form.",
+        "Whether inflection contributes to the entity’s core structure or function instead of appearing only as a label, ornament, texture, or other surface treatment on a pay phone.",
+        "Whether the connection between inflection and pay phone is substantive rather than superficial, relying on a meaningful structural or functional correspondence instead of a shared shape, color, or other loose visual similarity."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the fused inflection + pay phone entity is shown as one concrete integrated object with its own visible form, rather than merely describing the two source objects side by side.",
+        "Whether the fused entity’s structure is specified in enough detail that an illustrator could draw its shape, proportions, key parts, and the ways the merger changes those parts without inventing the core design.",
+        "Whether the description provides concrete visual rendering details such as composition, viewpoint, color, lighting, material, and texture, instead of leaving the image visually vague.",
+        "Whether any mood or style is supported by visible cues and remains internally consistent, with lighting, materials, scale, and setting not conflicting with each other or with the fused object’s physical design."
+      ]
+    }
+  }
+}

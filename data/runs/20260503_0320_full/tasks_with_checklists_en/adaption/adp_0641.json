@@ -1,0 +1,31 @@
+{
+  "task_id": "adp_0641",
+  "task_type": "adaption",
+  "task_subtype": "Digital Product",
+  "task_properties": {
+    "task_breif": "Refine and create multiple versions of the logo for Laney AI, requiring refinement of the existing logo while maintaining the core concept, and providing three application variants. The style should be modern, tech-oriented, and professional. Delivery formats include PNG, JPG, AI, etc. The prize is the Bronze package (starting from $299).",
+    "constraints": "1. This is a typical case of 'logo refinement' rather than a brand-new creation, emphasizing adaptability for multiple scenarios."
+  },
+  "constraints": "1. This is a typical case of 'logo refinement' rather than a brand-new creation, emphasizing adaptability for multiple scenarios.",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the idea clearly refines Laney AI’s existing logo core rather than replacing it with a new symbol, new brand story, or unrelated visual direction.",
+        "Whether the idea still communicates the same underlying AI/digital-product identity after refinement instead of drifting toward a broader tech theme that is only loosely related.",
+        "Whether the idea can support three distinct application variants while keeping the logo system recognizable and consistent across different use cases.",
+        "Whether the idea is suitable for a modern, professional tech-brand context so it would read as credible for Laney AI rather than casual, decorative, or entertainment-oriented.",
+        "Whether the idea is practical to execute and reproduce in standard logo deliverables and sizes, including vector-based AI output and common raster formats like PNG/JPG, without depending on fragile effects or overly complex forms."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the entire intended image is concretely specified, including the main subject(s), their key visual attributes, the overall composition, color palette, lighting, and any other brief-required elements, rather than only the idea or meaning behind the image.",
+        "Whether the core subject is visually imageable without guesswork, with clear form, pose or action, proportions, distinctive features, and material or texture cues that let an illustrator start drawing immediately.",
+        "Whether the spatial setup is explicit, with enough information about framing, viewpoint, relative placement, scale, and foreground/background relationships to show how the scene should be arranged.",
+        "Whether the description uses concrete visual details instead of vague mood words or decorative phrasing, so the atmosphere is supported by observable cues like light, shadow, weather, surfaces, and color rather than merely asserted."
+      ]
+    }
+  },
+  "english_normalized_at": "2026-05-24 03:13:55",
+  "english_normalized_model": "deepseek-v4-flash-openrouter"
+}

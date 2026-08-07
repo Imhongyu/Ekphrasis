@@ -1,0 +1,29 @@
+{
+  "task_id": "tfm_con_009",
+  "task_type": "transformation",
+  "task_subtype": "contextual",
+  "task_properties": {
+    "Sample1": "marsh",
+    "Sample2": "bird"
+  },
+  "constraints": "",
+  "checklists": {
+    "usefulness": {
+      "usefulness_checklist": [
+        "Whether the result still reads as a bird after transformation, rather than becoming an unrelated marsh creature or object.",
+        "Whether the marsh actually reshapes the bird’s form, movement, or function, instead of merely placing an ordinary bird in a marsh background.",
+        "Whether the transformation is driven by marsh-specific conditions or ecology, rather than by a generic change that could happen in any setting.",
+        "Whether the bird remains the target subject instead of quietly being replaced by a native marsh species or another wetland element."
+      ]
+    },
+    "expressiveness": {
+      "expressiveness_checklist": [
+        "Whether the bird itself is described in concrete visual terms—its species or general form, pose, proportions, plumage, and any marsh-driven changes to its body or silhouette—so an illustrator would know what to draw.",
+        "Whether the marsh context is shown through specific, visible environmental cues—such as reeds, mud, shallow water, moss, fog, reflections, or wet ground—and the bird’s relationship to them is clearly stated, not merely implied by the word \"marsh\".",
+        "Whether the description provides enough scene-level visual structure—framing, viewpoint, relative scale, placement of the bird in the marsh, and foreground/background arrangement—for the image to be composable without guesswork.",
+        "Whether color, light, and material/texture are concretely specified in a way that would let the scene be rendered, rather than relying on abstract mood words alone.",
+        "Whether the visual details are internally consistent—such as the lighting, water conditions, bird posture, and marsh environment—so they do not contradict one another or create an impossible scene."
+      ]
+    }
+  }
+}
