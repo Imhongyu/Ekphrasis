@@ -30,6 +30,19 @@ class ReleaseIntegrityTests(unittest.TestCase):
         self.assertIn(r"\usepackage[preprint]{acl}", source)
         self.assertNotIn("First Author", source)
 
+    def test_every_author_name_row_is_explicitly_bold(self) -> None:
+        source = (ROOT / "paper" / "main.tex").read_text(encoding="utf-8")
+
+        first_row = (
+            r"\textbf{Hongyu Luo, He Wang, Huihao Jing, Hong Ting Tsang, "
+            r"Yuxuan Liu,} \\"
+        )
+        second_row = (
+            r"\textbf{Wuganjing Song, Yauwai Yim, Chunyang Li, Yangqiu Song} \\"
+        )
+        self.assertIn(first_row, source)
+        self.assertIn(second_row, source)
+
     def test_plot_outputs_stay_inside_public_repository(self) -> None:
         source = (
             ROOT / "scripts" / "plot_data_driven_figures_and_tables.py"
