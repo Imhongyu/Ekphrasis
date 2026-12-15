@@ -16,12 +16,42 @@
 
 ## Four ways to imagine a scene
 
-| Abstraction | Combination | Transformation | Adaptation |
-| :---: | :---: | :---: | :---: |
-| [![A brittle leaf splinters between two fingertips][leaf]][leaf-plan] | [![A Gothic spire rises out of broken asphalt][spire]][spire-plan] | [![A wooden nightstand with a split drawer and peeling veneer][wood]][wood-plan] | [![A family crosses a bridge of interlocking hands][bridge]][bridge-plan] |
-| [Depict crispiness][leaf-plan] | [Fuse a pothole and a spire][spire-plan] | [Show wear on a nightstand][wood-plan] | [Illustrate a path out of poverty][bridge-plan] |
+<table>
+  <tr>
+    <th align="center" width="25%">Abstraction</th>
+    <th align="center" width="25%">Combination</th>
+    <th align="center" width="25%">Transformation</th>
+    <th align="center" width="25%">Adaptation</th>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="outputs/four_category_task_image_sample_20260526/prompts/abstraction/abs_095__gpt-5.4-openrouter.txt">
+        <img src="outputs/four_category_task_image_sample_20260526/images/abstraction/abs_095__gpt-5.4-openrouter.png" width="100%" alt="A brittle leaf splinters between two fingertips"><br>
+        Crispiness
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="outputs/four_category_task_image_sample_20260526/prompts/combination/comb_065__gpt-5.4-openrouter.txt">
+        <img src="outputs/four_category_task_image_sample_20260526/images/combination/comb_065__gpt-5.4-openrouter.png" width="100%" alt="A Gothic spire rises out of broken asphalt"><br>
+        Pothole + spire
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="outputs/four_category_task_image_sample_20260526/prompts/transformation/tfm_tem_012__gpt-5.4-openrouter.txt">
+        <img src="outputs/four_category_task_image_sample_20260526/images/transformation/tfm_tem_012__gpt-5.4-openrouter.png" width="100%" alt="A wooden nightstand with a split drawer and peeling veneer"><br>
+        A worn nightstand
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="outputs/four_category_task_image_sample_20260526/prompts/adaption/adp_0384__gpt-5.4-openrouter.txt">
+        <img src="outputs/four_category_task_image_sample_20260526/images/adaption/adp_0384__gpt-5.4-openrouter.png" width="100%" alt="A family crosses a bridge of interlocking hands"><br>
+        A path out of poverty
+      </a>
+    </td>
+  </tr>
+</table>
 
-Select an image to read its brief and written plan. The images let us check how much of each plan survives rendering.
+Select an image to compare its written plan with the rendering.
 
 [All 12 examples][gallery] · [Sample manifest][manifest]
 
@@ -129,14 +159,6 @@ Project code, scripts, prompts and configuration use [Apache 2.0](LICENSE). Proj
 [tasks]: data/runs/20260503_0320_full/tasks_with_checklists_en/
 [gallery]: outputs/four_category_task_image_sample_20260526/contact_sheet.png
 [manifest]: outputs/four_category_task_image_sample_20260526/manifest.csv
-[leaf]: outputs/four_category_task_image_sample_20260526/images/abstraction/abs_095__gpt-5.4-openrouter.png
-[spire]: outputs/four_category_task_image_sample_20260526/images/combination/comb_065__gpt-5.4-openrouter.png
-[wood]: outputs/four_category_task_image_sample_20260526/images/transformation/tfm_tem_012__gpt-5.4-openrouter.png
-[bridge]: outputs/four_category_task_image_sample_20260526/images/adaption/adp_0384__gpt-5.4-openrouter.png
-[leaf-plan]: outputs/four_category_task_image_sample_20260526/prompts/abstraction/abs_095__gpt-5.4-openrouter.txt
-[spire-plan]: outputs/four_category_task_image_sample_20260526/prompts/combination/comb_065__gpt-5.4-openrouter.txt
-[wood-plan]: outputs/four_category_task_image_sample_20260526/prompts/transformation/tfm_tem_012__gpt-5.4-openrouter.txt
-[bridge-plan]: outputs/four_category_task_image_sample_20260526/prompts/adaption/adp_0384__gpt-5.4-openrouter.txt
 [scores]: paper/figures/source_data_main_results_figures.csv
 [bt]: final_complete_experiment_clean_data/data/runs/final_primary_activebt_400/primary_activebt_model_scores.csv
 [reliability]: final_complete_experiment_clean_data/data/runs/final_primary_activebt_400/reliability_diagnostics_report.json
