@@ -25,35 +25,35 @@
   </tr>
   <tr>
     <td align="center" width="25%">
-      <a href="outputs/four_category_task_image_sample_20260526/prompts/abstraction/abs_095__gpt-5.4-openrouter.txt">
-        <img src="outputs/four_category_task_image_sample_20260526/images/abstraction/abs_095__gpt-5.4-openrouter.png" width="100%" alt="A brittle leaf splinters between two fingertips"><br>
-        Crispiness
+      <a href="outputs/cross_modal_grounding_20260525/prompts/abstraction/abs_018/claude-opus-4.7-openrouter.txt">
+        <img src="assets/examples/abs_018__claude-opus-4.7-openrouter.png" width="100%" alt="A child sees a towering reflection raise its fists in a cracked mirror"><br>
+        Empowerment
       </a>
     </td>
     <td align="center" width="25%">
-      <a href="outputs/four_category_task_image_sample_20260526/prompts/combination/comb_065__gpt-5.4-openrouter.txt">
-        <img src="outputs/four_category_task_image_sample_20260526/images/combination/comb_065__gpt-5.4-openrouter.png" width="100%" alt="A Gothic spire rises out of broken asphalt"><br>
-        Pothole + spire
+      <a href="outputs/cross_modal_grounding_20260525/prompts/combination/comb_030/claude-opus-4.7-openrouter.txt">
+        <img src="assets/examples/comb_030__claude-opus-4.7-openrouter.png" width="100%" alt="A glass dome shelters a hummingbird from a storm but leaves it no way out"><br>
+        Trapped yet safe
       </a>
     </td>
     <td align="center" width="25%">
-      <a href="outputs/four_category_task_image_sample_20260526/prompts/transformation/tfm_tem_012__gpt-5.4-openrouter.txt">
-        <img src="outputs/four_category_task_image_sample_20260526/images/transformation/tfm_tem_012__gpt-5.4-openrouter.png" width="100%" alt="A wooden nightstand with a split drawer and peeling veneer"><br>
-        A worn nightstand
+      <a href="outputs/cross_modal_grounding_20260525/prompts/transformation/tfm_con_004/gemini-3.1-pro-preview-openrouter.txt">
+        <img src="assets/examples/tfm_con_004__gemini-3.1-pro-preview-openrouter.png" width="100%" alt="Two streams form a hammock that cradles water lilies above a pool"><br>
+        A hammock of water
       </a>
     </td>
     <td align="center" width="25%">
-      <a href="outputs/four_category_task_image_sample_20260526/prompts/adaption/adp_0384__gpt-5.4-openrouter.txt">
-        <img src="outputs/four_category_task_image_sample_20260526/images/adaption/adp_0384__gpt-5.4-openrouter.png" width="100%" alt="A family crosses a bridge of interlocking hands"><br>
-        A path out of poverty
+      <a href="outputs/cross_modal_grounding_20260525/prompts/adaption/adp_0293/deepseek-v4-pro-openrouter.txt">
+        <img src="assets/examples/adp_0293__deepseek-v4-pro-openrouter.png" width="100%" alt="A ladder rises from an open storybook and carries a child to the moon"><br>
+        A children’s book
       </a>
     </td>
   </tr>
 </table>
 
-Select an image to compare its written plan with the rendering.
+Select an image to read the brief and the model’s visual plan.
 
-[All 12 examples][gallery] · [Sample manifest][manifest]
+[12 more examples][gallery] · [Sample manifest][manifest]
 
 ## Results
 
