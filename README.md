@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="assets/ekphrasis.svg" width="100%" alt="Ekphrasis · Can Language Models Imagine Without Seeing? · AAAI 2027 Main Track">
+  <img src="assets/ekphrasis.svg" width="100%" alt="Ekphrasis · Can Language Models Imagine Without Seeing?">
 </p>
+
+<p align="center"><strong>Accepted at AAAI-27 (Main Technical Track).</strong></p>
 
 <p align="center">
   <strong><a href="https://arxiv.org/abs/2608.06967">Paper</a></strong> &nbsp; · &nbsp;
@@ -134,7 +136,7 @@ The [compact release](final_complete_experiment_clean_data/) omits raw pairwise 
 
 ## Citation
 
-**Accepted at AAAI 2027, Main Technical Track.** [Read the paper](https://arxiv.org/abs/2608.06967) · [Download PDF](https://arxiv.org/pdf/2608.06967) · [Software citation](CITATION.cff)
+[Read the paper](https://arxiv.org/abs/2608.06967) · [Download PDF](https://arxiv.org/pdf/2608.06967) · [Software citation](CITATION.cff)
 
 ```bibtex
 @misc{luo2026ekphrasis,
@@ -145,7 +147,7 @@ The [compact release](final_complete_experiment_clean_data/) omits raw pairwise 
   eprint        = {2608.06967},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CL},
-  note          = {Accepted at AAAI 2027, Main Technical Track},
+  note          = {Accepted at AAAI-27 (Main Technical Track)},
   url           = {https://arxiv.org/abs/2608.06967}
 }
 ```
