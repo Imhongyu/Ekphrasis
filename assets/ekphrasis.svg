@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ekphrasis</title>
+  <desc id="desc">Can Language Models Imagine Without Seeing? AAAI 2027, Main Technical Track. Folded paper boats drift in crossing currents at sunset, inspired by benchmark task abs_031.</desc>
+  <defs>
+    <clipPath id="border"><rect width="1200" height="320" rx="16"/></clipPath>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V5" stroke="#193b51" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="sky" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path fill="#926335" opacity=".16" d="M3 4h1v1H3zm14 5h1v1h-1zM8 17h1v1H8z"/>
+    </pattern>
+    <path id="gull" d="M0 0Q10 -2 17 4Q21 -3 35 -5Q23 0 17 8Q9 2 0 0Z"/>
+    <path id="ripple" d="M0 0Q29 -5 55 0Q31 -1 0 0Z"/>
+    <g id="boat" stroke="#142f43" stroke-width="2.5" stroke-linejoin="round">
+      <path fill="#ded7c1" d="M-130 -59L-25 -42L3 -15L26 -41L122 -65L66 -3L-67 -1Z"/>
+      <path fill="#fffdf4" d="M-82 -24L-6 -101L73 -23L-2 -1Z"/>
+      <path fill="#e5dbbf" d="M-6 -101L73 -23L-1 -3Z"/>
+      <path fill="url(#hatch)" stroke="none" d="M-6 -101L73 -23L-1 -3Z"/>
+      <path fill="#fffdf4" d="M-130 -59L-5 -27L122 -65L61 1L-66 1Z"/>
+      <path fill="#e2d9be" d="M-130 -59L-5 -27L61 1L-66 1Z"/>
+      <path fill="url(#hatch)" stroke="none" d="M-130 -59L-5 -27L61 1L-66 1Z"/>
+      <path fill="#172f42" stroke="none" d="M-5 -27L54 -2L-33 -19Z"/>
+      <path fill="none" stroke-width="1.2" d="M-54 -45L-16 -86M-57 -48L-48 -57M32 -32L106 -55M63 -11L88 -35"/>
+    </g>
+  </defs>
+  <g clip-path="url(#border)">
+    <rect width="1200" height="320" fill="#fbf6e9"/>
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <!-- Horizon and evening light -->
+    <circle cx="1022" cy="133" r="98" fill="#f2673f"/>
+    <path fill="#fbf6e9" d="M911 85h123l-52 2h-71zM1062 119h100v6h-133zM980 146h166v2H980zM898 135h79l-38 4h-41zM1012 156h122v4z"/>
+    <g fill="none" stroke="#b78756" opacity=".68" stroke-linecap="round" stroke-width="1.4">
+      <path d="M1082 88h75m-23 -6h52M640 154h113m-76 -7h38m-17 -5h58M1086 130h125m-74 -6h36M846 103h97m-51 -5h25M776 107h44m-28 -5h12"/>
+    </g>
+    <g fill="#142f43">
+      <use xlink:href="#gull" transform="translate(773 77) rotate(-10) scale(1.28)"/>
+      <use xlink:href="#gull" transform="translate(845 49) rotate(12) scale(.88)"/>
+      <use xlink:href="#gull" transform="translate(733 101) rotate(12) scale(.58)"/>
+      <use xlink:href="#gull" transform="translate(878 70) scale(.54)"/>
+    </g>
+    <!-- Distant currents -->
+    <path fill="#a4cfca" d="M703 199Q752 194 797 179C898 148 955 206 1044 171S1161 137 1210 119V335H570C723 290 769 211 703 199Z"/>
+    <path fill="none" stroke="#fbf6e9" stroke-width="2" d="M720 197Q769 193 819 177M787 189C905 147 922 233 1093 158Q1144 140 1210 133M990 197C1118 154 1082 173 1205 139"/>
+    <use xlink:href="#boat" transform="translate(1125 172) rotate(7) scale(-.42 .42)"/>
+    <path fill="#428d94" d="M681 231C731 207 750 238 821 216S906 168 993 187C1096 210 1142 185 1214 151V332H572Q731 272 681 231Z"/>
+    <g fill="none" stroke="#d2e6d9" stroke-width="2.2" stroke-linecap="round">
+      <path d="M1030 199Q1129 212 1208 162M1090 209Q1159 202 1221 165M1139 205Q1195 187 1207 179M770 232Q819 227 872 200"/>
+    </g>
+    <!-- A larger boat catches the opposing current. -->
+    <use xlink:href="#boat" transform="translate(927 226) rotate(-7)"/>
+    <path fill="#163e56" d="M547 295C678 307 700 247 789 223C849 206 886 235 970 217C1083 193 1132 258 1210 196V334H489Z"/>
+    <g fill="none" stroke="#9dcfc7" stroke-linecap="round">
+      <path stroke-width="2.5" d="M741 249C844 191 839 264 1009 217M832 229Q911 249 989 223M1036 219Q1134 259 1211 205"/>
+      <path stroke-width="1.4" d="M814 226Q789 227 759 242M797 237C868 213 870 268 1057 220M822 240C934 261 983 226 1032 226M1140 243Q1177 242 1205 219"/>
+    </g>
+    <g fill="#fbf6e9">
+      <use xlink:href="#ripple" transform="translate(879 230) rotate(-3) scale(1.35 1)"/>
+      <use xlink:href="#ripple" transform="translate(914 223) rotate(-5)"/>
+      <use xlink:href="#ripple" transform="translate(951 240) rotate(-12)"/>
+    </g>
+    <path fill="#629fa1" d="M473 332C593 296 633 305 733 252C801 222 831 239 907 253C1027 277 1078 237 1167 228L1210 219V344Z"/>
+    <use xlink:href="#boat" transform="translate(759 270) rotate(10) scale(-.51 .51)"/>
+    <path fill="#f9f3df" d="M475 329C610 261 634 291 717 267C817 238 890 322 1059 262C1136 234 1174 246 1213 224V336Z"/>
+    <path fill="#206579" d="M478 322C611 265 628 297 708 273C816 236 900 334 1038 269C1104 238 1138 253 1210 228V330Z"/>
+    <g fill="none" stroke="#b8d6cc" stroke-linecap="round">
+      <path stroke-width="2.3" d="M546 308C630 279 632 308 700 281S867 304 936 297M657 296C789 231 860 362 1053 268M706 284C782 253 865 318 960 305"/>
+      <path stroke-width="1.7" d="M784 269Q831 279 849 289M889 268Q957 282 1011 271M796 248Q870 254 932 267M806 255Q888 274 942 278M1102 259Q1172 251 1211 235"/>
+    </g>
+    <path fill="#122f43" d="M510 334C615 278 704 275 797 298C873 316 956 331 1068 278Q1150 239 1207 267V334Z"/>
+    <g fill="none" stroke="#80b8b6" stroke-width="1.7" stroke-linecap="round">
+      <path d="M568 317C736 254 804 353 953 312M626 308Q691 293 788 311M662 310Q708 304 773 316M964 316C1073 293 1104 238 1201 274M1019 307C1080 290 1125 252 1198 280M1073 294Q1141 262 1208 290M1124 284Q1162 276 1196 293"/>
+    </g>
+    <g fill="#fbf6e9">
+      <use xlink:href="#ripple" transform="translate(651 281) rotate(-12)"/>
+      <use xlink:href="#ripple" transform="translate(1002 298) rotate(-21) scale(1.43 1.4)"/>
+      <use xlink:href="#ripple" transform="translate(681 291) rotate(-7) scale(.6 1)"/>
+    </g>
+    <!-- Masthead -->
+    <g fill="#132f42">
+      <path fill="#db4d29" d="M55 55h41v4H55z"/>
+      <text x="111" y="64" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="3.5">AAAI 2027  ·  MAIN TRACK</text>
+      <text x="49" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="137" letter-spacing="-5">Ekphrasis</text>
+      <text x="57" y="265" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="27">Can Language Models Imagine Without Seeing?</text>
+    </g>
+  </g>
+</svg>
